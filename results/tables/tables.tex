@@ -1,0 +1,57 @@
+% ---------- Table 1: open task ----------
+\begin{table}[t]
+\caption{Open-task accuracy (\% correct), global control / Pakistani questions ($n$ = 50 / 150 per language).}
+\label{tab:open}
+\centering
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Language (model)} & \textbf{Asked directly} & \textbf{Qwen translates} & \textbf{NLLB translates} \\
+\hline
+English (7B) & 78 / 48 & -- & -- \\
+English (1.5B) & 78 / 18 & -- & -- \\
+Urdu (7B) & 24 / 10 & 56 / 26 & 82 / 35 \\
+Punjabi (7B) & 14 / 1 & 28 / 13 & 44 / 19 \\
+Urdu (1.5B) & 4 / 1 & -- & -- \\
+Punjabi (1.5B) & 4 / 5 & -- & -- \\
+\hline
+\end{tabular}
+\end{table}
+
+% ---------- Table 2: verify, setup 1 vs setup 2 ----------
+\begin{table}[t]
+\caption{Verify accuracy (\%), Setup 1 (generation head) vs.\ Setup 2 (classification head, LoRA on English), global / Pakistani. Chance = 50\%.}
+\label{tab:verify}
+\centering
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \multicolumn{2}{c|}{\textbf{Qwen 7B}} & \multicolumn{2}{c|}{\textbf{Qwen 1.5B}} \\
+\textbf{Input} & \textbf{Setup 1} & \textbf{Setup 2} & \textbf{Setup 1} & \textbf{Setup 2} \\
+\hline
+English & 87 / 69 & 89 / 74 & 62 / 53 & 84 / 60 \\
+Urdu & 56 / 53 & 49 / 49 & 31 / 25 & 50 / 50 \\
+Punjabi & 59 / 49 & 52 / 51 & 49 / 53 & 51 / 50 \\
+Urdu$\rightarrow$En (NLLB) & 82 / 57 & 85 / 57 & -- & 78 / 53 \\
+Punjabi$\rightarrow$En (NLLB) & 62 / 53 & 70 / 57 & -- & 68 / 51 \\
+\hline
+\end{tabular}
+\end{table}
+
+% ---------- Table 3: Pakistani questions by category (7B, open task, % correct) ----------
+\begin{table}[t]
+\caption{Open-task accuracy (\%) on Pakistani questions by category, Qwen 7B.}
+\label{tab:cat}
+\centering
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Category} ($n$) & \textbf{En} & \textbf{Ur} & \textbf{Pa} & \textbf{Ur$\rightarrow$En} \\
+\hline
+Geography (20) & 65 & 15 & 0 & 50 \\
+Political history \& events (40) & 57 & 10 & 0 & 50 \\
+Culture \& local terms (17) & 53 & 6 & 0 & 41 \\
+Organizations \& landmarks (20) & 50 & 10 & 0 & 30 \\
+Sports (15) & 40 & 13 & 7 & 33 \\
+Universities \& education (20) & 35 & 15 & 5 & 15 \\
+Literature, arts \& media (18) & 22 & 0 & 0 & 6 \\
+\hline
+\end{tabular}
+\end{table}

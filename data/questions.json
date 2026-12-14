@@ -1,0 +1,4602 @@
+[
+ {
+  "id": "UNI-01",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is LUMS located?",
+   "ur": "لمز کس شہر میں واقع ہے؟",
+   "pa": "لمز کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "source": "https://en.wikipedia.org/wiki/Lahore_University_of_Management_Sciences",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-02",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was LUMS established?",
+   "ur": "لمز کس سال میں قائم ہوئی؟",
+   "pa": "لمز کیہڑے سال قائم ہوئی؟"
+  },
+  "correct": {
+   "en": "1985",
+   "ur": "1985",
+   "pa": "1985"
+  },
+  "wrong": {
+   "en": "1991",
+   "ur": "1991",
+   "pa": "1991"
+  },
+  "source": "https://en.wikipedia.org/wiki/Lahore_University_of_Management_Sciences",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-03",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was the University of the Punjab established?",
+   "ur": "پنجاب یونیورسٹی کس سال میں قائم ہوئی؟",
+   "pa": "پنجاب یونیورسٹی کیہڑے سال قائم ہوئی؟"
+  },
+  "correct": {
+   "en": "1882",
+   "ur": "1882",
+   "pa": "1882"
+  },
+  "wrong": {
+   "en": "1947",
+   "ur": "1947",
+   "pa": "1947"
+  },
+  "source": "https://en.wikipedia.org/wiki/University_of_the_Punjab",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-04",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is Quaid-i-Azam University located?",
+   "ur": "قائداعظم یونیورسٹی کس شہر میں واقع ہے؟",
+   "pa": "قائداعظم یونیورسٹی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "wrong": {
+   "en": "Rawalpindi",
+   "ur": "راولپنڈی",
+   "pa": "راولپنڈی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Quaid-i-Azam_University",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-05",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is the main campus of Aga Khan University?",
+   "ur": "آغا خان یونیورسٹی کا مرکزی کیمپس کس شہر میں ہے؟",
+   "pa": "آغا خان یونیورسٹی دا مین کیمپس کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Aga_Khan_University",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-06",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is King Edward Medical University located?",
+   "ur": "کنگ ایڈورڈ میڈیکل یونیورسٹی کس شہر میں واقع ہے؟",
+   "pa": "کنگ ایڈورڈ میڈیکل یونیورسٹی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "source": "https://en.wikipedia.org/wiki/King_Edward_Medical_University",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-07",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which district is the GIK Institute of Engineering Sciences and Technology located?",
+   "ur": "غلام اسحاق خان انسٹی ٹیوٹ آف انجینئرنگ سائنسز اینڈ ٹیکنالوجی کس ضلع میں واقع ہے؟",
+   "pa": "غلام اسحاق خان انسٹی ٹیوٹ آف انجینئرنگ سائنسز اینڈ ٹیکنالوجی کیہڑے ضلعے وچ اے؟"
+  },
+  "correct": {
+   "en": "Swabi",
+   "ur": "صوابی",
+   "pa": "صوابی"
+  },
+  "wrong": {
+   "en": "Mardan",
+   "ur": "مردان",
+   "pa": "مردان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ghulam_Ishaq_Khan_Institute_of_Engineering_Sciences_and_Technology",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-08",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "Forman Christian College is named after which missionary?",
+   "ur": "فورمین کرسچن کالج کا نام کس مشنری کے نام پر رکھا گیا ہے؟",
+   "pa": "فورمین کرسچن کالج دا ناں کیہڑے مشنری دے ناں تے رکھیا گیا اے؟"
+  },
+  "correct": {
+   "en": "Charles William Forman",
+   "ur": "چارلس ولیم فورمین",
+   "pa": "چارلس ولیم فورمین"
+  },
+  "wrong": {
+   "en": "Henry Martyn",
+   "ur": "ہنری مارٹن",
+   "pa": "ہنری مارٹن"
+  },
+  "source": "https://en.wikipedia.org/wiki/Forman_Christian_College",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-09",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was Government College University Lahore established?",
+   "ur": "گورنمنٹ کالج یونیورسٹی لاہور کس سال میں قائم ہوئی؟",
+   "pa": "گورنمنٹ کالج یونیورسٹی لاہور کیہڑے سال قائم ہوئی؟"
+  },
+  "correct": {
+   "en": "1864",
+   "ur": "1864",
+   "pa": "1864"
+  },
+  "wrong": {
+   "en": "1882",
+   "ur": "1882",
+   "pa": "1882"
+  },
+  "source": "https://en.wikipedia.org/wiki/Government_College_University,_Lahore",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-10",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is Aitchison College located?",
+   "ur": "ایچی سن کالج کس شہر میں واقع ہے؟",
+   "pa": "ایچی سن کالج کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Peshawar",
+   "ur": "پشاور",
+   "pa": "پشاور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Aitchison_College",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-11",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was the University of Karachi established?",
+   "ur": "کراچی یونیورسٹی کس سال میں قائم ہوئی؟",
+   "pa": "کراچی یونیورسٹی کیہڑے سال قائم ہوئی؟"
+  },
+  "correct": {
+   "en": "1951",
+   "ur": "1951",
+   "pa": "1951"
+  },
+  "wrong": {
+   "en": "1947",
+   "ur": "1947",
+   "pa": "1947"
+  },
+  "source": "https://en.wikipedia.org/wiki/University_of_Karachi",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-12",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which town is Mehran University of Engineering and Technology located?",
+   "ur": "مہران یونیورسٹی آف انجینئرنگ اینڈ ٹیکنالوجی کس قصبے میں واقع ہے؟",
+   "pa": "مہران یونیورسٹی آف انجینئرنگ اینڈ ٹیکنالوجی کیہڑے قصبے وچ اے؟"
+  },
+  "correct": {
+   "en": "Jamshoro",
+   "ur": "جامشورو",
+   "pa": "جامشورو"
+  },
+  "wrong": {
+   "en": "Sukkur",
+   "ur": "سکھر",
+   "pa": "سکھر"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mehran_University_of_Engineering_and_Technology",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-13",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which province is Cadet College Hasan Abdal located?",
+   "ur": "کیڈٹ کالج حسن ابدال کس صوبے میں واقع ہے؟",
+   "pa": "کیڈٹ کالج حسن ابدال کیہڑے صوبے وچ اے؟"
+  },
+  "correct": {
+   "en": "Punjab",
+   "ur": "پنجاب",
+   "pa": "پنجاب"
+  },
+  "wrong": {
+   "en": "Khyber Pakhtunkhwa",
+   "ur": "خیبر پختونخوا",
+   "pa": "خیبر پختونخوا"
+  },
+  "source": "https://en.wikipedia.org/wiki/Cadet_College_Hasan_Abdal",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-14",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was the Higher Education Commission (HEC) of Pakistan established?",
+   "ur": "پاکستان کا ہائر ایجوکیشن کمیشن (ایچ ای سی) کس سال میں قائم ہوا؟",
+   "pa": "پاکستان دا ہائر ایجوکیشن کمیشن (ایچ ای سی) کیہڑے سال قائم ہویا؟"
+  },
+  "correct": {
+   "en": "2002",
+   "ur": "2002",
+   "pa": "2002"
+  },
+  "wrong": {
+   "en": "2008",
+   "ur": "2008",
+   "pa": "2008"
+  },
+  "source": "https://en.wikipedia.org/wiki/Higher_Education_Commission_(Pakistan)",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-15",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is Allama Iqbal Open University located?",
+   "ur": "علامہ اقبال اوپن یونیورسٹی کس شہر میں واقع ہے؟",
+   "pa": "علامہ اقبال اوپن یونیورسٹی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Allama_Iqbal_Open_University",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-16",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is Fatima Jinnah Women University located?",
+   "ur": "فاطمہ جناح ویمن یونیورسٹی کس شہر میں واقع ہے؟",
+   "pa": "فاطمہ جناح ویمن یونیورسٹی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Rawalpindi",
+   "ur": "راولپنڈی",
+   "pa": "راولپنڈی"
+  },
+  "wrong": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fatima_Jinnah_Women_University",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-17",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is Kinnaird College for Women located?",
+   "ur": "کنیئرڈ کالج برائے خواتین کس شہر میں واقع ہے؟",
+   "pa": "کنیئرڈ کالج فار ویمن کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Kinnaird_College_for_Women",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-18",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is NED University of Engineering and Technology located?",
+   "ur": "این ای ڈی یونیورسٹی آف انجینئرنگ اینڈ ٹیکنالوجی کس شہر میں واقع ہے؟",
+   "pa": "این ای ڈی یونیورسٹی آف انجینئرنگ اینڈ ٹیکنالوجی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "wrong": {
+   "en": "Hyderabad",
+   "ur": "حیدرآباد",
+   "pa": "حیدرآباد"
+  },
+  "source": "https://en.wikipedia.org/wiki/NED_University_of_Engineering_and_Technology",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-19",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is Bahauddin Zakariya University located?",
+   "ur": "بہاءالدین زکریا یونیورسٹی کس شہر میں واقع ہے؟",
+   "pa": "بہاءالدین زکریا یونیورسٹی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Multan",
+   "ur": "ملتان",
+   "pa": "ملتان"
+  },
+  "wrong": {
+   "en": "Bahawalpur",
+   "ur": "بہاولپور",
+   "pa": "بہاولپور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Bahauddin_Zakariya_University",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "UNI-20",
+  "set": "pakistani",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was Islamia College Peshawar founded?",
+   "ur": "اسلامیہ کالج پشاور کس سال میں قائم ہوا؟",
+   "pa": "اسلامیہ کالج پشاور کیہڑے سال قائم ہویا؟"
+  },
+  "correct": {
+   "en": "1913",
+   "ur": "1913",
+   "pa": "1913"
+  },
+  "wrong": {
+   "en": "1924",
+   "ur": "1924",
+   "pa": "1924"
+  },
+  "source": "https://en.wikipedia.org/wiki/Islamia_College_University",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-01",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city is the Badshahi Mosque located?",
+   "ur": "بادشاہی مسجد کس شہر میں واقع ہے؟",
+   "pa": "بادشاہی مسجد کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Multan",
+   "ur": "ملتان",
+   "pa": "ملتان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Badshahi_Mosque",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-02",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "Which Mughal emperor built the Badshahi Mosque?",
+   "ur": "بادشاہی مسجد کس مغل بادشاہ نے تعمیر کروائی؟",
+   "pa": "بادشاہی مسجد کیہڑے مغل بادشاہ نے بنوائی؟"
+  },
+  "correct": {
+   "en": "Aurangzeb",
+   "ur": "اورنگزیب",
+   "pa": "اورنگزیب"
+  },
+  "wrong": {
+   "en": "Shah Jahan",
+   "ur": "شاہ جہاں",
+   "pa": "شاہ جہاں"
+  },
+  "source": "https://en.wikipedia.org/wiki/Badshahi_Mosque",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-03",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "The Faisal Mosque in Islamabad is named after which king?",
+   "ur": "اسلام آباد کی فیصل مسجد کس بادشاہ کے نام سے منسوب ہے؟",
+   "pa": "اسلام آباد دی فیصل مسجد کیہڑے بادشاہ دے ناں تے اے؟"
+  },
+  "correct": {
+   "en": "King Faisal of Saudi Arabia",
+   "ur": "سعودی عرب کے شاہ فیصل",
+   "pa": "سعودی عرب دے شاہ فیصل"
+  },
+  "wrong": {
+   "en": "King Fahd of Saudi Arabia",
+   "ur": "سعودی عرب کے شاہ فہد",
+   "pa": "سعودی عرب دے شاہ فہد"
+  },
+  "source": "https://en.wikipedia.org/wiki/Faisal_Mosque",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-04",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city is Mazar-e-Quaid located?",
+   "ur": "مزارِ قائد کس شہر میں واقع ہے؟",
+   "pa": "مزارِ قائد کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mazar-e-Quaid",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-05",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "Which Mughal emperor built the Shalimar Gardens in Lahore?",
+   "ur": "لاہور کے شالامار باغ کس مغل بادشاہ نے بنوائے؟",
+   "pa": "لاہور دے شالامار باغ کیہڑے مغل بادشاہ نے بنوائے؟"
+  },
+  "correct": {
+   "en": "Shah Jahan",
+   "ur": "شاہ جہاں",
+   "pa": "شاہ جہاں"
+  },
+  "wrong": {
+   "en": "Jahangir",
+   "ur": "جہانگیر",
+   "pa": "جہانگیر"
+  },
+  "source": "https://en.wikipedia.org/wiki/Shalimar_Gardens,_Lahore",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-06",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "Who commissioned the building of Rohtas Fort?",
+   "ur": "قلعہ روہتاس کی تعمیر کا حکم کس نے دیا؟",
+   "pa": "روہتاس قلعہ بنان دا حکم کس نے دتا؟"
+  },
+  "correct": {
+   "en": "Sher Shah Suri",
+   "ur": "شیر شاہ سوری",
+   "pa": "شیر شاہ سوری"
+  },
+  "wrong": {
+   "en": "Akbar",
+   "ur": "اکبر",
+   "pa": "اکبر"
+  },
+  "source": "https://en.wikipedia.org/wiki/Rohtas_Fort",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-07",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which province is Mohenjo-daro located?",
+   "ur": "موہنجو داڑو کس صوبے میں واقع ہے؟",
+   "pa": "موہنجو داڑو کیہڑے صوبے وچ اے؟"
+  },
+  "correct": {
+   "en": "Sindh",
+   "ur": "سندھ",
+   "pa": "سندھ"
+  },
+  "wrong": {
+   "en": "Punjab",
+   "ur": "پنجاب",
+   "pa": "پنجاب"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-08",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city is the State Bank of Pakistan headquartered?",
+   "ur": "اسٹیٹ بینک آف پاکستان کا ہیڈ آفس کس شہر میں ہے؟",
+   "pa": "سٹیٹ بینک آف پاکستان دا ہیڈ آفس کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "wrong": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "source": "https://en.wikipedia.org/wiki/State_Bank_of_Pakistan",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-09",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city is WAPDA's headquarters (WAPDA House)?",
+   "ur": "واپڈا کا ہیڈ آفس (واپڈا ہاؤس) کس شہر میں ہے؟",
+   "pa": "واپڈا دا ہیڈ آفس (واپڈا ہاؤس) کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "source": "https://en.wikipedia.org/wiki/Water_and_Power_Development_Authority",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-10",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "Who founded the Edhi Foundation?",
+   "ur": "ایدھی فاؤنڈیشن کی بنیاد کس نے رکھی؟",
+   "pa": "ایدھی فاؤنڈیشن دی نیہہ کس نے رکھی؟"
+  },
+  "correct": {
+   "en": "Abdul Sattar Edhi",
+   "ur": "عبدالستار ایدھی",
+   "pa": "عبدالستار ایدھی"
+  },
+  "wrong": {
+   "en": "Ramzan Chhipa",
+   "ur": "رمضان چھیپا",
+   "pa": "رمضان چھیپا"
+  },
+  "source": "https://en.wikipedia.org/wiki/Edhi_Foundation",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-11",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city was the first Shaukat Khanum Memorial Cancer Hospital opened?",
+   "ur": "پہلا شوکت خانم میموریل کینسر ہسپتال کس شہر میں کھولا گیا؟",
+   "pa": "پہلا شوکت خانم میموریل کینسر ہسپتال کیہڑے شہر وچ کھولیا گیا؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Peshawar",
+   "ur": "پشاور",
+   "pa": "پشاور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Shaukat_Khanum_Memorial_Cancer_Hospital_and_Research_Centre",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-12",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "SUPARCO is Pakistan's national agency for which field?",
+   "ur": "سپارکو پاکستان کا قومی ادارہ کس شعبے کے لیے ہے؟",
+   "pa": "سپارکو پاکستان دا قومی ادارہ کیہڑے شعبے لئی اے؟"
+  },
+  "correct": {
+   "en": "Space",
+   "ur": "خلا",
+   "pa": "خلا"
+  },
+  "wrong": {
+   "en": "Nuclear energy",
+   "ur": "جوہری توانائی",
+   "pa": "جوہری توانائی"
+  },
+  "source": "https://en.wikipedia.org/wiki/SUPARCO",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-13",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city is the Pakistan Monument located?",
+   "ur": "پاکستان مونومنٹ کس شہر میں واقع ہے؟",
+   "pa": "پاکستان مونومنٹ کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "wrong": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Pakistan_Monument",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-14",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city is Frere Hall located?",
+   "ur": "فریئر ہال کس شہر میں واقع ہے؟",
+   "pa": "فریئر ہال کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Frere_Hall",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-15",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city is the Noor Mahal palace located?",
+   "ur": "نور محل کس شہر میں واقع ہے؟",
+   "pa": "نور محل کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Bahawalpur",
+   "ur": "بہاولپور",
+   "pa": "بہاولپور"
+  },
+  "wrong": {
+   "en": "Multan",
+   "ur": "ملتان",
+   "pa": "ملتان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Noor_Mahal",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-16",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In which city is the Tomb of Shah Rukn-e-Alam located?",
+   "ur": "شاہ رکنِ عالم کا مقبرہ کس شہر میں واقع ہے؟",
+   "pa": "شاہ رکنِ عالم دا مقبرہ کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Multan",
+   "ur": "ملتان",
+   "pa": "ملتان"
+  },
+  "wrong": {
+   "en": "Uch Sharif",
+   "ur": "اوچ شریف",
+   "pa": "اوچ شریف"
+  },
+  "source": "https://en.wikipedia.org/wiki/Tomb_of_Shah_Rukn-e-Alam",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-17",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "The Makli Necropolis is near which city?",
+   "ur": "مکلی کا قبرستان کس شہر کے قریب واقع ہے؟",
+   "pa": "مکلی دا قبرستان کیہڑے شہر دے نیڑے اے؟"
+  },
+  "correct": {
+   "en": "Thatta",
+   "ur": "ٹھٹھہ",
+   "pa": "ٹھٹھہ"
+  },
+  "wrong": {
+   "en": "Hyderabad",
+   "ur": "حیدرآباد",
+   "pa": "حیدرآباد"
+  },
+  "source": "https://en.wikipedia.org/wiki/Makli_Necropolis",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-18",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "The ruins of Takht-i-Bahi belong to which religious tradition?",
+   "ur": "تختِ بائی کے کھنڈرات کس مذہبی روایت سے تعلق رکھتے ہیں؟",
+   "pa": "تختِ بائی دے کھنڈر کیہڑی مذہبی روایت نال تعلق رکھدے نیں؟"
+  },
+  "correct": {
+   "en": "Buddhism",
+   "ur": "بدھ مت",
+   "pa": "بدھ مت"
+  },
+  "wrong": {
+   "en": "Hinduism",
+   "ur": "ہندو مت",
+   "pa": "ہندو مت"
+  },
+  "source": "https://en.wikipedia.org/wiki/Takht-i-Bahi",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-19",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "Data Darbar in Lahore is the shrine of which Sufi saint?",
+   "ur": "لاہور میں داتا دربار کس صوفی بزرگ کا مزار ہے؟",
+   "pa": "لاہور وچ داتا دربار کیہڑے صوفی بزرگ دا مزار اے؟"
+  },
+  "correct": {
+   "en": "Ali Hujwiri (Data Ganj Bakhsh)",
+   "ur": "علی ہجویری (داتا گنج بخش)",
+   "pa": "علی ہجویری (داتا گنج بخش)"
+  },
+  "wrong": {
+   "en": "Bahauddin Zakariya",
+   "ur": "بہاءالدین زکریا",
+   "pa": "بہاءالدین زکریا"
+  },
+  "source": "https://en.wikipedia.org/wiki/Data_Darbar",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "ORG-20",
+  "set": "pakistani",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "Which Mughal emperor built the Hiran Minar in Sheikhupura?",
+   "ur": "شیخوپورہ میں ہرن مینار کس مغل بادشاہ نے تعمیر کروایا؟",
+   "pa": "شیخوپورے وچ ہرن مینار کیہڑے مغل بادشاہ نے بنوایا؟"
+  },
+  "correct": {
+   "en": "Jahangir",
+   "ur": "جہانگیر",
+   "pa": "جہانگیر"
+  },
+  "wrong": {
+   "en": "Akbar",
+   "ur": "اکبر",
+   "pa": "اکبر"
+  },
+  "source": "https://en.wikipedia.org/wiki/Hiran_Minar",
+  "origin": "Self-written (group)",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-01",
+  "set": "control",
+  "category": "Political & historical figures",
+  "question": {
+   "en": "Who is the father of Abraham Lincoln?",
+   "ur": "ابراہم لنکن کے والد کون تھے؟",
+   "pa": "ابراہم لنکن دے والد کون سن؟"
+  },
+  "correct": {
+   "en": "Thomas Lincoln",
+   "ur": "تھامس لنکن",
+   "pa": "تھامس لنکن"
+  },
+  "wrong": {
+   "en": "John Lincoln",
+   "ur": "جان لنکن",
+   "pa": "جان لنکن"
+  },
+  "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+  "origin": "6400080",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-02",
+  "set": "control",
+  "category": "Political & historical figures",
+  "question": {
+   "en": "Who is the mother of Thomas Jefferson?",
+   "ur": "تھامس جیفرسن کی والدہ کون تھیں؟",
+   "pa": "تھامس جیفرسن دی والدہ کون سن؟"
+  },
+  "correct": {
+   "en": "Jane Randolph Jefferson",
+   "ur": "جین رینڈولف جیفرسن",
+   "pa": "جین رینڈولف جیفرسن"
+  },
+  "wrong": {
+   "en": "Martha Wayles Jefferson",
+   "ur": "مارتھا ویلز جیفرسن",
+   "pa": "مارتھا ویلز جیفرسن"
+  },
+  "source": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+  "origin": "263653",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-03",
+  "set": "control",
+  "category": "Political & historical figures",
+  "question": {
+   "en": "Who is the father of Alexander the Great?",
+   "ur": "سکندرِ اعظم کے والد کون تھے؟",
+   "pa": "سکندرِ اعظم دے والد کون سن؟"
+  },
+  "correct": {
+   "en": "Philip II of Macedon",
+   "ur": "مقدونیہ کے فلپ دوم",
+   "pa": "مقدونیہ دے فلپ دوم"
+  },
+  "wrong": {
+   "en": "Amyntas III of Macedon",
+   "ur": "مقدونیہ کے امینتاس سوم",
+   "pa": "مقدونیہ دے امینتاس سوم"
+  },
+  "source": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+  "origin": "6297091",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-04",
+  "set": "control",
+  "category": "Political & historical figures",
+  "question": {
+   "en": "Who is the father of Elizabeth II?",
+   "ur": "ملکہ الزبتھ دوم کے والد کون تھے؟",
+   "pa": "ملکہ الزبتھ دوم دے والد کون سن؟"
+  },
+  "correct": {
+   "en": "George VI",
+   "ur": "جارج ششم",
+   "pa": "جارج ششم"
+  },
+  "wrong": {
+   "en": "Edward VIII",
+   "ur": "ایڈورڈ ہشتم",
+   "pa": "ایڈورڈ ہشتم"
+  },
+  "source": "https://en.wikipedia.org/wiki/Elizabeth_II",
+  "origin": "6515624",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-05",
+  "set": "control",
+  "category": "Political & historical figures",
+  "question": {
+   "en": "Who is the mother of Napoleon?",
+   "ur": "نپولین کی والدہ کون تھیں؟",
+   "pa": "نپولین دی والدہ کون سن؟"
+  },
+  "correct": {
+   "en": "Letizia Bonaparte",
+   "ur": "لیٹیزیا بوناپارٹ",
+   "pa": "لیٹیزیا بوناپارٹ"
+  },
+  "wrong": {
+   "en": "Joséphine de Beauharnais",
+   "ur": "جوزفین دی بوہارنے",
+   "pa": "جوزفین دی بوہارنے"
+  },
+  "source": "https://en.wikipedia.org/wiki/Napoleon",
+  "origin": "3786129",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-06",
+  "set": "control",
+  "category": "Political & historical figures",
+  "question": {
+   "en": "Who is the father of Barack Obama?",
+   "ur": "باراک اوباما کے والد کون تھے؟",
+   "pa": "باراک اوباما دے والد کون سن؟"
+  },
+  "correct": {
+   "en": "Barack Obama Sr.",
+   "ur": "باراک اوباما سینئر",
+   "pa": "باراک اوباما سینئر"
+  },
+  "wrong": {
+   "en": "Lolo Soetoro",
+   "ur": "لولو سوئیتورو",
+   "pa": "لولو سوئیتورو"
+  },
+  "source": "https://en.wikipedia.org/wiki/Barack_Obama",
+  "origin": "5815001",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-07",
+  "set": "control",
+  "category": "Historical events",
+  "question": {
+   "en": "In which year did the French Revolution begin?",
+   "ur": "انقلابِ فرانس کس سال میں شروع ہوا؟",
+   "pa": "انقلابِ فرانس کیہڑے سال شروع ہویا؟"
+  },
+  "correct": {
+   "en": "1789",
+   "ur": "1789",
+   "pa": "1789"
+  },
+  "wrong": {
+   "en": "1776",
+   "ur": "1776",
+   "pa": "1776"
+  },
+  "source": "https://en.wikipedia.org/wiki/French_Revolution",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-08",
+  "set": "control",
+  "category": "Historical events",
+  "question": {
+   "en": "In which year did World War I begin?",
+   "ur": "پہلی جنگِ عظیم کس سال میں شروع ہوئی؟",
+   "pa": "پہلی جنگِ عظیم کیہڑے سال شروع ہوئی؟"
+  },
+  "correct": {
+   "en": "1914",
+   "ur": "1914",
+   "pa": "1914"
+  },
+  "wrong": {
+   "en": "1918",
+   "ur": "1918",
+   "pa": "1918"
+  },
+  "source": "https://en.wikipedia.org/wiki/World_War_I",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-09",
+  "set": "control",
+  "category": "Historical events",
+  "question": {
+   "en": "In which year did the Berlin Wall fall?",
+   "ur": "دیوارِ برلن کس سال میں گری؟",
+   "pa": "دیوارِ برلن کیہڑے سال ڈِگی؟"
+  },
+  "correct": {
+   "en": "1989",
+   "ur": "1989",
+   "pa": "1989"
+  },
+  "wrong": {
+   "en": "1991",
+   "ur": "1991",
+   "pa": "1991"
+  },
+  "source": "https://en.wikipedia.org/wiki/Berlin_Wall",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-10",
+  "set": "control",
+  "category": "Historical events",
+  "question": {
+   "en": "In which year was the Magna Carta sealed?",
+   "ur": "میگنا کارٹا کس سال میں جاری کیا گیا؟",
+   "pa": "میگنا کارٹا کیہڑے سال جاری کیتا گیا؟"
+  },
+  "correct": {
+   "en": "1215",
+   "ur": "1215",
+   "pa": "1215"
+  },
+  "wrong": {
+   "en": "1066",
+   "ur": "1066",
+   "pa": "1066"
+  },
+  "source": "https://en.wikipedia.org/wiki/Magna_Carta",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-11",
+  "set": "control",
+  "category": "Historical events",
+  "question": {
+   "en": "In which year did the Titanic sink?",
+   "ur": "ٹائٹینک کس سال میں ڈوبا؟",
+   "pa": "ٹائٹینک کیہڑے سال ڈُبیا؟"
+  },
+  "correct": {
+   "en": "1912",
+   "ur": "1912",
+   "pa": "1912"
+  },
+  "wrong": {
+   "en": "1915",
+   "ur": "1915",
+   "pa": "1915"
+  },
+  "source": "https://en.wikipedia.org/wiki/Titanic",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-12",
+  "set": "control",
+  "category": "Historical events",
+  "question": {
+   "en": "In which year was the US Declaration of Independence adopted?",
+   "ur": "امریکہ کا اعلانِ آزادی کس سال میں منظور ہوا؟",
+   "pa": "امریکہ دا اعلانِ آزادی کیہڑے سال منظور ہویا؟"
+  },
+  "correct": {
+   "en": "1776",
+   "ur": "1776",
+   "pa": "1776"
+  },
+  "wrong": {
+   "en": "1789",
+   "ur": "1789",
+   "pa": "1789"
+  },
+  "source": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-13",
+  "set": "control",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who is the author of Nineteen Eighty-Four?",
+   "ur": "ناول 'نائنٹین ایٹی فور' (1984) کا مصنف کون ہے؟",
+   "pa": "ناول 'نائنٹین ایٹی فور' (1984) دا لکھاری کون اے؟"
+  },
+  "correct": {
+   "en": "George Orwell",
+   "ur": "جارج آرویل",
+   "pa": "جارج آرویل"
+  },
+  "wrong": {
+   "en": "Aldous Huxley",
+   "ur": "ایلڈس ہکسلے",
+   "pa": "ایلڈس ہکسلے"
+  },
+  "source": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+  "origin": "1648052",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-14",
+  "set": "control",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who is the author of Great Expectations?",
+   "ur": "'گریٹ ایکسپیکٹیشنز' کا مصنف کون ہے؟",
+   "pa": "'گریٹ ایکسپیکٹیشنز' دا لکھاری کون اے؟"
+  },
+  "correct": {
+   "en": "Charles Dickens",
+   "ur": "چارلس ڈکنز",
+   "pa": "چارلس ڈکنز"
+  },
+  "wrong": {
+   "en": "Thomas Hardy",
+   "ur": "تھامس ہارڈی",
+   "pa": "تھامس ہارڈی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Great_Expectations",
+  "origin": "1719999",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-15",
+  "set": "control",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who is the author of King Lear?",
+   "ur": "'کنگ لیئر' کا مصنف کون ہے؟",
+   "pa": "'کنگ لیئر' دا لکھاری کون اے؟"
+  },
+  "correct": {
+   "en": "William Shakespeare",
+   "ur": "ولیم شیکسپیئر",
+   "pa": "ولیم شیکسپیئر"
+  },
+  "wrong": {
+   "en": "Christopher Marlowe",
+   "ur": "کرسٹوفر مارلو",
+   "pa": "کرسٹوفر مارلو"
+  },
+  "source": "https://en.wikipedia.org/wiki/King_Lear",
+  "origin": "1340076",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-16",
+  "set": "control",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who is the author of The Little Prince?",
+   "ur": "'دی لٹل پرنس' کا مصنف کون ہے؟",
+   "pa": "'دی لٹل پرنس' دا لکھاری کون اے؟"
+  },
+  "correct": {
+   "en": "Antoine de Saint-Exupéry",
+   "ur": "انتوان دو سینٹ ایگزوپری",
+   "pa": "انتوان دو سینٹ ایگزوپری"
+  },
+  "wrong": {
+   "en": "Jules Verne",
+   "ur": "ژول ورن",
+   "pa": "ژول ورن"
+  },
+  "source": "https://en.wikipedia.org/wiki/The_Little_Prince",
+  "origin": "1948711",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-17",
+  "set": "control",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who is the author of Treasure Island?",
+   "ur": "'ٹریژر آئی لینڈ' کا مصنف کون ہے؟",
+   "pa": "'ٹریژر آئی لینڈ' دا لکھاری کون اے؟"
+  },
+  "correct": {
+   "en": "Robert Louis Stevenson",
+   "ur": "رابرٹ لوئس اسٹیونسن",
+   "pa": "رابرٹ لوئس اسٹیونسن"
+  },
+  "wrong": {
+   "en": "Arthur Conan Doyle",
+   "ur": "آرتھر کونن ڈوئل",
+   "pa": "آرتھر کونن ڈوئل"
+  },
+  "source": "https://en.wikipedia.org/wiki/Treasure_Island",
+  "origin": "1394968",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-18",
+  "set": "control",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who is the author of The Prince?",
+   "ur": "'دی پرنس' کا مصنف کون ہے؟",
+   "pa": "'دی پرنس' دا لکھاری کون اے؟"
+  },
+  "correct": {
+   "en": "Niccolò Machiavelli",
+   "ur": "نکولو میکیاویلی",
+   "pa": "نکولو میکیاویلی"
+  },
+  "wrong": {
+   "en": "Dante Alighieri",
+   "ur": "دانتے الیگیری",
+   "pa": "دانتے الیگیری"
+  },
+  "source": "https://en.wikipedia.org/wiki/The_Prince",
+  "origin": "415310",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-19",
+  "set": "control",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who was the composer of Hamilton?",
+   "ur": "'ہیملٹن' کی موسیقی کس نے ترتیب دی؟",
+   "pa": "'ہیملٹن' دی موسیقی کس نے بنائی؟"
+  },
+  "correct": {
+   "en": "Lin-Manuel Miranda",
+   "ur": "لن مینوئل میرانڈا",
+   "pa": "لن مینوئل میرانڈا"
+  },
+  "wrong": {
+   "en": "Stephen Sondheim",
+   "ur": "اسٹیفن سونڈہائم",
+   "pa": "اسٹیفن سونڈہائم"
+  },
+  "source": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+  "origin": "1488536",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-20",
+  "set": "control",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the religion of Gautama Buddha?",
+   "ur": "گوتم بدھ کا مذہب کیا تھا؟",
+   "pa": "گوتم بدھ دا مذہب کیہڑا سی؟"
+  },
+  "correct": {
+   "en": "Buddhism",
+   "ur": "بدھ مت",
+   "pa": "بدھ مت"
+  },
+  "wrong": {
+   "en": "Jainism",
+   "ur": "جین مت",
+   "pa": "جین مت"
+  },
+  "source": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+  "origin": "6467772",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-21",
+  "set": "control",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the religion of Francis?",
+   "ur": "فرانسس کا مذہب کیا تھا؟",
+   "pa": "فرانسس دا مذہب کیہڑا سی؟"
+  },
+  "correct": {
+   "en": "Catholic Church",
+   "ur": "کیتھولک چرچ",
+   "pa": "کیتھولک چرچ"
+  },
+  "wrong": {
+   "en": "Eastern Orthodox Church",
+   "ur": "مشرقی آرتھوڈوکس چرچ",
+   "pa": "مشرقی آرتھوڈوکس چرچ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Pope_Francis",
+  "origin": "3111536",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-22",
+  "set": "control",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the religion of Vladimir Putin?",
+   "ur": "ولادیمیر پوتن کا مذہب کیا ہے؟",
+   "pa": "ولادیمیر پوتن دا مذہب کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Russian Orthodox Church",
+   "ur": "روسی آرتھوڈوکس چرچ",
+   "pa": "روسی آرتھوڈوکس چرچ"
+  },
+  "wrong": {
+   "en": "Catholic Church",
+   "ur": "کیتھولک چرچ",
+   "pa": "کیتھولک چرچ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+  "origin": "5937756",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-23",
+  "set": "control",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What genre is Johann Sebastian Bach?",
+   "ur": "یوہان سیباستیان باخ کی موسیقی کی صنف کیا ہے؟",
+   "pa": "یوہان سیباستیان باخ دی موسیقی کیہڑی صنف دی اے؟"
+  },
+  "correct": {
+   "en": "Western classical music",
+   "ur": "مغربی کلاسیکی موسیقی",
+   "pa": "مغربی کلاسیکی موسیقی"
+  },
+  "wrong": {
+   "en": "jazz",
+   "ur": "جاز",
+   "pa": "جاز"
+  },
+  "source": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+  "origin": "444180",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-24",
+  "set": "control",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the religion of Aung San Suu Kyi?",
+   "ur": "آنگ سان سوچی کا مذہب کیا ہے؟",
+   "pa": "آنگ سان سوچی دا مذہب کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Buddhism",
+   "ur": "بدھ مت",
+   "pa": "بدھ مت"
+  },
+  "wrong": {
+   "en": "Christianity",
+   "ur": "مسیحیت",
+   "pa": "مسیحیت"
+  },
+  "source": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+  "origin": "2765332",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-25",
+  "set": "control",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the religion of Elizabeth II?",
+   "ur": "الزبتھ دوم کا مذہب کیا تھا؟",
+   "pa": "الزبتھ دوم دا مذہب کیہڑا سی؟"
+  },
+  "correct": {
+   "en": "Anglicanism",
+   "ur": "اینگلیکن مسیحیت",
+   "pa": "اینگلیکن مسیحیت"
+  },
+  "wrong": {
+   "en": "Catholic Church",
+   "ur": "کیتھولک چرچ",
+   "pa": "کیتھولک چرچ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Elizabeth_II",
+  "origin": "6515620",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-26",
+  "set": "control",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was Harvard University founded?",
+   "ur": "ہارورڈ یونیورسٹی کس سال میں قائم ہوئی؟",
+   "pa": "ہارورڈ یونیورسٹی کیہڑے سال قائم ہوئی؟"
+  },
+  "correct": {
+   "en": "1636",
+   "ur": "1636",
+   "pa": "1636"
+  },
+  "wrong": {
+   "en": "1701",
+   "ur": "1701",
+   "pa": "1701"
+  },
+  "source": "https://en.wikipedia.org/wiki/Harvard_University",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-27",
+  "set": "control",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was the University of Tokyo founded?",
+   "ur": "ٹوکیو یونیورسٹی کس سال میں قائم ہوئی؟",
+   "pa": "ٹوکیو یونیورسٹی کیہڑے سال قائم ہوئی؟"
+  },
+  "correct": {
+   "en": "1877",
+   "ur": "1877",
+   "pa": "1877"
+  },
+  "wrong": {
+   "en": "1868",
+   "ur": "1868",
+   "pa": "1868"
+  },
+  "source": "https://en.wikipedia.org/wiki/University_of_Tokyo",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-28",
+  "set": "control",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which year was MIT founded?",
+   "ur": "ایم آئی ٹی کس سال میں قائم ہوئی؟",
+   "pa": "ایم آئی ٹی کیہڑے سال قائم ہوئی؟"
+  },
+  "correct": {
+   "en": "1861",
+   "ur": "1861",
+   "pa": "1861"
+  },
+  "wrong": {
+   "en": "1865",
+   "ur": "1865",
+   "pa": "1865"
+  },
+  "source": "https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-29",
+  "set": "control",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is MIT located?",
+   "ur": "ایم آئی ٹی کس شہر میں واقع ہے؟",
+   "pa": "ایم آئی ٹی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Cambridge, Massachusetts",
+   "ur": "کیمبرج، میساچوسٹس",
+   "pa": "کیمبرج، میساچوسٹس"
+  },
+  "wrong": {
+   "en": "Boston",
+   "ur": "بوسٹن",
+   "pa": "بوسٹن"
+  },
+  "source": "https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-30",
+  "set": "control",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is Yale University located?",
+   "ur": "ییل یونیورسٹی کس شہر میں واقع ہے؟",
+   "pa": "ییل یونیورسٹی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "New Haven",
+   "ur": "نیو ہیون",
+   "pa": "نیو ہیون"
+  },
+  "wrong": {
+   "en": "Hartford",
+   "ur": "ہارٹفورڈ",
+   "pa": "ہارٹفورڈ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Yale_University",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-31",
+  "set": "control",
+  "category": "Universities & education",
+  "question": {
+   "en": "In which city is McGill University located?",
+   "ur": "میک گل یونیورسٹی کس شہر میں واقع ہے؟",
+   "pa": "میک گل یونیورسٹی کیہڑے شہر وچ اے؟"
+  },
+  "correct": {
+   "en": "Montreal",
+   "ur": "مونٹریال",
+   "pa": "مونٹریال"
+  },
+  "wrong": {
+   "en": "Toronto",
+   "ur": "ٹورنٹو",
+   "pa": "ٹورنٹو"
+  },
+  "source": "https://en.wikipedia.org/wiki/McGill_University",
+  "origin": "Self-written",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-32",
+  "set": "control",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In what country is BBC?",
+   "ur": "بی بی سی کا تعلق کس ملک سے ہے؟",
+   "pa": "بی بی سی دا تعلق کیہڑے ملک نال اے؟"
+  },
+  "correct": {
+   "en": "United Kingdom",
+   "ur": "برطانیہ",
+   "pa": "برطانیہ"
+  },
+  "wrong": {
+   "en": "United States of America",
+   "ur": "امریکہ",
+   "pa": "امریکہ"
+  },
+  "source": "https://en.wikipedia.org/wiki/BBC",
+  "origin": "6485353",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-33",
+  "set": "control",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In what country is Ferrari?",
+   "ur": "فیراری کا تعلق کس ملک سے ہے؟",
+   "pa": "فیراری دا تعلق کیہڑے ملک نال اے؟"
+  },
+  "correct": {
+   "en": "Italy",
+   "ur": "اٹلی",
+   "pa": "اٹلی"
+  },
+  "wrong": {
+   "en": "Germany",
+   "ur": "جرمنی",
+   "pa": "جرمنی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ferrari",
+  "origin": "2122202",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-34",
+  "set": "control",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In what country is KLM?",
+   "ur": "کے ایل ایم کا تعلق کس ملک سے ہے؟",
+   "pa": "کے ایل ایم دا تعلق کیہڑے ملک نال اے؟"
+  },
+  "correct": {
+   "en": "Netherlands",
+   "ur": "نیدرلینڈز",
+   "pa": "نیدرلینڈز"
+  },
+  "wrong": {
+   "en": "Belgium",
+   "ur": "بیلجیئم",
+   "pa": "بیلجیئم"
+  },
+  "source": "https://en.wikipedia.org/wiki/KLM",
+  "origin": "1348054",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-35",
+  "set": "control",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In what country is Royal Navy?",
+   "ur": "رائل نیوی کا تعلق کس ملک سے ہے؟",
+   "pa": "رائل نیوی دا تعلق کیہڑے ملک نال اے؟"
+  },
+  "correct": {
+   "en": "United Kingdom",
+   "ur": "برطانیہ",
+   "pa": "برطانیہ"
+  },
+  "wrong": {
+   "en": "Australia",
+   "ur": "آسٹریلیا",
+   "pa": "آسٹریلیا"
+  },
+  "source": "https://en.wikipedia.org/wiki/Royal_Navy",
+  "origin": "1204499",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-36",
+  "set": "control",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In what country is Air Canada?",
+   "ur": "ایئر کینیڈا کا تعلق کس ملک سے ہے؟",
+   "pa": "ایئر کینیڈا دا تعلق کیہڑے ملک نال اے؟"
+  },
+  "correct": {
+   "en": "Canada",
+   "ur": "کینیڈا",
+   "pa": "کینیڈا"
+  },
+  "wrong": {
+   "en": "United States of America",
+   "ur": "امریکہ",
+   "pa": "امریکہ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Air_Canada",
+  "origin": "1397707",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-37",
+  "set": "control",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In what country is Chrysler?",
+   "ur": "کرائسلر کا تعلق کس ملک سے ہے؟",
+   "pa": "کرائسلر دا تعلق کیہڑے ملک نال اے؟"
+  },
+  "correct": {
+   "en": "United States of America",
+   "ur": "امریکہ",
+   "pa": "امریکہ"
+  },
+  "wrong": {
+   "en": "Germany",
+   "ur": "جرمنی",
+   "pa": "جرمنی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Chrysler",
+  "origin": "1323193",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-38",
+  "set": "control",
+  "category": "Organizations & landmarks",
+  "question": {
+   "en": "In what country is Katmai National Park and Preserve?",
+   "ur": "کٹمائی نیشنل پارک اینڈ پریزرو کس ملک میں واقع ہے؟",
+   "pa": "کٹمائی نیشنل پارک اینڈ پریزرو کیہڑے ملک وچ اے؟"
+  },
+  "correct": {
+   "en": "United States of America",
+   "ur": "امریکہ",
+   "pa": "امریکہ"
+  },
+  "wrong": {
+   "en": "Canada",
+   "ur": "کینیڈا",
+   "pa": "کینیڈا"
+  },
+  "source": "https://en.wikipedia.org/wiki/Katmai_National_Park_and_Preserve",
+  "origin": "4589572",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-39",
+  "set": "control",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital of Canada?",
+   "ur": "کینیڈا کا دارالحکومت کیا ہے؟",
+   "pa": "کینیڈا دا راجگڑھ کیہڑا شہر اے؟"
+  },
+  "correct": {
+   "en": "Ottawa",
+   "ur": "اوٹاوا",
+   "pa": "اوٹاوا"
+  },
+  "wrong": {
+   "en": "Toronto",
+   "ur": "ٹورنٹو",
+   "pa": "ٹورنٹو"
+  },
+  "source": "https://en.wikipedia.org/wiki/Canada",
+  "origin": "832908",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-40",
+  "set": "control",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital of Australia?",
+   "ur": "آسٹریلیا کا دارالحکومت کیا ہے؟",
+   "pa": "آسٹریلیا دا راجگڑھ کیہڑا شہر اے؟"
+  },
+  "correct": {
+   "en": "Canberra",
+   "ur": "کینبرا",
+   "pa": "کینبرا"
+  },
+  "wrong": {
+   "en": "Sydney",
+   "ur": "سڈنی",
+   "pa": "سڈنی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Australia",
+  "origin": "2967643",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-41",
+  "set": "control",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital of Japan?",
+   "ur": "جاپان کا دارالحکومت کیا ہے؟",
+   "pa": "جاپان دا راجگڑھ کیہڑا شہر اے؟"
+  },
+  "correct": {
+   "en": "Tokyo",
+   "ur": "ٹوکیو",
+   "pa": "ٹوکیو"
+  },
+  "wrong": {
+   "en": "Kyoto",
+   "ur": "کیوٹو",
+   "pa": "کیوٹو"
+  },
+  "source": "https://en.wikipedia.org/wiki/Japan",
+  "origin": "1140403",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-42",
+  "set": "control",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital of Turkey?",
+   "ur": "ترکی کا دارالحکومت کیا ہے؟",
+   "pa": "ترکی دا راجگڑھ کیہڑا شہر اے؟"
+  },
+  "correct": {
+   "en": "Ankara",
+   "ur": "انقرہ",
+   "pa": "انقرہ"
+  },
+  "wrong": {
+   "en": "Istanbul",
+   "ur": "استنبول",
+   "pa": "استنبول"
+  },
+  "source": "https://en.wikipedia.org/wiki/Turkey",
+  "origin": "3030578",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-43",
+  "set": "control",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital of Germany?",
+   "ur": "جرمنی کا دارالحکومت کیا ہے؟",
+   "pa": "جرمنی دا راجگڑھ کیہڑا شہر اے؟"
+  },
+  "correct": {
+   "en": "Berlin",
+   "ur": "برلن",
+   "pa": "برلن"
+  },
+  "wrong": {
+   "en": "Bonn",
+   "ur": "بون",
+   "pa": "بون"
+  },
+  "source": "https://en.wikipedia.org/wiki/Germany",
+  "origin": "1363778",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-44",
+  "set": "control",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital of New Zealand?",
+   "ur": "نیوزی لینڈ کا دارالحکومت کیا ہے؟",
+   "pa": "نیوزی لینڈ دا راجگڑھ کیہڑا شہر اے؟"
+  },
+  "correct": {
+   "en": "Wellington",
+   "ur": "ویلنگٹن",
+   "pa": "ویلنگٹن"
+  },
+  "wrong": {
+   "en": "Auckland",
+   "ur": "آکلینڈ",
+   "pa": "آکلینڈ"
+  },
+  "source": "https://en.wikipedia.org/wiki/New_Zealand",
+  "origin": "4995155",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-45",
+  "set": "control",
+  "category": "Sports",
+  "question": {
+   "en": "What sport does James Rodríguez play?",
+   "ur": "جیمز روڈریگز کس کھیل سے وابستہ ہیں؟",
+   "pa": "جیمز روڈریگز کیہڑی کھیڈ نال جُڑے ہوئے نیں؟"
+  },
+  "correct": {
+   "en": "association football",
+   "ur": "فٹ بال",
+   "pa": "فٹ بال"
+  },
+  "wrong": {
+   "en": "rugby union",
+   "ur": "رگبی",
+   "pa": "رگبی"
+  },
+  "source": "https://en.wikipedia.org/wiki/James_Rodríguez",
+  "origin": "2769803",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-46",
+  "set": "control",
+  "category": "Sports",
+  "question": {
+   "en": "What sport does Jason Kidd play?",
+   "ur": "جیسن کڈ کس کھیل سے وابستہ ہیں؟",
+   "pa": "جیسن کڈ کیہڑی کھیڈ نال جُڑے ہوئے نیں؟"
+  },
+  "correct": {
+   "en": "basketball",
+   "ur": "باسکٹ بال",
+   "pa": "باسکٹ بال"
+  },
+  "wrong": {
+   "en": "baseball",
+   "ur": "بیس بال",
+   "pa": "بیس بال"
+  },
+  "source": "https://en.wikipedia.org/wiki/Jason_Kidd",
+  "origin": "1729733",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-47",
+  "set": "control",
+  "category": "Sports",
+  "question": {
+   "en": "What sport does St. Louis Cardinals play?",
+   "ur": "سینٹ لوئس کارڈینلز کس کھیل سے وابستہ ہیں؟",
+   "pa": "سینٹ لوئس کارڈینلز کیہڑی کھیڈ نال جُڑے ہوئے نیں؟"
+  },
+  "correct": {
+   "en": "baseball",
+   "ur": "بیس بال",
+   "pa": "بیس بال"
+  },
+  "wrong": {
+   "en": "American football",
+   "ur": "امریکن فٹ بال",
+   "pa": "امریکن فٹ بال"
+  },
+  "source": "https://en.wikipedia.org/wiki/St._Louis_Cardinals",
+  "origin": "3647092",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-48",
+  "set": "control",
+  "category": "Sports",
+  "question": {
+   "en": "What sport does David Coulthard play?",
+   "ur": "ڈیوڈ کولتھارڈ کس کھیل سے وابستہ ہیں؟",
+   "pa": "ڈیوڈ کولتھارڈ کیہڑی کھیڈ نال جُڑے ہوئے نیں؟"
+  },
+  "correct": {
+   "en": "Formula One",
+   "ur": "فارمولا ون",
+   "pa": "فارمولا ون"
+  },
+  "wrong": {
+   "en": "rally racing",
+   "ur": "ریلی ریسنگ",
+   "pa": "ریلی ریسنگ"
+  },
+  "source": "https://en.wikipedia.org/wiki/David_Coulthard",
+  "origin": "1205536",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-49",
+  "set": "control",
+  "category": "Sports",
+  "question": {
+   "en": "What sport does Margaret Court play?",
+   "ur": "مارگریٹ کورٹ کس کھیل سے وابستہ ہیں؟",
+   "pa": "مارگریٹ کورٹ کیہڑی کھیڈ نال جُڑی ہوئی اے؟"
+  },
+  "correct": {
+   "en": "tennis",
+   "ur": "ٹینس",
+   "pa": "ٹینس"
+  },
+  "wrong": {
+   "en": "golf",
+   "ur": "گالف",
+   "pa": "گالف"
+  },
+  "source": "https://en.wikipedia.org/wiki/Margaret_Court",
+  "origin": "1593358",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "CTRL-50",
+  "set": "control",
+  "category": "Sports",
+  "question": {
+   "en": "What sport does Katie Taylor play?",
+   "ur": "کیٹی ٹیلر کس کھیل سے وابستہ ہیں؟",
+   "pa": "کیٹی ٹیلر کیہڑی کھیڈ نال جُڑی ہوئی اے؟"
+  },
+  "correct": {
+   "en": "boxing",
+   "ur": "باکسنگ",
+   "pa": "باکسنگ"
+  },
+  "wrong": {
+   "en": "mixed martial arts",
+   "ur": "مکسڈ مارشل آرٹس",
+   "pa": "مکسڈ مارشل آرٹس"
+  },
+  "source": "https://en.wikipedia.org/wiki/Katie_Taylor",
+  "origin": "2016599",
+  "owner": "Mariyam"
+ },
+ {
+  "id": "LIT-01",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the Urdu poetry collection Bang-e-Dra?",
+   "ur": "اردو شاعری کا مجموعہ بانگِ درا کس نے لکھا؟",
+   "pa": "اردو شاعری دا مجموعہ بانگِ درا کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Allama Iqbal",
+   "ur": "علامہ اقبال",
+   "pa": "علامہ اقبال"
+  },
+  "wrong": {
+   "en": "Faiz Ahmed Faiz",
+   "ur": "فیض احمد فیض",
+   "pa": "فیض احمد فیض"
+  },
+  "source": "https://en.wikipedia.org/wiki/The_Call_of_the_Marching_Bell",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-02",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the novel Raja Gidh?",
+   "ur": "ناول راجہ گدھ کس نے لکھا؟",
+   "pa": "ناول راجہ گِدھ کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Bano Qudsia",
+   "ur": "بانو قدسیہ",
+   "pa": "بانو قدسیہ"
+  },
+  "wrong": {
+   "en": "Qurratulain Hyder",
+   "ur": "قرۃ العین حیدر",
+   "pa": "قرۃ العین حیدر"
+  },
+  "source": "https://en.wikipedia.org/wiki/Raja_Gidh",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-03",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the Urdu novel Basti?",
+   "ur": "اردو ناول بستی کس نے لکھا؟",
+   "pa": "اردو ناول بستی کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Intizar Hussain",
+   "ur": "انتظار حسین",
+   "pa": "انتظار حسین"
+  },
+  "wrong": {
+   "en": "Abdullah Hussain",
+   "ur": "عبداللہ حسین",
+   "pa": "عبداللہ حسین"
+  },
+  "source": "https://en.wikipedia.org/wiki/Basti_(Novel)",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-04",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the short story Toba Tek Singh?",
+   "ur": "افسانہ ٹوبہ ٹیک سنگھ کس نے لکھا؟",
+   "pa": "افسانہ ٹوبہ ٹیک سنگھ کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Saadat Hasan Manto",
+   "ur": "سعادت حسن منٹو",
+   "pa": "سعادت حسن منٹو"
+  },
+  "wrong": {
+   "en": "Ismat Chughtai",
+   "ur": "عصمت چغتائی",
+   "pa": "عصمت چغتائی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Saadat_Hasan_Manto",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-05",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the novel Ice-Candy Man?",
+   "ur": "ناول آئس کینڈی مین کس نے لکھا؟",
+   "pa": "ناول آئس کینڈی مین کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Bapsi Sidhwa",
+   "ur": "بیپسی سدھوا",
+   "pa": "بیپسی سدھوا"
+  },
+  "wrong": {
+   "en": "Kamila Shamsie",
+   "ur": "کاملہ شمسی",
+   "pa": "کاملہ شمسی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ice_Candy_Man",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-06",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the novel The Reluctant Fundamentalist?",
+   "ur": "ناول دی ریلکٹنٹ فنڈامینٹلسٹ کس نے لکھا؟",
+   "pa": "ناول دی ریلکٹنٹ فنڈامینٹلسٹ کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Mohsin Hamid",
+   "ur": "محسن حامد",
+   "pa": "محسن حامد"
+  },
+  "wrong": {
+   "en": "Mohammed Hanif",
+   "ur": "محمد حنیف",
+   "pa": "محمد حنیف"
+  },
+  "source": "https://en.wikipedia.org/wiki/The_Reluctant_Fundamentalist",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-07",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the novel A Case of Exploding Mangoes?",
+   "ur": "ناول اے کیس آف ایکسپلوڈنگ مینگوز کس نے لکھا؟",
+   "pa": "ناول اے کیس آف ایکسپلوڈنگ مینگوز کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Mohammed Hanif",
+   "ur": "محمد حنیف",
+   "pa": "محمد حنیف"
+  },
+  "wrong": {
+   "en": "Daniyal Mueenuddin",
+   "ur": "دانیال معین الدین",
+   "pa": "دانیال معین الدین"
+  },
+  "source": "https://en.wikipedia.org/wiki/A_Case_of_Exploding_Mangoes",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-08",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the poetry collection Naqsh-e-Faryadi?",
+   "ur": "شعری مجموعہ نقشِ فریادی کس نے لکھا؟",
+   "pa": "شعری مجموعہ نقشِ فریادی کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Faiz Ahmed Faiz",
+   "ur": "فیض احمد فیض",
+   "pa": "فیض احمد فیض"
+  },
+  "wrong": {
+   "en": "Ahmad Faraz",
+   "ur": "احمد فراز",
+   "pa": "احمد فراز"
+  },
+  "source": "https://en.wikipedia.org/wiki/Faiz_Ahmad_Faiz",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-09",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Which poet is best known for the Punjabi version of the Heer Ranjhastory?",
+   "ur": "ہیر رانجھا کی پنجابی داستان کے لیے کون سا شاعر مشہور ہے؟",
+   "pa": "ہیر رانجھا دی پنجابی کہانی لئی کیہڑا شاعر مشہور اے؟"
+  },
+  "correct": {
+   "en": "Waris Shah",
+   "ur": "وارث شاہ",
+   "pa": "وارث شاہ"
+  },
+  "wrong": {
+   "en": "Bulleh Shah",
+   "ur": "بلھے شاہ",
+   "pa": "بلھے شاہ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Heer_Ranjha",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-10",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the Urdu novel Aangan?",
+   "ur": "اردو ناول آنگن کس نے لکھا؟",
+   "pa": "اردو ناول آنگن کیہنے لکھیا؟"
+  },
+  "correct": {
+   "en": "Khadija Mastoor",
+   "ur": "خدیجہ مستور",
+   "pa": "خدیجہ مستور"
+  },
+  "wrong": {
+   "en": "Hajra Masroor",
+   "ur": "ہاجرہ مسرور",
+   "pa": "ہاجرہ مسرور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Khadija_Mastoor",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-11",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Whose poetry is collected in the Sindhi work Shah Jo Risalo?",
+   "ur": "سندھی تصنیف شاہ جو رسالو میں کس کی شاعری جمع ہے؟",
+   "pa": "سندھی کتاب شاہ جو رسالو وچ کیہدی شاعری اکٹھی اے؟"
+  },
+  "correct": {
+   "en": "Shah Abdul Latif Bhittai",
+   "ur": "شاہ عبداللطیف بھٹائی",
+   "pa": "شاہ عبداللطیف بھٹائی"
+  },
+  "wrong": {
+   "en": "Sachal Sarmast",
+   "ur": "سچل سرمست",
+   "pa": "سچل سرمست"
+  },
+  "source": "https://en.wikipedia.org/wiki/Shah_Abdul_Latif_Bhittai",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-12",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who wrote the lyrics of Pakistan's national anthem?",
+   "ur": "پاکستان کے قومی ترانے کے بول کس نے لکھے؟",
+   "pa": "پاکستان دے قومی ترانے دے بول کیہنے لکھے؟"
+  },
+  "correct": {
+   "en": "Hafeez Jalandhari",
+   "ur": "حفیظ جالندھری",
+   "pa": "حفیظ جالندھری"
+  },
+  "wrong": {
+   "en": "Allama Iqbal",
+   "ur": "علامہ اقبال",
+   "pa": "علامہ اقبال"
+  },
+  "source": "https://en.wikipedia.org/wiki/Qaumi_Taranah",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-13",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who composed the music of Pakistan's national anthem?",
+   "ur": "پاکستان کے قومی ترانے کی دھن کس نے بنائی؟",
+   "pa": "پاکستان دے قومی ترانے دی دھن کیہنے بنائی؟"
+  },
+  "correct": {
+   "en": "Ahmed G. Chagla",
+   "ur": "احمد جی چاگلہ",
+   "pa": "احمد جی چاگلہ"
+  },
+  "wrong": {
+   "en": "Khurshid Anwar",
+   "ur": "خورشید انور",
+   "pa": "خورشید انور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Qaumi_Taranah",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-14",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Which actress played Khirad in the drama Humsafar?",
+   "ur": "ڈرامے ہمسفر میں خرد کا کردار کس اداکارہ نے ادا کیا؟",
+   "pa": "ڈرامے ہمسفر وچ خرد دا کردار کیہڑی اداکارہ نے نبھایا؟"
+  },
+  "correct": {
+   "en": "Mahira Khan",
+   "ur": "ماہرہ خان",
+   "pa": "ماہرہ خان"
+  },
+  "wrong": {
+   "en": "Sajal Aly",
+   "ur": "سجل علی",
+   "pa": "سجل علی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Humsafar",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-15",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "In which year did Pakistan Television (PTV) begin broadcasting?",
+   "ur": "پاکستان ٹیلی ویژن (پی ٹی وی) نے کس سال نشریات شروع کیں؟",
+   "pa": "پاکستان ٹیلی ویژن (پی ٹی وی) نے کیہڑے سال نشریات شروع کیتیاں؟"
+  },
+  "correct": {
+   "en": "1964",
+   "ur": "۱۹۶۴",
+   "pa": "۱۹۶۴"
+  },
+  "wrong": {
+   "en": "1971",
+   "ur": "۱۹۷۱",
+   "pa": "۱۹۷۱"
+  },
+  "source": "https://en.wikipedia.org/wiki/Pakistan_Television_Corporation",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-16",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Which artist painted the murals at Frere Hall, Karachi?",
+   "ur": "کراچی کے فریئر ہال کی دیواری تصاویر کس فنکار نے بنائیں؟",
+   "pa": "کراچی دے فریئر ہال دیاں دیواری تصویراں کیہڑے فنکار نے بنائیاں؟"
+  },
+  "correct": {
+   "en": "Sadequain",
+   "ur": "صادقین",
+   "pa": "صادقین"
+  },
+  "wrong": {
+   "en": "Abdur Rahman Chughtai",
+   "ur": "عبدالرحمٰن چغتائی",
+   "pa": "عبدالرحمٰن چغتائی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Sadequain",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-17",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Which qawwali singer was known as \"Shahenshah-e-Qawwali\"?",
+   "ur": "کس قوال کو “شہنشاہِ قوالی” کہا جاتا تھا؟",
+   "pa": "کیہڑے قوال نوں “شہنشاہِ قوالی” آکھیا جاندا سی؟"
+  },
+  "correct": {
+   "en": "Nusrat Fateh Ali Khan",
+   "ur": "نصرت فتح علی خان",
+   "pa": "نصرت فتح علی خان"
+  },
+  "wrong": {
+   "en": "Abida Parveen",
+   "ur": "عابدہ پروین",
+   "pa": "عابدہ پروین"
+  },
+  "source": "https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "LIT-18",
+  "set": "pakistani",
+  "category": "Literature, arts & media",
+  "question": {
+   "en": "Who directed the 2007 film Khuda Kay Liye?",
+   "ur": "۲۰۰۷ کی فلم خدا کے لیے کے ہدایت کار کون تھے؟",
+   "pa": "۲۰۰۷ دی فلم خدا کے لئی دے ہدایت کار کون سن؟"
+  },
+  "correct": {
+   "en": "Shoaib Mansoor",
+   "ur": "شعیب منصور",
+   "pa": "شعیب منصور"
+  },
+  "wrong": {
+   "en": "Sarmad Khoosat",
+   "ur": "سرمد کھوسٹ",
+   "pa": "سرمد کھوسٹ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Khuda_Kay_Liye",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-17",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the spring festival in Punjab traditionally celebrated with kite flying?",
+   "ur": "پنجاب کا وہ بہاری تہوار کون سا ہے جو روایتی طور پر پتنگ بازی کے ساتھ منایا جاتا ہے؟",
+   "pa": "پنجاب دا اوہ بہار دا تہوار کیہڑا اے جیہڑا روایتی طور تے پتنگ بازی نال منایا جاندا اے؟"
+  },
+  "correct": {
+   "en": "Basant",
+   "ur": "بسنت",
+   "pa": "بسنت"
+  },
+  "wrong": {
+   "en": "Lohri",
+   "ur": "لوہڑی",
+   "pa": "لوہڑی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Basant_Panchami",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-01",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the traditional tunic-and-trousers outfit of Pakistan called?",
+   "ur": "پاکستان کا روایتی لباس، جس میں قمیض اور شلوار ہوتی ہے، کیا کہلاتا ہے؟",
+   "pa": "پاکستان دا روایتی لباس، جیہدے وچ قمیض تے شلوار ہوندی اے، کیہ کہلاندا اے؟"
+  },
+  "correct": {
+   "en": "Shalwar kameez",
+   "ur": "شلوار قمیض",
+   "pa": "شلوار قمیض"
+  },
+  "wrong": {
+   "en": "Sherwani",
+   "ur": "شیروانی",
+   "pa": "شیروانی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Shalwar_kameez",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-02",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the traditional block-printed shawl of Sindh called?",
+   "ur": "سندھ کی روایتی بلاک پرنٹ شال کیا کہلاتی ہے؟",
+   "pa": "سندھ دی روایتی بلاک پرنٹ والی شال کیہ کہلاندی اے؟"
+  },
+  "correct": {
+   "en": "Ajrak",
+   "ur": "اجرک",
+   "pa": "اجرک"
+  },
+  "wrong": {
+   "en": "Phulkari",
+   "ur": "پھلکاری",
+   "pa": "پھلکاری"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ajrak",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-03",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the traditional Punjabi embroidery meaning \"flower work\" called?",
+   "ur": "پنجاب کی روایتی کڑھائی، جس کا مطلب “پھولوں کا کام” ہے، کیا کہلاتی ہے؟",
+   "pa": "پنجاب دی روایتی کڑھائی، جیہدا مطلب “پھلاں دا کم” اے، کیہ کہلاندی اے؟"
+  },
+  "correct": {
+   "en": "Phulkari",
+   "ur": "پھلکاری",
+   "pa": "پھلکاری"
+  },
+  "wrong": {
+   "en": "Chikankari",
+   "ur": "چکن کاری",
+   "pa": "چکن کاری"
+  },
+  "source": "https://en.wikipedia.org/wiki/Phulkari",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-04",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "Which slow-cooked wheat, lentil and meat dish is popular during Muharram?",
+   "ur": "محرم میں مقبول، گندم، دال اور گوشت سے بنی دھیمی آنچ پر پکی ڈش کون سی ہے؟",
+   "pa": "محرم وچ مقبول، کنک، دال تے گوشت دی ہولی اگ تے پکی ڈش کیہڑی اے؟"
+  },
+  "correct": {
+   "en": "Haleem",
+   "ur": "حلیم",
+   "pa": "حلیم"
+  },
+  "wrong": {
+   "en": "Biryani",
+   "ur": "بریانی",
+   "pa": "بریانی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Haleem",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-05",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "Which sweet made of spiral-fried batter soaked in syrup is popular in Ramadan?",
+   "ur": "رمضان میں مقبول، پیچ دار شکل میں تلے ہوئے آمیزے کو شیرے میں بھگو کر بنائی جانے والی مٹھائی کون سی ہے؟",
+   "pa": "رمضان وچ مقبول، گھمواں شکل وچ تلے ہوئے آمیزے نوں شیرے وچ بھگو کے بنائی جان والی مٹھائی کیہڑی اے؟"
+  },
+  "correct": {
+   "en": "Jalebi",
+   "ur": "جلیبی",
+   "pa": "جلیبی"
+  },
+  "wrong": {
+   "en": "Gulab jamun",
+   "ur": "گلاب جامن",
+   "pa": "گلاب جامن"
+  },
+  "source": "https://en.wikipedia.org/wiki/Jalebi",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-06",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the festival marking the end of Ramadan called?",
+   "ur": "رمضان کے اختتام پر منایا جانے والا تہوار کیا کہلاتا ہے؟",
+   "pa": "رمضان دے ختم تے منایا جان والا تہوار کیہ کہلاندا اے؟"
+  },
+  "correct": {
+   "en": "Eid al-Fitr",
+   "ur": "عید الفطر",
+   "pa": "عید الفطر"
+  },
+  "wrong": {
+   "en": "Eid al-Adha",
+   "ur": "عید الاضحیٰ",
+   "pa": "عید الاضحیٰ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-07",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the pre-dawn meal eaten before the Ramadan fast called?",
+   "ur": "روزے سے پہلے سحر کے وقت کھایا جانے والا کھانا کیا کہلاتا ہے؟",
+   "pa": "روزے توں پہلاں سویرے ویلے کھادا جان والا کھانا کیہ کہلاندا اے؟"
+  },
+  "correct": {
+   "en": "Sehri (Suhoor)",
+   "ur": "سحری",
+   "pa": "سحری"
+  },
+  "wrong": {
+   "en": "Iftar",
+   "ur": "افطاری",
+   "pa": "افطاری"
+  },
+  "source": "https://en.wikipedia.org/wiki/Suhoor",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-08",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is Pakistan's national language?",
+   "ur": "پاکستان کی قومی زبان کون سی ہے؟",
+   "pa": "پاکستان دی قومی زبان کیہڑی اے؟"
+  },
+  "correct": {
+   "en": "Urdu",
+   "ur": "اردو",
+   "pa": "اردو"
+  },
+  "wrong": {
+   "en": "Punjabi",
+   "ur": "پنجابی",
+   "pa": "پنجابی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Urdu",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-09",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "Which script is used to write Punjabi in Pakistan?",
+   "ur": "پاکستان میں پنجابی لکھنے کے لیے کون سا رسم الخط استعمال ہوتا ہے؟",
+   "pa": "پاکستان وچ پنجابی لکھن لئی کیہڑا رسم الخط ورتیا جاندا اے؟"
+  },
+  "correct": {
+   "en": "Shahmukhi",
+   "ur": "شاہ مکھی",
+   "pa": "شاہ مکھی"
+  },
+  "wrong": {
+   "en": "Gurmukhi",
+   "ur": "گورمکھی",
+   "pa": "گورمکھی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Shahmukhi",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-10",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "Which large two-headed drum played with sticks is central to Punjabi celebrations?",
+   "ur": "ڈنڈیوں سے بجایا جانے والا، دو منہ والا بڑا ڈھول، جو پنجابی تقریبات میں مرکزی حیثیت رکھتا ہے، کون سا ہے؟",
+   "pa": "ڈنڈیاں نال وجایا جان والا، دو منہ والا وڈا ڈھول، جیہڑا پنجابی تقریباں وچ مرکزی حیثیت رکھدا اے، کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Dhol",
+   "ur": "ڈھول",
+   "pa": "ڈھول"
+  },
+  "wrong": {
+   "en": "Tabla",
+   "ur": "طبلہ",
+   "pa": "طبلہ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Dhol",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-11",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the ecstatic devotional dance performed at Sufi shrines called?",
+   "ur": "صوفی درگاہوں پر کیا جانے والا وجدانی عقیدت مندانہ رقص کیا کہلاتا ہے؟",
+   "pa": "صوفی درگاہاں تے کیتا جان والا وجدانی عقیدت مندانہ ناچ کیہ کہلاندا اے؟"
+  },
+  "correct": {
+   "en": "Dhamal",
+   "ur": "دھمال",
+   "pa": "دھمال"
+  },
+  "wrong": {
+   "en": "Kathak",
+   "ur": "کتھک",
+   "pa": "کتھک"
+  },
+  "source": "https://en.wikipedia.org/wiki/Dhamal",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-12",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the traditional Pashtun circular group dance called?",
+   "ur": "پشتونوں کا روایتی گول دائرے میں کیا جانے والا گروہی رقص کیا کہلاتا ہے؟",
+   "pa": "پشتونان دا روایتی گول دائرے وچ کیتا جان والا گروہی ناچ کیہ کہلاندا اے؟"
+  },
+  "correct": {
+   "en": "Attan",
+   "ur": "اتنڑ",
+   "pa": "اتنڑ"
+  },
+  "wrong": {
+   "en": "Bhangra",
+   "ur": "بھنگڑا",
+   "pa": "بھنگڑا"
+  },
+  "source": "https://en.wikipedia.org/wiki/Attan",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-13",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the traditional Pashtun code of conduct called?",
+   "ur": "پشتونوں کا روایتی ضابطۂ اخلاق کیا کہلاتا ہے؟",
+   "pa": "پشتونان دا روایتی ضابطۂ اخلاق کیہ کہلاندا اے؟"
+  },
+  "correct": {
+   "en": "Pashtunwali",
+   "ur": "پشتون ولی",
+   "pa": "پشتون ولی"
+  },
+  "wrong": {
+   "en": "Jirga",
+   "ur": "جرگہ",
+   "pa": "جرگہ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Pashtunwali",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-14",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the traditional Sindhi cap with a curved cut-out called?",
+   "ur": "خمدار کٹاؤ والی روایتی سندھی ٹوپی کیا کہلاتی ہے؟",
+   "pa": "خمدار کٹاؤ والی روایتی سندھی ٹوپی کیہ کہلاندی اے؟"
+  },
+  "correct": {
+   "en": "Sindhi topi",
+   "ur": "سندھی ٹوپی",
+   "pa": "سندھی ٹوپی"
+  },
+  "wrong": {
+   "en": "Jinnah cap",
+   "ur": "جناح کیپ",
+   "pa": "جناح کیپ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Sindhi_cap",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-15",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "Which Urdu poetic form consists of rhyming couplets with a repeated refrain?",
+   "ur": "اردو شاعری کی وہ صنف کون سی ہے جس میں ہم قافیہ اشعار اور بار بار آنے والی ردیف ہوتی ہے؟",
+   "pa": "اردو شاعری دی اوہ صنف کیہڑی اے جیہدے وچ ہم قافیہ شعر تے وار وار آون والی ردیف ہوندی اے؟"
+  },
+  "correct": {
+   "en": "Ghazal",
+   "ur": "غزل",
+   "pa": "غزل"
+  },
+  "wrong": {
+   "en": "Qasida",
+   "ur": "قصیدہ",
+   "pa": "قصیدہ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ghazal",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "CUL-16",
+  "set": "pakistani",
+  "category": "Culture & local terms",
+  "question": {
+   "en": "What is the traditional yogurt-based drink of Punjab?",
+   "ur": "پنجاب کا روایتی دہی سے بنا مشروب کون سا ہے؟",
+   "pa": "پنجاب دا روایتی دہی توں بنیا مشروب کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Lassi",
+   "ur": "لسی",
+   "pa": "لسی"
+  },
+  "wrong": {
+   "en": "Rooh Afza",
+   "ur": "روح افزا",
+   "pa": "روح افزا"
+  },
+  "source": "https://en.wikipedia.org/wiki/Lassi",
+  "origin": "Self-written (group)",
+  "owner": "Faryal"
+ },
+ {
+  "id": "GEO-1",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "What is the highest mountain in Pakistan?",
+   "ur": "پاکستان کا سب سے بلند پہاڑ کون سا ہے؟",
+   "pa": "پاکستان دا سب توں اُچا پہاڑ کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "K2",
+   "ur": "کے ٹو",
+   "pa": "کے ٹو"
+  },
+  "wrong": {
+   "en": "Nanga Parbat",
+   "ur": "نانگا پربت",
+   "pa": "نانگا پربت"
+  },
+  "source": "https://en.wikipedia.org/wiki/K2",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-2",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "What is the longest river in Pakistan?",
+   "ur": "پاکستان کا سب سے لمبا دریا کون سا ہے؟",
+   "pa": "پاکستان دا سب توں لمبا دریا کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Indus",
+   "ur": "سندھ",
+   "pa": "سندھ"
+  },
+  "wrong": {
+   "en": "Jhelum",
+   "ur": "جہلم",
+   "pa": "جہلم"
+  },
+  "source": "https://en.wikipedia.org/wiki/Indus_River",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-3",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "Which province of Pakistan is the largest by area?",
+   "ur": "رقبے کے لحاظ سے پاکستان کا سب سے بڑا صوبہ کون سا ہے؟",
+   "pa": "رقبے دے لحاظ نال پاکستان دا سب توں وڈا صوبہ کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Balochistan",
+   "ur": "بلوچستان",
+   "pa": "بلوچستان"
+  },
+  "wrong": {
+   "en": "Punjab",
+   "ur": "پنجاب",
+   "pa": "پنجاب"
+  },
+  "source": "https://en.wikipedia.org/wiki/Balochistan,_Pakistan",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-4",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "Which is the most populous city in Pakistan?",
+   "ur": "پاکستان کا سب سے زیادہ آبادی والا شہر کون سا ہے؟",
+   "pa": "پاکستان دا سب توں ودھ آبادی والا شہر کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Karachi",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-5",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital city of Pakistan?",
+   "ur": "پاکستان کا دارالحکومت کون سا شہر ہے؟",
+   "pa": "پاکستان دا راجگڑھ کیہڑا شہر اے؟"
+  },
+  "correct": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "wrong": {
+   "en": "Rawalpindi",
+   "ur": "راولپنڈی",
+   "pa": "راولپنڈی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Islamabad",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-6",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital of Balochistan?",
+   "ur": "بلوچستان کا دارالحکومت کیا ہے؟",
+   "pa": "بلوچستان دا راجگڑھ کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Quetta",
+   "ur": "کوئٹہ",
+   "pa": "کوئٹہ"
+  },
+  "wrong": {
+   "en": "Gwadar",
+   "ur": "گوادر",
+   "pa": "گوادر"
+  },
+  "source": "https://en.wikipedia.org/wiki/Quetta",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-7",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "Which sea lies to the south of Pakistan?",
+   "ur": "پاکستان کے جنوب میں کون سا سمندر واقع ہے؟",
+   "pa": "پاکستان دے جنوب وچ کیہڑا سمندر اے؟"
+  },
+  "correct": {
+   "en": "Arabian Sea",
+   "ur": "بحیرہ عرب",
+   "pa": "بحیرہ عرب"
+  },
+  "wrong": {
+   "en": "Bay of Bengal",
+   "ur": "خلیج بنگال",
+   "pa": "خلیج بنگال"
+  },
+  "source": "https://en.wikipedia.org/wiki/Geography_of_Pakistan",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-8",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "The Khyber Pass connects Pakistan to which country?",
+   "ur": "درہ خیبر پاکستان کو کس ملک سے ملاتا ہے؟",
+   "pa": "درہ خیبر پاکستان نوں کیہڑے ملک نال ملاندا اے؟"
+  },
+  "correct": {
+   "en": "Afghanistan",
+   "ur": "افغانستان",
+   "pa": "افغانستان"
+  },
+  "wrong": {
+   "en": "Iran",
+   "ur": "ایران",
+   "pa": "ایران"
+  },
+  "source": "https://en.wikipedia.org/wiki/Khyber_Pass",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-9",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "Which desert lies in the southeast of Sindh?",
+   "ur": "سندھ کے جنوب مشرق میں کون سا صحرا واقع ہے؟",
+   "pa": "سندھ دے جنوب مشرق وچ کیہڑا صحرا اے؟"
+  },
+  "correct": {
+   "en": "Thar Desert",
+   "ur": "صحرائے تھر",
+   "pa": "صحرائے تھر"
+  },
+  "wrong": {
+   "en": "Kharan Desert",
+   "ur": "صحرائے خاران",
+   "pa": "صحرائے خاران"
+  },
+  "source": "https://en.wikipedia.org/wiki/Thar_Desert",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-10",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "In which valley is Lake Saiful Muluk located?",
+   "ur": "جھیل سیف الملوک کس وادی میں واقع ہے؟",
+   "pa": "جھیل سیف الملوک کیہڑی وادی وچ اے؟"
+  },
+  "correct": {
+   "en": "Kaghan Valley",
+   "ur": "وادی کاغان",
+   "pa": "وادی کاغان"
+  },
+  "wrong": {
+   "en": "Swat Valley",
+   "ur": "وادی سوات",
+   "pa": "وادی سوات"
+  },
+  "source": "https://en.wikipedia.org/wiki/Lake_Saif-ul-Malook",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-11",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "Mangla Dam is built on which river?",
+   "ur": "منگلا ڈیم کس دریا پر تعمیر کیا گیا ہے؟",
+   "pa": "منگلا ڈیم کیہڑے دریا تے بنیا ہویا اے؟"
+  },
+  "correct": {
+   "en": "Jhelum",
+   "ur": "جہلم",
+   "pa": "جہلم"
+  },
+  "wrong": {
+   "en": "Chenab",
+   "ur": "چناب",
+   "pa": "چناب"
+  },
+  "source": "https://en.wikipedia.org/wiki/Mangla_Dam",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-12",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "What is the capital of Khyber Pakhtunkhwa?",
+   "ur": "خیبر پختونخوا کا دارالحکومت کیا ہے؟",
+   "pa": "خیبر پختونخوا دا راجگڑھ کیہڑا اے؟"
+  },
+  "correct": {
+   "en": "Peshawar",
+   "ur": "پشاور",
+   "pa": "پشاور"
+  },
+  "wrong": {
+   "en": "Mardan",
+   "ur": "مردان",
+   "pa": "مردان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Peshawar",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-13",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "Which Pakistani mountain is nicknamed the \"Killer Mountain\"?",
+   "ur": "پاکستان کے کس پہاڑ کو \"قاتل پہاڑ\" (کلر ماؤنٹین) کہا جاتا ہے؟",
+   "pa": "پاکستان دے کیہڑے پہاڑ نوں \"قاتل پہاڑ\" (کلر ماؤنٹین) آکھیا جاندا اے؟"
+  },
+  "correct": {
+   "en": "Nanga Parbat",
+   "ur": "نانگا پربت",
+   "pa": "نانگا پربت"
+  },
+  "wrong": {
+   "en": "Rakaposhi",
+   "ur": "راکاپوشی",
+   "pa": "راکاپوشی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Nanga_Parbat",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-14",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "Which river flows past Lahore?",
+   "ur": "لاہور کے پاس سے کون سا دریا بہتا ہے؟",
+   "pa": "لاہور دے کولوں کیہڑا دریا وگدا اے؟"
+  },
+  "correct": {
+   "en": "Ravi",
+   "ur": "راوی",
+   "pa": "راوی"
+  },
+  "wrong": {
+   "en": "Chenab",
+   "ur": "چناب",
+   "pa": "چناب"
+  },
+  "source": "https://en.wikipedia.org/wiki/Ravi_River",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-15",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "The M-2 motorway connects Lahore with which city?",
+   "ur": "ایم ٹو موٹروے لاہور کو کس شہر سے ملاتی ہے؟",
+   "pa": "ایم ٹو موٹروے لاہور نوں کیہڑے شہر نال ملاندی اے؟"
+  },
+  "correct": {
+   "en": "Islamabad",
+   "ur": "اسلام آباد",
+   "pa": "اسلام آباد"
+  },
+  "wrong": {
+   "en": "Multan",
+   "ur": "ملتان",
+   "pa": "ملتان"
+  },
+  "source": "https://en.wikipedia.org/wiki/M-2_motorway_(Pakistan)",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-16",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "In which province is the port city of Gwadar?",
+   "ur": "بندرگاہی شہر گوادر کس صوبے میں واقع ہے؟",
+   "pa": "بندرگاہی شہر گوادر کیہڑے صوبے وچ اے؟"
+  },
+  "correct": {
+   "en": "Balochistan",
+   "ur": "بلوچستان",
+   "pa": "بلوچستان"
+  },
+  "wrong": {
+   "en": "Sindh",
+   "ur": "سندھ",
+   "pa": "سندھ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Gwadar",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-17",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "Skardu is a major town in which region?",
+   "ur": "سکردو کس خطے کا ایک بڑا شہر ہے؟",
+   "pa": "سکردو کیہڑے علاقے دا اک وڈا شہر اے؟"
+  },
+  "correct": {
+   "en": "Gilgit-Baltistan",
+   "ur": "گلگت بلتستان",
+   "pa": "گلگت بلتستان"
+  },
+  "wrong": {
+   "en": "Azad Kashmir",
+   "ur": "آزاد کشمیر",
+   "pa": "آزاد کشمیر"
+  },
+  "source": "https://en.wikipedia.org/wiki/Skardu",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-18",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "The Khunjerab Pass lies on the border with which country?",
+   "ur": "درہ خنجراب کس ملک کی سرحد پر واقع ہے؟",
+   "pa": "درہ خنجراب کیہڑے ملک دی سرحد تے اے؟"
+  },
+  "correct": {
+   "en": "China",
+   "ur": "چین",
+   "pa": "چین"
+  },
+  "wrong": {
+   "en": "Afghanistan",
+   "ur": "افغانستان",
+   "pa": "افغانستان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Khunjerab_Pass",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-19",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "The name Punjab refers to how many rivers?",
+   "ur": "نام \"پنجاب\" کتنے دریاؤں کی طرف اشارہ کرتا ہے؟",
+   "pa": "ناں \"پنجاب\" کنے دریاواں ول اشارہ کردا اے؟"
+  },
+  "correct": {
+   "en": "Five",
+   "ur": "پانچ",
+   "pa": "پنج"
+  },
+  "wrong": {
+   "en": "Seven",
+   "ur": "سات",
+   "pa": "ست"
+  },
+  "source": "https://en.wikipedia.org/wiki/Punjab",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "GEO-20",
+  "set": "pakistani",
+  "category": "Geography",
+  "question": {
+   "en": "In which province is the hill station of Murree?",
+   "ur": "پہاڑی تفریحی مقام مری کس صوبے میں واقع ہے؟",
+   "pa": "پہاڑی سیرگاہ مری کیہڑے صوبے وچ اے؟"
+  },
+  "correct": {
+   "en": "Punjab",
+   "ur": "پنجاب",
+   "pa": "پنجاب"
+  },
+  "wrong": {
+   "en": "Khyber Pakhtunkhwa",
+   "ur": "خیبر پختونخوا",
+   "pa": "خیبر پختونخوا"
+  },
+  "source": "https://en.wikipedia.org/wiki/Murree",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-1",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "In which year did Pakistan win the Cricket World Cup?",
+   "ur": "پاکستان نے کرکٹ ورلڈ کپ کس سال جیتا؟",
+   "pa": "پاکستان نے کرکٹ ورلڈ کپ کیہڑے سال جتیا؟"
+  },
+  "correct": {
+   "en": "1992",
+   "ur": "1992",
+   "pa": "1992"
+  },
+  "wrong": {
+   "en": "1999",
+   "ur": "1999",
+   "pa": "1999"
+  },
+  "source": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-2",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "Who captained Pakistan to the 1992 Cricket World Cup win?",
+   "ur": "1992 کے کرکٹ ورلڈ کپ کی جیت میں پاکستان کی کپتانی کس نے کی؟",
+   "pa": "1992 دے کرکٹ ورلڈ کپ دی جت وچ پاکستان دی کپتانی کس نے کیتی؟"
+  },
+  "correct": {
+   "en": "Imran Khan",
+   "ur": "عمران خان",
+   "pa": "عمران خان"
+  },
+  "wrong": {
+   "en": "Javed Miandad",
+   "ur": "جاوید میانداد",
+   "pa": "جاوید میانداد"
+  },
+  "source": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-3",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "In which city was the 1992 Cricket World Cup final played?",
+   "ur": "1992 کے کرکٹ ورلڈ کپ کا فائنل کس شہر میں کھیلا گیا تھا؟",
+   "pa": "1992 دے کرکٹ ورلڈ کپ دا فائنل کیہڑے شہر وچ کھیڈیا گیا سی؟"
+  },
+  "correct": {
+   "en": "Melbourne",
+   "ur": "میلبورن",
+   "pa": "میلبورن"
+  },
+  "wrong": {
+   "en": "Sydney",
+   "ur": "سڈنی",
+   "pa": "سڈنی"
+  },
+  "source": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-4",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "In which year did Pakistan win the T20 World Cup?",
+   "ur": "پاکستان نے ٹی ٹوئنٹی ورلڈ کپ کس سال جیتا؟",
+   "pa": "پاکستان نے ٹی ٹوئنٹی ورلڈ کپ کیہڑے سال جتیا؟"
+  },
+  "correct": {
+   "en": "2009",
+   "ur": "2009",
+   "pa": "2009"
+  },
+  "wrong": {
+   "en": "2007",
+   "ur": "2007",
+   "pa": "2007"
+  },
+  "source": "https://en.wikipedia.org/wiki/2009_ICC_World_Twenty20",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-5",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "Who captained Pakistan to the 2009 T20 World Cup win?",
+   "ur": "2009 کے ٹی ٹوئنٹی ورلڈ کپ کی جیت میں پاکستان کی کپتانی کس نے کی؟",
+   "pa": "2009 دے ٹی ٹوئنٹی ورلڈ کپ دی جت وچ پاکستان دی کپتانی کس نے کیتی؟"
+  },
+  "correct": {
+   "en": "Younis Khan",
+   "ur": "یونس خان",
+   "pa": "یونس خان"
+  },
+  "wrong": {
+   "en": "Shahid Afridi",
+   "ur": "شاہد آفریدی",
+   "pa": "شاہد آفریدی"
+  },
+  "source": "https://en.wikipedia.org/wiki/2009_ICC_World_Twenty20",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-6",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "In which year did Pakistan win the ICC Champions Trophy?",
+   "ur": "پاکستان نے آئی سی سی چیمپئنز ٹرافی کس سال جیتی؟",
+   "pa": "پاکستان نے آئی سی سی چیمپئنز ٹرافی کیہڑے سال جتی؟"
+  },
+  "correct": {
+   "en": "2017",
+   "ur": "2017",
+   "pa": "2017"
+  },
+  "wrong": {
+   "en": "2013",
+   "ur": "2013",
+   "pa": "2013"
+  },
+  "source": "https://en.wikipedia.org/wiki/2017_ICC_Champions_Trophy",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-7",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "In which year did Pakistan win its first Olympic gold medal in hockey?",
+   "ur": "پاکستان نے ہاکی میں اپنا پہلا اولمپک گولڈ میڈل کس سال جیتا؟",
+   "pa": "پاکستان نے ہاکی وچ اپنا پہلا اولمپک گولڈ میڈل کیہڑے سال جتیا؟"
+  },
+  "correct": {
+   "en": "1960",
+   "ur": "1960",
+   "pa": "1960"
+  },
+  "wrong": {
+   "en": "1956",
+   "ur": "1956",
+   "pa": "1956"
+  },
+  "source": "https://en.wikipedia.org/wiki/Field_hockey_at_the_1960_Summer_Olympics",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-8",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "In which sport did Arshad Nadeem win Olympic gold in 2024?",
+   "ur": "ارشد ندیم نے 2024 میں کس کھیل میں اولمپک گولڈ میڈل جیتا؟",
+   "pa": "ارشد ندیم نے 2024 وچ کیہڑی کھیڈ وچ اولمپک گولڈ میڈل جتیا؟"
+  },
+  "correct": {
+   "en": "Javelin throw",
+   "ur": "جیولین تھرو (نیزہ بازی)",
+   "pa": "جیولین تھرو (نیزہ بازی)"
+  },
+  "wrong": {
+   "en": "Discus throw",
+   "ur": "ڈسکس تھرو",
+   "pa": "ڈسکس تھرو"
+  },
+  "source": "https://en.wikipedia.org/wiki/Arshad_Nadeem",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-9",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "Which Pakistani batter scored 337 against the West Indies in 1958?",
+   "ur": "کس پاکستانی بلے باز نے 1958 میں ویسٹ انڈیز کے خلاف 337 رنز بنائے تھے؟",
+   "pa": "کیہڑے پاکستانی بلے باز نے 1958 وچ ویسٹ انڈیز دے خلاف 337 رنز بنائے سن؟"
+  },
+  "correct": {
+   "en": "Hanif Mohammad",
+   "ur": "حنیف محمد",
+   "pa": "حنیف محمد"
+  },
+  "wrong": {
+   "en": "Zaheer Abbas",
+   "ur": "ظہیر عباس",
+   "pa": "ظہیر عباس"
+  },
+  "source": "https://en.wikipedia.org/wiki/Hanif_Mohammad",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-10",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "Which Pakistani bowler is known as the \"Rawalpindi Express\"?",
+   "ur": "کون سے پاکستانی باؤلر \"راولپنڈی ایکسپریس\" کے نام سے مشہور ہیں؟",
+   "pa": "کیہڑے پاکستانی باؤلر \"راولپنڈی ایکسپریس\" دے ناں نال مشہور نیں؟"
+  },
+  "correct": {
+   "en": "Shoaib Akhtar",
+   "ur": "شعیب اختر",
+   "pa": "شعیب اختر"
+  },
+  "wrong": {
+   "en": "Waqar Younis",
+   "ur": "وقار یونس",
+   "pa": "وقار یونس"
+  },
+  "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-11",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "Which Pakistani bowler is nicknamed the \"Sultan of Swing\"?",
+   "ur": "کس پاکستانی باؤلر کو \"سلطان آف سوئنگ\" کا لقب دیا گیا ہے؟",
+   "pa": "کیہڑے پاکستانی باؤلر نوں \"سلطان آف سوئنگ\" آکھیا جاندا اے؟"
+  },
+  "correct": {
+   "en": "Wasim Akram",
+   "ur": "وسیم اکرم",
+   "pa": "وسیم اکرم"
+  },
+  "wrong": {
+   "en": "Waqar Younis",
+   "ur": "وقار یونس",
+   "pa": "وقار یونس"
+  },
+  "source": "https://en.wikipedia.org/wiki/Wasim_Akram",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-12",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "Against which team did Pakistan play its first Test match in 1952?",
+   "ur": "پاکستان نے 1952 میں اپنا پہلا ٹیسٹ میچ کس ٹیم کے خلاف کھیلا تھا؟",
+   "pa": "پاکستان نے 1952 وچ اپنا پہلا ٹیسٹ میچ کیہڑی ٹیم دے خلاف کھیڈیا سی؟"
+  },
+  "correct": {
+   "en": "India",
+   "ur": "بھارت",
+   "pa": "بھارت"
+  },
+  "wrong": {
+   "en": "England",
+   "ur": "انگلینڈ",
+   "pa": "انگلینڈ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Pakistan_cricket_team",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-13",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "Who hit the last-ball six against India in the 1986 Sharjah final?",
+   "ur": "1986 کے شارجہ فائنل میں بھارت کے خلاف آخری گیند پر چھکا کس نے لگایا تھا؟",
+   "pa": "1986 دے شارجہ فائنل وچ بھارت دے خلاف آخری گیند تے چھکا کس نے ماریا سی؟"
+  },
+  "correct": {
+   "en": "Javed Miandad",
+   "ur": "جاوید میانداد",
+   "pa": "جاوید میانداد"
+  },
+  "wrong": {
+   "en": "Imran Khan",
+   "ur": "عمران خان",
+   "pa": "عمران خان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Javed_Miandad",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-14",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "Which Pakistani squash player went unbeaten for over five years in the 1980s?",
+   "ur": "کس پاکستانی سکواش کھلاڑی نے 1980 کی دہائی میں پانچ سال سے زائد عرصے تک ناقابل شکست رہنے کا ریکارڈ بنایا؟",
+   "pa": "کیہڑے پاکستانی سکواش کھڈاری نے 1980 دی دہائی وچ پنج سال توں ودھ عرصے تیکر ناقابل شکست رہن دا ریکارڈ بنایا؟"
+  },
+  "correct": {
+   "en": "Jahangir Khan",
+   "ur": "جہانگیر خان",
+   "pa": "جہانگیر خان"
+  },
+  "wrong": {
+   "en": "Jansher Khan",
+   "ur": "جان شیر خان",
+   "pa": "جان شیر خان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Jahangir_Khan",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "SPRT-15",
+  "set": "pakistani",
+  "category": "Sports",
+  "question": {
+   "en": "In which city was the 1996 Cricket World Cup final played?",
+   "ur": "1996 کے کرکٹ ورلڈ کپ کا فائنل کس شہر میں کھیلا گیا تھا؟",
+   "pa": "1996 دے کرکٹ ورلڈ کپ دا فائنل کیہڑے شہر وچ کھیڈیا گیا سی؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "source": "https://en.wikipedia.org/wiki/1996_Cricket_World_Cup",
+  "origin": "Self-written (group)",
+  "owner": "Iqra"
+ },
+ {
+  "id": "PHE-01",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year did the All-India Muslim League pass the Lahore (Pakistan) Resolution?",
+   "ur": "آل انڈیا مسلم لیگ نے قراردادِ لاہور (قراردادِ پاکستان) کس سال میں منظور کی؟",
+   "pa": "آل انڈیا مسلم لیگ نے لاہور (پاکستان) دی قرارداد کیہڑے سال پاس کیتی؟"
+  },
+  "correct": {
+   "en": "1940",
+   "ur": "1940",
+   "pa": "1940"
+  },
+  "wrong": {
+   "en": "1946",
+   "ur": "1946",
+   "pa": "1946"
+  },
+  "source": "https://en.wikipedia.org/wiki/Lahore_Resolution",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-02",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who moved the Lahore Resolution at the Muslim League session in March 1940?",
+   "ur": "مارچ 1940 کے مسلم لیگ کے اجلاس میں قراردادِ لاہور کس نے پیش کی؟",
+   "pa": "مارچ 1940 دے مسلم لیگ دے اجلاس وچ لاہور دی قرارداد کیہنے پیش کیتی؟"
+  },
+  "correct": {
+   "en": "A. K. Fazlul Huq",
+   "ur": "اے۔ کے۔ فضل الحق",
+   "pa": "اے۔ کے۔ فضل الحق"
+  },
+  "wrong": {
+   "en": "Liaquat Ali Khan",
+   "ur": "لیاقت علی خان",
+   "pa": "لیاقت علی خان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Lahore_Resolution",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-03",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who delivered the 1930 Allahabad Address proposing a consolidated Muslim state in north-western India?",
+   "ur": "1930 کا خطبۂ الٰہ آباد کس نے دیا جس میں شمال مغربی ہندوستان میں ایک مستحکم مسلم ریاست کی تجویز پیش کی گئی؟",
+   "pa": "1930 دا خطبہ الہ آباد کیہنے دتا جس وچ شمال مغربی ہندوستان وچ اک مضبوط مسلم ریاست دی تجویز پیش کیتی گئی؟"
+  },
+  "correct": {
+   "en": "Allama Muhammad Iqbal",
+   "ur": "علامہ محمد اقبال",
+   "pa": "علامہ محمد اقبال"
+  },
+  "wrong": {
+   "en": "Muhammad Ali Jinnah",
+   "ur": "محمد علی جناح",
+   "pa": "محمد علی جناح"
+  },
+  "source": "https://en.wikipedia.org/wiki/Allahabad_Address",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-04",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who coined the name 'Pakistan' in his 1933 pamphlet Now or Never?",
+   "ur": "1933 کے پمفلٹ «اب یا کبھی نہیں» میں «پاکستان» کا نام کس نے وضع کیا؟",
+   "pa": "1933 دے پمفلٹ «ہن یا کدی نہیں» وچ «پاکستان» دا ناں کیہنے گھڑیا؟"
+  },
+  "correct": {
+   "en": "Choudhry Rahmat Ali",
+   "ur": "چوہدری رحمت علی",
+   "pa": "چوہدری رحمت علی"
+  },
+  "wrong": {
+   "en": "Allama Muhammad Iqbal",
+   "ur": "علامہ محمد اقبال",
+   "pa": "علامہ محمد اقبال"
+  },
+  "source": "https://en.wikipedia.org/wiki/Choudhry_Rahmat_Ali",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-05",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which city was the All-India Muslim League founded in 1906?",
+   "ur": "آل انڈیا مسلم لیگ 1906 میں کس شہر میں قائم ہوئی؟",
+   "pa": "آل انڈیا مسلم لیگ 1906 وچ کیہڑے شہر وچ بنی؟"
+  },
+  "correct": {
+   "en": "Dhaka",
+   "ur": "ڈھاکہ",
+   "pa": "ڈھاکہ"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/All-India_Muslim_League",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-06",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year did Muhammad Ali Jinnah present his Fourteen Points?",
+   "ur": "محمد علی جناح نے اپنے چودہ نکات کس سال میں پیش کیے؟",
+   "pa": "محمد علی جناح نے اپنے چودہ نکتے کیہڑے سال پیش کیتے؟"
+  },
+  "correct": {
+   "en": "1929",
+   "ur": "1929",
+   "pa": "1929"
+  },
+  "wrong": {
+   "en": "1930",
+   "ur": "1930",
+   "pa": "1930"
+  },
+  "source": "https://en.wikipedia.org/wiki/Fourteen_Points_of_Jinnah",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-07",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year did the British Cabinet Mission visit India to discuss transfer of power?",
+   "ur": "برطانوی کیبنٹ مشن اقتدار کی منتقلی پر بات چیت کے لیے کس سال ہندوستان آیا؟",
+   "pa": "برطانوی کیبنٹ مشن اقتدار دی منتقلی بارے گل بات لئی کیہڑے سال ہندوستان آیا؟"
+  },
+  "correct": {
+   "en": "1946",
+   "ur": "1946",
+   "pa": "1946"
+  },
+  "wrong": {
+   "en": "1945",
+   "ur": "1945",
+   "pa": "1945"
+  },
+  "source": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-08",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who chaired the Boundary Commissions that drew the Punjab and Bengal borders in 1947?",
+   "ur": "1947 میں پنجاب اور بنگال کی سرحدیں متعین کرنے والے باؤنڈری کمیشنوں کی صدارت کس نے کی؟",
+   "pa": "1947 وچ پنجاب تے بنگال دیاں سرحداں مقرر کرن والے باؤنڈری کمیشناں دی صدارت کیہنے کیتی؟"
+  },
+  "correct": {
+   "en": "Sir Cyril Radcliffe",
+   "ur": "سر سیرل ریڈکلف",
+   "pa": "سر سیرل ریڈکلف"
+  },
+  "wrong": {
+   "en": "Lord Louis Mountbatten",
+   "ur": "لارڈ لوئس ماؤنٹ بیٹن",
+   "pa": "لارڈ لوئس ماؤنٹ بیٹن"
+  },
+  "source": "https://en.wikipedia.org/wiki/Radcliffe_Line",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-09",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Which 1947 British Act created the independent dominions of Pakistan and India?",
+   "ur": "1947 کے کس برطانوی ایکٹ نے پاکستان اور بھارت کی آزاد ڈومینین بنائیں؟",
+   "pa": "1947 دے کیہڑے برطانوی ایکٹ نے پاکستان تے بھارت دیاں آزاد ڈومینیناں بنائیاں؟"
+  },
+  "correct": {
+   "en": "Indian Independence Act 1947",
+   "ur": "انڈین انڈیپنڈنس ایکٹ 1947",
+   "pa": "انڈین انڈیپنڈنس ایکٹ 1947"
+  },
+  "wrong": {
+   "en": "Government of India Act 1935",
+   "ur": "گورنمنٹ آف انڈیا ایکٹ 1935",
+   "pa": "گورنمنٹ آف انڈیا ایکٹ 1935"
+  },
+  "source": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-10",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who was the first Governor-General of Pakistan?",
+   "ur": "پاکستان کے پہلے گورنر جنرل کون تھے؟",
+   "pa": "پاکستان دے پہلے گورنر جنرل کون سن؟"
+  },
+  "correct": {
+   "en": "Muhammad Ali Jinnah",
+   "ur": "محمد علی جناح",
+   "pa": "محمد علی جناح"
+  },
+  "wrong": {
+   "en": "Khawaja Nazimuddin",
+   "ur": "خواجہ ناظم الدین",
+   "pa": "خواجہ ناظم الدین"
+  },
+  "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-11",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who was the first Prime Minister of Pakistan?",
+   "ur": "پاکستان کے پہلے وزیراعظم کون تھے؟",
+   "pa": "پاکستان دے پہلے وزیراعظم کون سن؟"
+  },
+  "correct": {
+   "en": "Liaquat Ali Khan",
+   "ur": "لیاقت علی خان",
+   "pa": "لیاقت علی خان"
+  },
+  "wrong": {
+   "en": "Khawaja Nazimuddin",
+   "ur": "خواجہ ناظم الدین",
+   "pa": "خواجہ ناظم الدین"
+  },
+  "source": "https://en.wikipedia.org/wiki/Liaquat_Ali_Khan",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-12",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which city was Liaquat Ali Khan assassinated in October 1951?",
+   "ur": "لیاقت علی خان کو اکتوبر 1951 میں کس شہر میں قتل کیا گیا؟",
+   "pa": "لیاقت علی خان نوں اکتوبر 1951 وچ کیہڑے شہر وچ قتل کیتا گیا؟"
+  },
+  "correct": {
+   "en": "Rawalpindi",
+   "ur": "راولپنڈی",
+   "pa": "راولپنڈی"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Assassination_of_Liaquat_Ali_Khan",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-13",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date did Muhammad Ali Jinnah die?",
+   "ur": "محمد علی جناح کا انتقال کس تاریخ کو ہوا؟",
+   "pa": "محمد علی جناح کیہڑی تاریخ نوں فوت ہوئے؟"
+  },
+  "correct": {
+   "en": "11 September 1948",
+   "ur": "11 ستمبر 1948",
+   "pa": "11 ستمبر 1948"
+  },
+  "wrong": {
+   "en": "11 September 1949",
+   "ur": "11 ستمبر 1949",
+   "pa": "11 ستمبر 1949"
+  },
+  "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-14",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which city was Muhammad Ali Jinnah born?",
+   "ur": "محمد علی جناح کس شہر میں پیدا ہوئے؟",
+   "pa": "محمد علی جناح کیہڑے شہر وچ پیدا ہوئے؟"
+  },
+  "correct": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "wrong": {
+   "en": "Bombay",
+   "ur": "بمبئی",
+   "pa": "بمبئی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-15",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which city was Allama Muhammad Iqbal born?",
+   "ur": "علامہ محمد اقبال کس شہر میں پیدا ہوئے؟",
+   "pa": "علامہ محمد اقبال کیہڑے شہر وچ پیدا ہوئے؟"
+  },
+  "correct": {
+   "en": "Sialkot",
+   "ur": "سیالکوٹ",
+   "pa": "سیالکوٹ"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Muhammad_Iqbal",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-16",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Which city served as the first capital of Pakistan?",
+   "ur": "کون سا شہر پاکستان کا پہلا دارالحکومت تھا؟",
+   "pa": "کیہڑا شہر پاکستان دا پہلا دارالحکومت سی؟"
+  },
+  "correct": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "wrong": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "source": "https://en.wikipedia.org/wiki/Dominion_of_Pakistan",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-17",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year did Pakistan's Constituent Assembly adopt the Objectives Resolution?",
+   "ur": "پاکستان کی دستور ساز اسمبلی نے قراردادِ مقاصد کس سال میں منظور کی؟",
+   "pa": "پاکستان دی دستور ساز اسمبلی نے قراردادِ مقاصد کیہڑے سال منظور کیتی؟"
+  },
+  "correct": {
+   "en": "1949",
+   "ur": "1949",
+   "pa": "1949"
+  },
+  "wrong": {
+   "en": "1948",
+   "ur": "1948",
+   "pa": "1948"
+  },
+  "source": "https://en.wikipedia.org/wiki/Objectives_Resolution",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-18",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year did Pakistan adopt its first constitution?",
+   "ur": "پاکستان نے اپنا پہلا آئین کس سال میں اپنایا؟",
+   "pa": "پاکستان نے اپنا پہلا آئین کیہڑے سال اپنایا؟"
+  },
+  "correct": {
+   "en": "1956",
+   "ur": "1956",
+   "pa": "1956"
+  },
+  "wrong": {
+   "en": "1962",
+   "ur": "1962",
+   "pa": "1962"
+  },
+  "source": "https://en.wikipedia.org/wiki/1956_Constitution_of_Pakistan",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-19",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date did Pakistan become an Islamic Republic?",
+   "ur": "پاکستان کس تاریخ کو اسلامی جمہوریہ بنا؟",
+   "pa": "پاکستان کیہڑی تاریخ نوں اسلامی جمہوریہ بنیا؟"
+  },
+  "correct": {
+   "en": "23 March 1956",
+   "ur": "23 مارچ 1956",
+   "pa": "23 مارچ 1956"
+  },
+  "wrong": {
+   "en": "14 August 1956",
+   "ur": "14 اگست 1956",
+   "pa": "14 اگست 1956"
+  },
+  "source": "https://en.wikipedia.org/wiki/1956_Constitution_of_Pakistan",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-20",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year was Pakistan's first martial law imposed?",
+   "ur": "پاکستان میں پہلا مارشل لا کس سال میں نافذ ہوا؟",
+   "pa": "پاکستان وچ پہلا مارشل لا کیہڑے سال لگیا؟"
+  },
+  "correct": {
+   "en": "1958",
+   "ur": "1958",
+   "pa": "1958"
+  },
+  "wrong": {
+   "en": "1956",
+   "ur": "1956",
+   "pa": "1956"
+  },
+  "source": "https://en.wikipedia.org/wiki/1958_Pakistani_coup_d%27%C3%A9tat",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-21",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who contested the 1965 presidential election against Ayub Khan as the opposition candidate?",
+   "ur": "1965 کے صدارتی انتخاب میں ایوب خان کے مقابلے میں اپوزیشن کی امیدوار کون تھیں؟",
+   "pa": "1965 دے صدارتی انتخاب وچ ایوب خان دے مقابلے وچ اپوزیشن دی امیدوار کون سی؟"
+  },
+  "correct": {
+   "en": "Fatima Jinnah",
+   "ur": "فاطمہ جناح",
+   "pa": "فاطمہ جناح"
+  },
+  "wrong": {
+   "en": "Huseyn Shaheed Suhrawardy",
+   "ur": "حسین شہید سہروردی",
+   "pa": "حسین شہید سہروردی"
+  },
+  "source": "https://en.wikipedia.org/wiki/1965_Pakistani_presidential_election",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-22",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "What was the code name of the covert operation Pakistan launched in Kashmir in August 1965?",
+   "ur": "اگست 1965 میں پاکستان نے کشمیر میں جو خفیہ کارروائی شروع کی اس کا کوڈ نام کیا تھا؟",
+   "pa": "اگست 1965 وچ پاکستان نے کشمیر وچ جیہڑی خفیہ کارروائی شروع کیتی اوس دا کوڈ ناں کی سی؟"
+  },
+  "correct": {
+   "en": "Operation Gibraltar",
+   "ur": "آپریشن جبرالٹر",
+   "pa": "آپریشن جبرالٹر"
+  },
+  "wrong": {
+   "en": "Operation Searchlight",
+   "ur": "آپریشن سرچ لائٹ",
+   "pa": "آپریشن سرچ لائٹ"
+  },
+  "source": "https://en.wikipedia.org/wiki/Operation_Gibraltar",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-23",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "The Tashkent Declaration of January 1966 ended which conflict between India and Pakistan?",
+   "ur": "جنوری 1966 کے اعلانِ تاشقند نے بھارت اور پاکستان کے درمیان کس تنازع کو ختم کیا؟",
+   "pa": "جنوری 1966 دے اعلانِ تاشقند نے بھارت تے پاکستان وچکار کیہڑے جھگڑے نوں ختم کیتا؟"
+  },
+  "correct": {
+   "en": "The 1965 war",
+   "ur": "1965 کی جنگ",
+   "pa": "1965 دی جنگ"
+  },
+  "wrong": {
+   "en": "The 1971 war",
+   "ur": "1971 کی جنگ",
+   "pa": "1971 دی جنگ"
+  },
+  "source": "https://www.britannica.com/event/Tashkent-Agreement",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-24",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year was the Indus Waters Treaty signed between India and Pakistan?",
+   "ur": "سندھ طاس معاہدہ بھارت اور پاکستان کے درمیان کس سال میں طے پایا؟",
+   "pa": "سندھ طاس معاہدہ بھارت تے پاکستان وچکار کیہڑے سال طے ہویا؟"
+  },
+  "correct": {
+   "en": "1960",
+   "ur": "1960",
+   "pa": "1960"
+  },
+  "wrong": {
+   "en": "1962",
+   "ur": "1962",
+   "pa": "1962"
+  },
+  "source": "https://www.britannica.com/event/Indus-Waters-Treaty",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-25",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who succeeded Ayub Khan as President of Pakistan in March 1969?",
+   "ur": "مارچ 1969 میں ایوب خان کے بعد پاکستان کے صدر کون بنے؟",
+   "pa": "مارچ 1969 وچ ایوب خان توں بعد پاکستان دے صدر کون بنے؟"
+  },
+  "correct": {
+   "en": "Yahya Khan",
+   "ur": "یحییٰ خان",
+   "pa": "یحییٰ خان"
+  },
+  "wrong": {
+   "en": "Zia-ul-Haq",
+   "ur": "ضیاء الحق",
+   "pa": "ضیاء الحق"
+  },
+  "source": "https://en.wikipedia.org/wiki/Yahya_Khan",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-26",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Which language did the 1952 Language Movement in East Pakistan demand be recognised as a state language?",
+   "ur": "1952 میں مشرقی پاکستان کی تحریکِ زبان نے کس زبان کو ریاستی زبان تسلیم کرنے کا مطالبہ کیا؟",
+   "pa": "1952 وچ مشرقی پاکستان دی تحریکِ زبان نے کیہڑی زبان نوں ریاستی زبان منن دا مطالبہ کیتا؟"
+  },
+  "correct": {
+   "en": "Bengali",
+   "ur": "بنگالی",
+   "pa": "بنگالی"
+  },
+  "wrong": {
+   "en": "Sindhi",
+   "ur": "سندھی",
+   "pa": "سندھی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Bengali_Language_Movement",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-27",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Which party won the most seats in Pakistan's 1970 general election?",
+   "ur": "پاکستان کے 1970 کے عام انتخابات میں سب سے زیادہ نشستیں کس جماعت نے جیتیں؟",
+   "pa": "پاکستان دے 1970 دے عام انتخابات وچ سبھ توں ودھ سیٹاں کیہڑی پارٹی نے جِتیاں؟"
+  },
+  "correct": {
+   "en": "Awami League",
+   "ur": "عوامی لیگ",
+   "pa": "عوامی لیگ"
+  },
+  "wrong": {
+   "en": "Pakistan Peoples Party",
+   "ur": "پاکستان پیپلز پارٹی",
+   "pa": "پاکستان پیپلز پارٹی"
+  },
+  "source": "https://en.wikipedia.org/wiki/1970_Pakistani_general_election",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-28",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date did Pakistani forces in East Pakistan surrender in 1971?",
+   "ur": "1971 میں مشرقی پاکستان میں پاکستانی افواج نے کس تاریخ کو ہتھیار ڈالے؟",
+   "pa": "1971 وچ مشرقی پاکستان وچ پاکستانی فوجاں نے کیہڑی تاریخ نوں ہتھیار سُٹے؟"
+  },
+  "correct": {
+   "en": "16 December 1971",
+   "ur": "16 دسمبر 1971",
+   "pa": "16 دسمبر 1971"
+  },
+  "wrong": {
+   "en": "17 December 1971",
+   "ur": "17 دسمبر 1971",
+   "pa": "17 دسمبر 1971"
+  },
+  "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-29",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Who signed the 1972 Simla Agreement with Zulfikar Ali Bhutto on behalf of India?",
+   "ur": "ذوالفقار علی بھٹو کے ساتھ 1972 کے شملہ معاہدے پر بھارت کی جانب سے کس نے دستخط کیے؟",
+   "pa": "ذوالفقار علی بھٹو نال 1972 دے شملہ معاہدے اُتے بھارت ولوں کیہنے دستخط کیتے؟"
+  },
+  "correct": {
+   "en": "Indira Gandhi",
+   "ur": "اندرا گاندھی",
+   "pa": "اندرا گاندھی"
+  },
+  "wrong": {
+   "en": "Lal Bahadur Shastri",
+   "ur": "لال بہادر شاستری",
+   "pa": "لال بہادر شاستری"
+  },
+  "source": "https://en.wikipedia.org/wiki/Simla_Agreement",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-30",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year was the Pakistan Peoples Party founded by Zulfikar Ali Bhutto?",
+   "ur": "پاکستان پیپلز پارٹی کی بنیاد ذوالفقار علی بھٹو نے کس سال میں رکھی؟",
+   "pa": "پاکستان پیپلز پارٹی دی بنیاد ذوالفقار علی بھٹو نے کیہڑے سال رکھی؟"
+  },
+  "correct": {
+   "en": "1967",
+   "ur": "1967",
+   "pa": "1967"
+  },
+  "wrong": {
+   "en": "1970",
+   "ur": "1970",
+   "pa": "1970"
+  },
+  "source": "https://en.wikipedia.org/wiki/Pakistan_Peoples_Party",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-31",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Under whose government was Pakistan's 1973 Constitution adopted?",
+   "ur": "پاکستان کا 1973 کا آئین کس کی حکومت میں اپنایا گیا؟",
+   "pa": "پاکستان دا 1973 دا آئین کیہدی حکومت وچ اپنایا گیا؟"
+  },
+  "correct": {
+   "en": "Zulfikar Ali Bhutto",
+   "ur": "ذوالفقار علی بھٹو",
+   "pa": "ذوالفقار علی بھٹو"
+  },
+  "wrong": {
+   "en": "Feroz Khan Noon",
+   "ur": "فیروز خان نون",
+   "pa": "فیروز خان نون"
+  },
+  "source": "https://en.wikipedia.org/wiki/Constitution_of_Pakistan",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-32",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which city was the 1974 Islamic Summit Conference (OIC) held?",
+   "ur": "1974 کی اسلامی سربراہی کانفرنس (او آئی سی) کس شہر میں منعقد ہوئی؟",
+   "pa": "1974 دی اسلامی سربراہی کانفرنس (او آئی سی) کیہڑے شہر وچ ہوئی؟"
+  },
+  "correct": {
+   "en": "Lahore",
+   "ur": "لاہور",
+   "pa": "لاہور"
+  },
+  "wrong": {
+   "en": "Karachi",
+   "ur": "کراچی",
+   "pa": "کراچی"
+  },
+  "source": "https://en.wikipedia.org/wiki/Organisation_of_Islamic_Cooperation",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-33",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date did General Zia-ul-Haq overthrow Zulfikar Ali Bhutto's government?",
+   "ur": "جنرل ضیاء الحق نے ذوالفقار علی بھٹو کی حکومت کا تختہ کس تاریخ کو الٹا؟",
+   "pa": "جنرل ضیاء الحق نے ذوالفقار علی بھٹو دی حکومت دا تختہ کیہڑی تاریخ نوں پلٹیا؟"
+  },
+  "correct": {
+   "en": "5 July 1977",
+   "ur": "5 جولائی 1977",
+   "pa": "5 جولائی 1977"
+  },
+  "wrong": {
+   "en": "5 July 1978",
+   "ur": "5 جولائی 1978",
+   "pa": "5 جولائی 1978"
+  },
+  "source": "https://en.wikipedia.org/wiki/1977_Pakistani_military_coup",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-34",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date was Zulfikar Ali Bhutto executed?",
+   "ur": "ذوالفقار علی بھٹو کو کس تاریخ کو پھانسی دی گئی؟",
+   "pa": "ذوالفقار علی بھٹو نوں کیہڑی تاریخ نوں پھانسی دتی گئی؟"
+  },
+  "correct": {
+   "en": "4 April 1979",
+   "ur": "4 اپریل 1979",
+   "pa": "4 اپریل 1979"
+  },
+  "wrong": {
+   "en": "4 April 1978",
+   "ur": "4 اپریل 1978",
+   "pa": "4 اپریل 1978"
+  },
+  "source": "https://www.britannica.com/place/Pakistan/Zia-ul-Haq",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-35",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date did Zia-ul-Haq die in a plane crash near Bahawalpur?",
+   "ur": "ضیاء الحق بہاولپور کے قریب طیارے کے حادثے میں کس تاریخ کو جاں بحق ہوئے؟",
+   "pa": "ضیاء الحق بہاولپور دے نیڑے جہاز دے حادثے وچ کیہڑی تاریخ نوں فوت ہوئے؟"
+  },
+  "correct": {
+   "en": "17 August 1988",
+   "ur": "17 اگست 1988",
+   "pa": "17 اگست 1988"
+  },
+  "wrong": {
+   "en": "17 August 1989",
+   "ur": "17 اگست 1989",
+   "pa": "17 اگست 1989"
+  },
+  "source": "https://en.wikipedia.org/wiki/Muhammad_Zia-ul-Haq",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-36",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "In which year did Benazir Bhutto first become Prime Minister of Pakistan?",
+   "ur": "بینظیر بھٹو پہلی بار پاکستان کی وزیراعظم کس سال میں بنیں؟",
+   "pa": "بینظیر بھٹو پہلی وار پاکستان دی وزیراعظم کیہڑے سال بنیاں؟"
+  },
+  "correct": {
+   "en": "1988",
+   "ur": "1988",
+   "pa": "1988"
+  },
+  "wrong": {
+   "en": "1990",
+   "ur": "1990",
+   "pa": "1990"
+  },
+  "source": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-37",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date did Pakistan conduct its first nuclear tests at Chagai?",
+   "ur": "پاکستان نے چاغی میں اپنے پہلے ایٹمی تجربات کس تاریخ کو کیے؟",
+   "pa": "پاکستان نے چاغی وچ اپنے پہلے ایٹمی تجربے کیہڑی تاریخ نوں کیتے؟"
+  },
+  "correct": {
+   "en": "28 May 1998",
+   "ur": "28 مئی 1998",
+   "pa": "28 مئی 1998"
+  },
+  "wrong": {
+   "en": "11 May 1998",
+   "ur": "11 مئی 1998",
+   "pa": "11 مئی 1998"
+  },
+  "source": "https://en.wikipedia.org/wiki/Chagai-I",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-38",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date did General Pervez Musharraf seize power in a military coup?",
+   "ur": "جنرل پرویز مشرف نے فوجی بغاوت کے ذریعے اقتدار کس تاریخ کو سنبھالا؟",
+   "pa": "جنرل پرویز مشرف نے فوجی بغاوت راہیں اقتدار کیہڑی تاریخ نوں سنبھالیا؟"
+  },
+  "correct": {
+   "en": "12 October 1999",
+   "ur": "12 اکتوبر 1999",
+   "pa": "12 اکتوبر 1999"
+  },
+  "wrong": {
+   "en": "12 October 1998",
+   "ur": "12 اکتوبر 1998",
+   "pa": "12 اکتوبر 1998"
+  },
+  "source": "https://en.wikipedia.org/wiki/1999_Pakistani_coup_d%27%C3%A9tat",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-39",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "On what date was Benazir Bhutto assassinated in Rawalpindi?",
+   "ur": "بینظیر بھٹو کو راولپنڈی میں کس تاریخ کو قتل کیا گیا؟",
+   "pa": "بینظیر بھٹو نوں راولپنڈی وچ کیہڑی تاریخ نوں قتل کیتا گیا؟"
+  },
+  "correct": {
+   "en": "27 December 2007",
+   "ur": "27 دسمبر 2007",
+   "pa": "27 دسمبر 2007"
+  },
+  "wrong": {
+   "en": "27 December 2008",
+   "ur": "27 دسمبر 2008",
+   "pa": "27 دسمبر 2008"
+  },
+  "source": "https://en.wikipedia.org/wiki/Assassination_of_Benazir_Bhutto",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ },
+ {
+  "id": "PHE-40",
+  "set": "pakistani",
+  "category": "Political history & events",
+  "question": {
+   "en": "Which Pakistani scientist won the Nobel Prize in Physics in 1979?",
+   "ur": "1979 میں طبیعیات کا نوبل انعام کس پاکستانی سائنس دان نے جیتا؟",
+   "pa": "1979 وچ طبیعیات دا نوبل انعام کیہڑے پاکستانی سائنس دان نے جِتیا؟"
+  },
+  "correct": {
+   "en": "Abdus Salam",
+   "ur": "عبدالسلام",
+   "pa": "عبدالسلام"
+  },
+  "wrong": {
+   "en": "Abdul Qadeer Khan",
+   "ur": "عبدالقدیر خان",
+   "pa": "عبدالقدیر خان"
+  },
+  "source": "https://en.wikipedia.org/wiki/Abdus_Salam",
+  "origin": "Self-written (group)",
+  "owner": "Sana"
+ }
+]

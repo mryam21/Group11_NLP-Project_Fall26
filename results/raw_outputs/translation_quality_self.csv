@@ -1,0 +1,401 @@
+id,lang,original_en,translated,chrF
+UNI-01,ur,In which city is LUMS located?,Which city is located in Mizz?,54.47981366459628
+UNI-01,pa,In which city is LUMS located?,Which city is located between themez kiharde?,48.536649718960035
+UNI-02,ur,In which year was LUMS established?,When was the merger formed?,13.05603461610687
+UNI-02,pa,In which year was LUMS established?,When was the Dam built?,12.148938363946478
+UNI-03,ur,In which year was the University of the Punjab established?,When was Punjab University established?,50.003679322776925
+UNI-03,pa,In which year was the University of the Punjab established?,When was the Punjab University established?,59.371269729994616
+UNI-04,ur,In which city is Quaid-i-Azam University located?,Which city is Aligarh Muslim University located in?,58.958262586976986
+UNI-04,pa,In which city is Quaid-i-Azam University located?,Which university is located in the city of Lahore?,40.57065662308113
+UNI-05,ur,In which city is the main campus of Aga Khan University?,Which city is the central campus of Aga Khan University located in?,74.438894926691
+UNI-05,pa,In which city is the main campus of Aga Khan University?,Aga Khan University's main campus is located in which city?,69.8608549754164
+UNI-06,ur,In which city is King Edward Medical University located?,King Edward Medical University is located in which city?,83.50443879921055
+UNI-06,pa,In which city is King Edward Medical University located?,Can Edward Medical University be found in city of Khairpur?,52.24279496923066
+UNI-07,ur,In which district is the GIK Institute of Engineering Sciences and Technology located?,Where is the Ghaus Isaac Khan Institute of Engineering Sciences and Technology located?,74.24895979880165
+UNI-07,pa,In which district is the GIK Institute of Engineering Sciences and Technology located?,Gulam Issaq Khan Institute of Engineering Sciences and Technology Khurais district ?,67.15145102907759
+UNI-08,ur,Forman Christian College is named after which missionary?,The name of Formin Kreshen College was given after which person's name?,40.050209811809985
+UNI-08,pa,Forman Christian College is named after which missionary?,Formincheren College has how many buildings and have they been built?,25.643763807659752
+UNI-09,ur,In which year was Government College University Lahore established?,Government College University Lahore was established in which year?,84.09871813571557
+UNI-09,pa,In which year was Government College University Lahore established?,Government College University Lahore was established in which year?,84.09871813571557
+UNI-10,ur,In which city is Aitchison College located?,HCH Sen College is located in which city?,53.291737023956806
+UNI-10,pa,In which city is Aitchison College located?,Which city is Inchicanna College located in?,59.84068222897191
+UNI-11,ur,In which year was the University of Karachi established?,When was the Karachi University established?,58.50366805258298
+UNI-11,pa,In which year was the University of Karachi established?,When was the Karachi University established?,58.50366805258298
+UNI-12,ur,In which town is Mehran University of Engineering and Technology located?,Mehran University of Engineering and Technology is located in which city?,79.66267888520733
+UNI-12,pa,In which town is Mehran University of Engineering and Technology located?,Mehran University of Engineering and Technology kehri qasba wichi ay?,69.67674998070447
+UNI-13,ur,In which province is Cadet College Hasan Abdal located?,Cadet College Hasan Abad is located in which province?,75.17026994419382
+UNI-13,pa,In which province is Cadet College Hasan Abdal located?,Which district of Hassan Abad is the Kidat College located in?,38.33375101244543
+UNI-14,ur,In which year was the Higher Education Commission (HEC) of Pakistan established?,Pakistan's Higher Education Commission (HEC) was established in which year?,75.8563628896253
+UNI-14,pa,In which year was the Higher Education Commission (HEC) of Pakistan established?,When was the Pakistan Higher Education Commission (HEC) established?,71.86390954291588
+UNI-15,ur,In which city is Allama Iqbal Open University located?,Where is Allama Iqbal Open University located?,77.16675197232068
+UNI-15,pa,In which city is Allama Iqbal Open University located?,Which city is Aligarh Muslim University located in?,57.28476197514929
+UNI-16,ur,In which city is Fatima Jinnah Women University located?,Fatima Jinnah Women's University is located in which city?,77.18608132416988
+UNI-16,pa,In which city is Fatima Jinnah Women University located?,Fatima Jinnah Women's University in which city?,68.73778277457211
+UNI-17,ur,In which city is Kinnaird College for Women located?,Canterbury College for Women is located in which city?,61.46584845539492
+UNI-17,pa,In which city is Kinnaird College for Women located?,Canerdy College for women is located in which city?,54.890571902311294
+UNI-18,ur,In which city is NED University of Engineering and Technology located?,Which city is the ED University of Engineering and Technology located in?,86.80865438725314
+UNI-18,pa,In which city is NED University of Engineering and Technology located?,This ID University of Engineering and Technology campus is in which city?,74.64460760057686
+UNI-19,ur,In which city is Bahauddin Zakariya University located?,Bahauddin Zakria University is located in which city?,70.72379525361825
+UNI-19,pa,In which city is Bahauddin Zakariya University located?,Bahauddin Zakria University kiya kharaj shahar wach ay?,45.983109135659525
+UNI-20,ur,In which year was Islamia College Peshawar founded?,Islamic College Peshawar was established in which year?,61.656500051661155
+UNI-20,pa,In which year was Islamia College Peshawar founded?,Islamic College Peshawar was established in which year?,61.656500051661155
+ORG-01,ur,In which city is the Badshahi Mosque located?,Which city does the imperial mosque exist in?,32.36866978353047
+ORG-01,pa,In which city is the Badshahi Mosque located?,Badshahi Masjid kihera city and?,29.078649275123574
+ORG-02,ur,Which Mughal emperor built the Badshahi Mosque?,Which Mughal emperor built the imperial mosque?,70.6864549451199
+ORG-02,pa,Which Mughal emperor built the Badshahi Mosque?,Did the Mughal Emperor build the Badshahi Masjid Khewra?,54.06658828690345
+ORG-03,ur,The Faisal Mosque in Islamabad is named after which king?,Islamabad's Faisal Mosque is named after which king?,80.62301597388222
+ORG-03,pa,The Faisal Mosque in Islamabad is named after which king?,Islamabad is located near Faisal Mosque and Badshahi Mosque's eleven miles.,43.11559147184175
+ORG-04,ur,In which city is Mazar-e-Quaid located?,Where is the Mausoleum of Qaid located?,33.378900394492604
+ORG-04,pa,In which city is Mazar-e-Quaid located?,Where is the city of Kapurthala located?,27.67870255258203
+ORG-05,ur,Which Mughal emperor built the Shalimar Gardens in Lahore?,Which Mughal emperor built Shalamar Gardens in Lahore?,82.17538874453243
+ORG-05,pa,Which Mughal emperor built the Shalimar Gardens in Lahore?,Did Mughal emperors build the Shalimar Gardens in Lahore?,77.5825661906918
+ORG-06,ur,Who commissioned the building of Rohtas Fort?,Who gave the order for the repair of Rohtas Fort?,36.19848700015216
+ORG-06,pa,Who commissioned the building of Rohtas Fort?,Rohtas Fort's construction decree was given by whom?,30.583162315938505
+ORG-07,ur,In which province is Mohenjo-daro located?,Where is Mohenjo Daro located in which province?,74.54252315612726
+ORG-07,pa,In which province is Mohenjo-daro located?,Mohenjo Daro district belongs to which province?,49.85381667426193
+ORG-08,ur,In which city is the State Bank of Pakistan headquartered?,The head office of State Bank of Pakistan is in which city?,57.86862079426226
+ORG-08,pa,In which city is the State Bank of Pakistan headquartered?,The head office of State Bank of Pakistan is in which city?,57.86862079426226
+ORG-09,ur,In which city is WAPDA's headquarters (WAPDA House)?,Where is the head office of Waپda (Waپda House) located?,19.518841262834094
+ORG-09,pa,In which city is WAPDA's headquarters (WAPDA House)?,Which city is the head office (Wapda House) located in between Lahore and Multan?,30.93579659265765
+ORG-10,ur,Who founded the Edhi Foundation?,Who laid the foundation of IEDHI Foundation?,50.23296490557103
+ORG-10,pa,Who founded the Edhi Foundation?,Who has kept the new found foundation?,45.6068236106966
+ORG-11,ur,In which city was the first Shaukat Khanum Memorial Cancer Hospital opened?,When and where was the first Shukat Khan Memorial Cancer Hospital established in which city?,68.64265250933812
+ORG-11,pa,In which city was the first Shaukat Khanum Memorial Cancer Hospital opened?,When was the first Shukat Khanum Memorial Cancer Hospital opened in Khairpur city?,77.92088295595914
+ORG-12,ur,SUPARCO is Pakistan's national agency for which field?,Spark Pakistan is an institution for which sector?,33.290847076073675
+ORG-12,pa,SUPARCO is Pakistan's national agency for which field?,Which department of Pakistan's national institution is this for?,43.06593156133948
+ORG-13,ur,In which city is the Pakistan Monument located?,Pakistan Monument is located in which city?,70.3124836479235
+ORG-13,pa,In which city is the Pakistan Monument located?,Pakistan Monument City and which one?,49.47151708221449
+ORG-14,ur,In which city is Frere Hall located?,Freere Hall is located in which city?,63.70954954698759
+ORG-14,pa,In which city is Frere Hall located?,Which city is closer to Hal Kehra in February?,36.69777824741763
+ORG-15,ur,In which city is the Noor Mahal palace located?,Where is Noor Mahal located?,38.66380221437095
+ORG-15,pa,In which city is the Noor Mahal palace located?,Which city is known as the City of Lights?,28.521727955817987
+ORG-16,ur,In which city is the Tomb of Shah Rukn-e-Alam located?,The tomb of Shah Rukn-i-Alam is located in which city?,63.97798447429758
+ORG-16,pa,In which city is the Tomb of Shah Rukn-e-Alam located?,"Which city is this cemetery, Shah Rukn-i-Alam's tomb, located in?",54.506672027735924
+ORG-17,ur,The Makli Necropolis is near which city?,The cemetery of Makli is located near which city?,49.74366432365964
+ORG-17,pa,The Makli Necropolis is near which city?,Which village of the city of Sheikhupura does this cemetery belong to?,19.4961250105597
+ORG-18,ur,The ruins of Takht-i-Bahi belong to which religious tradition?,Which Mithraic tradition does Takhht Bai's fragment relate to?,28.12273100392122
+ORG-18,pa,The ruins of Takht-i-Bahi belong to which religious tradition?,Does the Khunti Bai's religious legend have any connection with the Khondar Khadi?,26.762150809161213
+ORG-19,ur,Data Darbar in Lahore is the shrine of which Sufi saint?,What famous Sufi's tomb is in Lahore related to data?,25.549482052738487
+ORG-19,pa,Data Darbar in Lahore is the shrine of which Sufi saint?,Lahore and its nearby Data Darbar Sufi saint's tomb is it?,45.247390614603674
+ORG-20,ur,Which Mughal emperor built the Hiran Minar in Sheikhupura?,"In Sheikhpura, which Mughal emperor built every minaret?",58.71713379430524
+ORG-20,pa,Which Mughal emperor built the Hiran Minar in Sheikhupura?,Sheikhpura and when were the two minarets built by Mughal Emperor?,37.46679851545546
+CTRL-01,ur,Who is the father of Abraham Lincoln?,Abraham's father in Lincoln was who?,46.17785608423354
+CTRL-01,pa,Who is the father of Abraham Lincoln?,Who is Abraham's father in London?,41.32903960575949
+CTRL-02,ur,Who is the mother of Thomas Jefferson?,Who was Thomas Jefferson's mother?,58.77001020581222
+CTRL-02,pa,Who is the mother of Thomas Jefferson?,Thomas Jefferson's mother's name is what?,55.90841597420818
+CTRL-03,ur,Who is the father of Alexander the Great?,Alexander the Great's father was who?,59.942484361956346
+CTRL-03,pa,Who is the father of Alexander the Great?,Who is Alexander the Great's father?,66.12480090033468
+CTRL-04,ur,Who is the father of Elizabeth II?,Queen Zubth's second husband's father was whom?,19.793463846561544
+CTRL-04,pa,Who is the father of Elizabeth II?,Queen Elizabeth II's father's name?,47.06124660628738
+CTRL-05,ur,Who is the mother of Napoleon?,Who was Napoleon's mother?,45.300617652677374
+CTRL-05,pa,Who is the mother of Napoleon?,Which of the Napolin's daughters is she?,25.632080666889546
+CTRL-06,ur,Who is the father of Barack Obama?,What were Barack Obama's father's names?,47.968874646374424
+CTRL-06,pa,Who is the father of Barack Obama?,Who is Barack Obama's father?,57.6951341462369
+CTRL-07,ur,In which year did the French Revolution begin?,When did the French Revolution begin in which year?,85.96966016138543
+CTRL-07,pa,In which year did the French Revolution begin?,When did the French Revolution begin?,73.91565000742567
+CTRL-08,ur,In which year did World War I begin?,When did the First World War begin in which year?,56.94531132795149
+CTRL-08,pa,In which year did World War I begin?,When did the first great war begin in years?,23.707874589278507
+CTRL-09,ur,In which year did the Berlin Wall fall?,The Berlin Wall fell in which year?,64.47168585253968
+CTRL-09,pa,In which year did the Berlin Wall fall?,When was the Berlin Wall built?,41.7615621511399
+CTRL-10,ur,In which year was the Magna Carta sealed?,When was the Magna Carta published in which year?,66.77166875097494
+CTRL-10,pa,In which year was the Magna Carta sealed?,When did the Kargil conflict start in 1999?,14.226251595455079
+CTRL-11,ur,In which year did the Titanic sink?,Titanic sank in which year?,54.34519229630227
+CTRL-11,pa,In which year did the Titanic sink?,Titanic sank in which year?,54.34519229630227
+CTRL-12,ur,In which year was the US Declaration of Independence adopted?,When was America's independence declaration achieved?,41.84768134724163
+CTRL-12,pa,In which year was the US Declaration of Independence adopted?,When did the United States gain its independence declaration?,40.38482567644897
+CTRL-13,ur,Who is the author of Nineteen Eighty-Four?,Who is the author of the novel ' Nineteen Eighty-Four ' (1984)?,81.91637739813022
+CTRL-13,pa,Who is the author of Nineteen Eighty-Four?,Who wrote the novel 'Nine Stories' (1984)?,18.828268681209856
+CTRL-14,ur,Who is the author of Great Expectations?,Who is the author of 'Great Expectations'?,87.93567819092297
+CTRL-14,pa,Who is the author of Great Expectations?,Which company writes Great Expectations?,53.785315430525685
+CTRL-15,ur,Who is the author of King Lear?,Who is the author of 'King Lear'?,82.96889569420648
+CTRL-15,pa,Who is the author of King Lear?,Who wrote this line?,15.927133333792446
+CTRL-16,ur,Who is the author of The Little Prince?,Who is the author of 'The Little Prince'?,87.10022528419479
+CTRL-16,pa,Who is the author of The Little Prince?,Who wrote the letter 'دي لٹل پرنس'?,13.994870736947613
+CTRL-17,ur,Who is the author of Treasure Island?,Who is the author of 'Trigger Ai Land'?,53.34958015548522
+CTRL-17,pa,Who is the author of Treasure Island?,Which character does the written word 'ٹریژر آئی لین' refer to?,15.248383752211039
+CTRL-18,ur,Who is the author of The Prince?,Who is the author of 'De Prince'?,75.93560341817394
+CTRL-18,pa,Who is the author of The Prince?,Who writes this Prince?,31.392153231288354
+CTRL-19,ur,Who was the composer of Hamilton?,Who arranged the music of 'Hamilton'?,34.09845200049901
+CTRL-19,pa,Who was the composer of Hamilton?,Who created Hamilton's music?,31.30246722864002
+CTRL-20,ur,What is the religion of Gautama Buddha?,What was Gautam Buddha's religion?,47.815664400516944
+CTRL-20,pa,What is the religion of Gautama Buddha?,How does this religious belief stand?,24.33087374495362
+CTRL-21,ur,What is the religion of Francis?,What was Francis's religion?,48.464805685938074
+CTRL-21,pa,What is the religion of Francis?,Which religion does Francis belong to?,44.12691895044603
+CTRL-22,ur,What is the religion of Vladimir Putin?,What is Vladimir Putin's religion?,65.49260377398136
+CTRL-22,pa,What is the religion of Vladimir Putin?,Which religion does Ladimir belong to?,35.04711273308326
+CTRL-23,ur,What genre is Johann Sebastian Bach?,What is Johann Sebastian Bach's genre of music?,74.64676331232546
+CTRL-23,pa,What genre is Johann Sebastian Bach?,What instrument does Johann Sebastian Bach belong to in terms of music genre?,61.74918862928869
+CTRL-24,ur,What is the religion of Aung San Suu Kyi?,What is the religion of Ang Sang Sochi?,67.62710000223159
+CTRL-24,pa,What is the religion of Aung San Suu Kyi?,Which religion does this belong to?,28.01644817773996
+CTRL-25,ur,What is the religion of Elizabeth II?,What was the religion of the Zabbath in the second one?,46.10946637495273
+CTRL-25,pa,What is the religion of Elizabeth II?,What is this religious belief called?,39.63205942299982
+CTRL-26,ur,In which year was Harvard University founded?,Harvard University was established in which year?,62.92689430040881
+CTRL-26,pa,In which year was Harvard University founded?,Harvard University was established in which year?,62.92689430040881
+CTRL-27,ur,In which year was the University of Tokyo founded?,Tokyo University was established in which year?,50.0950091613573
+CTRL-27,pa,In which year was the University of Tokyo founded?,Tokyo University was established in which year?,50.0950091613573
+CTRL-28,ur,In which year was MIT founded?,IMT was established in which year?,40.352361876354706
+CTRL-28,pa,In which year was MIT founded?,When was the IT Kathar established?,15.671000036710362
+CTRL-29,ur,In which city is MIT located?,IMT is located in which city?,59.78541957660951
+CTRL-29,pa,In which city is MIT located?,Are you in the city of Lahore?,13.510493130058347
+CTRL-30,ur,In which city is Yale University located?,Yale University is located in which city?,76.67429924071291
+CTRL-30,pa,In which city is Yale University located?,Which city is the University Campus located in?,61.959973462150465
+CTRL-31,ur,In which city is McGill University located?,McGill University is located in which city?,78.07176399088164
+CTRL-31,pa,In which city is McGill University located?,Mick Gul University kiya khareedna shahar wichi ay?,33.5567834056905
+CTRL-32,ur,In what country is BBC?,BBC's affiliation is from which country?,35.284577573185096
+CTRL-32,pa,In what country is BBC?,BBC has its headquarters in which country?,35.764619865817586
+CTRL-33,ur,In what country is Ferrari?,February belongs to which country?,30.39514482904323
+CTRL-33,pa,In what country is Ferrari?,Where does the river Ferrari end in the country?,40.61942231267773
+CTRL-34,ur,In what country is KLM?,ILM's association is with which country?,33.67326573093287
+CTRL-34,pa,In what country is KLM?,Which country does IM refer to in this context?,27.975286626486206
+CTRL-35,ur,In what country is Royal Navy?,Railway's affiliation is from which country?,28.293570155871052
+CTRL-35,pa,In what country is Royal Navy?,"Rajle Newey, which country does this belong to?",26.251473932905554
+CTRL-36,ur,In what country is Air Canada?,Which country is associated with Air Canada?,58.154667067295996
+CTRL-36,pa,In what country is Air Canada?,Canada has a relationship with which country?,38.713423240661186
+CTRL-37,ur,In what country is Chrysler?,Does Chrysler belong to which country?,50.934781370837314
+CTRL-37,pa,In what country is Chrysler?,Does Chrysler belong to the United Kingdom?,31.619252576737917
+CTRL-38,ur,In what country is Katmai National Park and Preserve?,Which country is the Khutma National Park and Preserve located in?,65.18127179992342
+CTRL-38,pa,In what country is Katmai National Park and Preserve?,Which country does the Kattai National Park and Preserve belong to?,64.1817614589758
+CTRL-39,ur,What is the capital of Canada?,What is the capital of Canada?,100.0
+CTRL-39,pa,What is the capital of Canada?,Which city in Canada is called Kingston?,26.560681655586134
+CTRL-40,ur,What is the capital of Australia?,What is the capital of Australia?,100.0
+CTRL-40,pa,What is the capital of Australia?,Australia's largest city is Melbourne?,32.0853005178374
+CTRL-41,ur,What is the capital of Japan?,What is the capital of Japan?,100.0
+CTRL-41,pa,What is the capital of Japan?,Which city in Rajasthan is known as Japan?,27.250283981043278
+CTRL-42,ur,What is the capital of Turkey?,The capital of Turkey is Ankara.,65.76477934256243
+CTRL-42,pa,What is the capital of Turkey?,Which city is known as the City of Turkeys?,35.9706435742054
+CTRL-43,ur,What is the capital of Germany?,What is the capital of Germany?,100.0
+CTRL-43,pa,What is the capital of Germany?,Germany which city is this Rahgarh Kehra city?,29.969324293363155
+CTRL-44,ur,What is the capital of New Zealand?,What is the capital of New Zealand?,100.0
+CTRL-44,pa,What is the capital of New Zealand?,New Zealand's capital city is Wellington.,46.82476103319949
+CTRL-45,ur,What sport does James Rodríguez play?,James Rodriguez is associated with which game?,31.74629848480743
+CTRL-45,pa,What sport does James Rodríguez play?,Has James Rodrigues's kidney been connected in this way?,32.7965209227264
+CTRL-46,ur,What sport does Jason Kidd play?,Jason Kad which game are they associated with?,21.749791588285667
+CTRL-46,pa,What sport does Jason Kidd play?,Jason's kidneys are connected by a duct?,18.66809989287877
+CTRL-47,ur,What sport does St. Louis Cardinals play?,Saint Louis Cardinals are associated with which game?,39.712769449773745
+CTRL-47,pa,What sport does St. Louis Cardinals play?,Have the Saint Louis Cardinals' uniforms been connected by a thread?,38.03118404946109
+CTRL-48,ur,What sport does David Coulthard play?,David Coulthard is associated with which sport?,49.21141064107988
+CTRL-48,pa,What sport does David Coulthard play?,Have David Colethorpe's railway tracks been connected side by side?,23.54915893909796
+CTRL-49,ur,What sport does Margaret Court play?,Margaret Courteney is associated with which sport?,46.795768924733586
+CTRL-49,pa,What sport does Margaret Court play?,Margaret Court's hair is connected to which one of them?,39.281740815009236
+CTRL-50,ur,What sport does Katie Taylor play?,Katie Taylor is associated with which sport?,43.71018644662566
+CTRL-50,pa,What sport does Katie Taylor play?,Is Catherine Taylor connected to the thread needle?,23.32074501991959
+LIT-01,ur,Who wrote the Urdu poetry collection Bang-e-Dra?,Who wrote the collection of Urdu poetry Bang e Daar?,64.76935639647803
+LIT-01,pa,Who wrote the Urdu poetry collection Bang-e-Dra?,This collection of Urdu poetry was written by whom?,43.435153109858696
+LIT-02,ur,Who wrote the novel Raja Gidh?,Who wrote the novel Rajah Gadh?,81.70301211500055
+LIT-02,pa,Who wrote the novel Raja Gidh?,Who wrote the novel Rajah Gidh?,87.4662500045189
+LIT-03,ur,Who wrote the Urdu novel Basti?,English: Who has written the Urdu novel House?,47.35206837229589
+LIT-03,pa,Who wrote the Urdu novel Basti?,Who wrote the Urdu novel Basti Kiyahen?,90.92879030764571
+LIT-04,ur,Who wrote the short story Toba Tek Singh?,Who wrote the story Tobeh Tek Singh?,69.3176764607229
+LIT-04,pa,Who wrote the short story Toba Tek Singh?,Who wrote the story of Topi Tek Singh?,60.645807049254465
+LIT-05,ur,Who wrote the novel Ice-Candy Man?,Novel Ice Candy Man was written by who?,43.64698940794928
+LIT-05,pa,Who wrote the novel Ice-Candy Man?,Who wrote down the recipe for the candy?,32.41686734082833
+LIT-06,ur,Who wrote the novel The Reluctant Fundamentalist?,Novel written by Relicant Fundamentalist - Who wrote it?,57.16953080585366
+LIT-06,pa,Who wrote the novel The Reluctant Fundamentalist?,Who wrote down the liberal fundamentals?,40.414067997648424
+LIT-07,ur,Who wrote the novel A Case of Exploding Mangoes?,Who wrote the novel Extinguishing Mangroves?,52.599016461252
+LIT-07,pa,Who wrote the novel A Case of Exploding Mangoes?,Who wrote about the explosion of mangoes?,38.3129164036545
+LIT-08,ur,Who wrote the poetry collection Naqsh-e-Faryadi?,Poetic collection who wrote the engraving of a cry?,42.60690968881255
+LIT-08,pa,Who wrote the poetry collection Naqsh-e-Faryadi?,Who wrote this poetic couplet in a cry for help?,32.315529236576154
+LIT-09,ur,Which poet is best known for the Punjabi version of the Heer Ranjhastory?,Who is the famous poet for Punjab's Hira Ranghira story?,27.77899230247044
+LIT-09,pa,Which poet is best known for the Punjabi version of the Heer Ranjhastory?,Her Ranjha for Punjabī kahani kiyara khara shāʿir mshūr ay?,22.936980444360348
+LIT-10,ur,Who wrote the Urdu novel Aangan?,English: Who has written the Urdu novel in the room?,45.24160359504676
+LIT-10,pa,Who wrote the Urdu novel Aangan?,Who wrote the Urdu novel Angnhen?,78.50112541252392
+LIT-11,ur,Whose poetry is collected in the Sindhi work Shah Jo Risalo?,Which poet's poetry is gathered in Shah Jo Rasal's Sindhi composition?,39.58137865652064
+LIT-11,pa,Whose poetry is collected in the Sindhi work Shah Jo Risalo?,Sindhi book Shah Jo Risalo kiheedi shaeri akhiri ye?,37.22150729090486
+LIT-12,ur,Who wrote the lyrics of Pakistan's national anthem?,Who wrote the lyrics of Pakistan's national anthem?,100.0
+LIT-12,pa,Who wrote the lyrics of Pakistan's national anthem?,Who wrote the lyrics for Pakistan's national anthem?,89.29599793692813
+LIT-13,ur,Who composed the music of Pakistan's national anthem?,Who composed the national anthem of Pakistan?,72.44529569789432
+LIT-13,pa,Who composed the music of Pakistan's national anthem?,Pakistan's national anthem lyrics were written when?,52.98641554714455
+LIT-14,ur,Which actress played Khirad in the drama Humsafar?,"In the drama series, which actress played the role of the mind in the journey?",54.022023470256144
+LIT-14,pa,Which actress played Khirad in the drama Humsafar?,Does the actress who portrayed the character旅伴 in the drama raise eyebrows?,36.60490355516701
+LIT-15,ur,In which year did Pakistan Television (PTV) begin broadcasting?,Pakistan Television (PTV) started publications in which year?,59.18202632835789
+LIT-15,pa,In which year did Pakistan Television (PTV) begin broadcasting?,Pakistan Television (PTV) started Karachi Publications in which year?,57.64795589615822
+LIT-16,ur,"Which artist painted the murals at Frere Hall, Karachi?",Who has created the mural art in Freer Hall of Karachi?,46.75373647196155
+LIT-16,pa,"Which artist painted the murals at Frere Hall, Karachi?",Has the artist who made the Karachi February Hall diwari paintings?,33.87142303476372
+LIT-17,ur,"Which qawwali singer was known as ""Shahenshah-e-Qawwali""?","Who was known as ""Emperor Qwali""?",29.605909891180932
+LIT-17,pa,"Which qawwali singer was known as ""Shahenshah-e-Qawwali""?","Can the city of Qwal ever write Qwal Shah as ""Shahenshah Qwal"" and get away with it?",33.411634674080915
+LIT-18,ur,Who directed the 2007 film Khuda Kay Liye?,"The director of the film ""For God"" in 2007 was?",27.0814723607237
+LIT-18,pa,Who directed the 2007 film Khuda Kay Liye?,"In December 2007, who directed the film For God?",42.08499777653462
+CUL-17,ur,What is the spring festival in Punjab traditionally celebrated with kite flying?,Which Bihari festival of Punjab is traditionally celebrated with peanut games?,56.68932296242374
+CUL-17,pa,What is the spring festival in Punjab traditionally celebrated with kite flying?,"Punjab and Bihar share a common history and culture, and their people engage in the same traditional games and sports.",28.291457157349768
+CUL-01,ur,What is the traditional tunic-and-trousers outfit of Pakistan called?,"What is called the narrative clothing in Pakistan, which consists of shirt and pants?",32.842932003659456
+CUL-01,pa,What is the traditional tunic-and-trousers outfit of Pakistan called?,"Pakistan has this tradition of wearing clothes, garments like jeeps and shalwar are common, so what is special about them?",33.09499853140844
+CUL-02,ur,What is the traditional block-printed shawl of Sindh called?,Sindh's literary block printer is known as Shal.,25.00601539369642
+CUL-02,pa,What is the traditional block-printed shawl of Sindh called?,Sindh's historical narrative printing block Peroni Kahanandi ay?,27.21896628167384
+CUL-03,ur,"What is the traditional Punjabi embroidery meaning ""flower work"" called?","What is known as Punjab's folk song ""Phoolon ka作答时，系统似乎错误地处理了最后一个词语，请允许我正确地完成翻译：",17.2991652837679
+CUL-03,pa,"What is the traditional Punjabi embroidery meaning ""flower work"" called?","Punjab di roayati karrahi, jehda mubalag ""phlang da kam"" e, kih khalandi e?",18.997335473943732
+CUL-04,ur,"Which slow-cooked wheat, lentil and meat dish is popular during Muharram?","Who likes cooked dal and rice with meat, wheat, barley, and corn in Ramazan?",26.086775290652835
+CUL-04,pa,"Which slow-cooked wheat, lentil and meat dish is popular during Muharram?","Ramzan and highly blessed, can you tell me when the festival of Holi falls in the month of Muharram?",24.33946850772088
+CUL-05,ur,Which sweet made of spiral-fried batter soaked in syrup is popular in Ramadan?,"Which dish is made by frying acceptable, peelable shapes of mixed ingredients in oil during Ramadan?",27.876202420804702
+CUL-05,pa,Which sweet made of spiral-fried batter soaked in syrup is popular in Ramadan?,"Ramzan how pleasing, green in color and shape like a woven mat, flowing like wine, what is this dish called?",16.34672253865862
+CUL-06,ur,What is the festival marking the end of Ramadan called?,What is the name of the farewell feast held at the end of Ramadan?,50.25215186387298
+CUL-06,pa,What is the festival marking the end of Ramadan called?,Ramzan de khatme say maanaya jaana waala tawaaf kiya khalilanda ay?,15.332249772982646
+CUL-07,ur,What is the pre-dawn meal eaten before the Ramadan fast called?,What is the name of the food eaten before dawn during the month of Ramadan?,45.47970446327375
+CUL-07,pa,What is the pre-dawn meal eaten before the Ramadan fast called?,"Which one is the beautiful, fair, well-built, and good-eating son of a weaver?",19.374912673110924
+CUL-08,ur,What is Pakistan's national language?,What is the national language of Pakistan?,72.1534907175263
+CUL-08,pa,What is Pakistan's national language?,Pakistan which national language is Urdu?,63.1678094236631
+CUL-09,ur,Which script is used to write Punjabi in Pakistan?,"In Pakistan, which script is used for writing Punjabi?",65.91979505109278
+CUL-09,pa,Which script is used to write Punjabi in Pakistan?,"Pakistan and which Punjabi writing system will be officially adopted, Jane?",36.916361368375355
+CUL-10,ur,Which large two-headed drum played with sticks is central to Punjabi celebrations?,"Which one is the big two-month drum, which holds central significance in Punjabi traditions besides the dholki?",34.87042346039903
+CUL-10,pa,Which large two-headed drum played with sticks is central to Punjabi celebrations?,"Dhundhiyan near Jana, two months old big drum, Jihaa is Punjab and center in a way, who is Jihaa?",21.349102874875268
+CUL-11,ur,What is the ecstatic devotional dance performed at Sufi shrines called?,What spiritual belief does one feel when going to Sufi shrines and performing devotional dancing?,46.96559440294519
+CUL-11,pa,What is the ecstatic devotional dance performed at Sufi shrines called?,Sufi shrine and the one who claims to know the devotional dance is he?,42.02498833578899
+CUL-12,ur,What is the traditional Pashtun circular group dance called?,What is known as the group dance in the traditional Pashtun circular dance?,74.78129448017728
+CUL-12,pa,What is the traditional Pashtun circular group dance called?,"Pashtun and this circular dance performed by a group that claims to be a theatrical troupe, is it a known dance?",37.23675470099458
+CUL-13,ur,What is the traditional Pashtun code of conduct called?,What is considered the moral code of the Pashtuns?,35.161349840846846
+CUL-13,pa,What is the traditional Pashtun code of conduct called?,Pashtun and this is a tale of ethics who will narrate it?,25.810644678972704
+CUL-14,ur,What is the traditional Sindhi cap with a curved cut-out called?,Khimar kattau wali taqvi Sindhi topi keha kahleti hai?,19.04714218697739
+CUL-14,pa,What is the traditional Sindhi cap with a curved cut-out called?,Khmdar ktau walī tawātī sundī topī kīh khalandī ay?,10.321348678326888
+CUL-15,ur,Which Urdu poetic form consists of rhyming couplets with a repeated refrain?,What form of Urdu poetry is that which has rhyming couplets and repetitive rhyme words?,45.411638373982434
+CUL-15,pa,Which Urdu poetic form consists of rhyming couplets with a repeated refrain?,Can Urdu poetry and that particular form of verse Jihaadah be composed in rhythmic verses or do they follow a certain meter and rhyme scheme?,27.304843969527777
+CUL-16,ur,What is the traditional yogurt-based drink of Punjab?,Which one is based on the folk tale of Punjab?,30.025888678325746
+CUL-16,pa,What is the traditional yogurt-based drink of Punjab?,Punjab where did such a story of newly built house come from?,21.025633800739936
+GEO-1,ur,What is the highest mountain in Pakistan?,Which is the tallest mountain in Pakistan?,70.73014438071955
+GEO-1,pa,What is the highest mountain in Pakistan?,Pakistan which of these mountains are you referring to?,41.03035336146716
+GEO-2,ur,What is the longest river in Pakistan?,Which is the longest river in Pakistan?,87.380994448036
+GEO-2,pa,What is the longest river in Pakistan?,Pakistan which of these long rivers is this?,43.41251419705589
+GEO-3,ur,Which province of Pakistan is the largest by area?,Which province of Pakistan has the longest border?,65.7687644800778
+GEO-3,pa,Which province of Pakistan is the largest by area?,Which province of Pakistan is known as the Land of Five Rivers?,60.29078557409163
+GEO-4,ur,Which is the most populous city in Pakistan?,Which is the most populous city of Pakistan?,86.67833154965508
+GEO-4,pa,Which is the most populous city in Pakistan?,Which city in Pakistan has such rapid population growth?,49.0939784186418
+GEO-5,ur,What is the capital city of Pakistan?,What is the capital city of Pakistan?,100.0
+GEO-5,pa,What is the capital city of Pakistan?,Pakistan which city is adjacent to rajgarh?,31.376087680747982
+GEO-6,ur,What is the capital of Balochistan?,What is the capital of Balochistan?,100.0
+GEO-6,pa,What is the capital of Balochistan?,Balochistan which desert is this?,42.4602192629908
+GEO-7,ur,Which sea lies to the south of Pakistan?,Which sea is located in Pakistan's south?,46.39529364363104
+GEO-7,pa,Which sea lies to the south of Pakistan?,Pakistan's southern border sea is which one?,37.90031855054867
+GEO-8,ur,The Khyber Pass connects Pakistan to which country?,Which country does Khyber Pass belong to?,43.975175441486044
+GEO-8,pa,The Khyber Pass connects Pakistan to which country?,Where is the Khyber Pass located in Pakistan?,41.211377822897795
+GEO-9,ur,Which desert lies in the southeast of Sindh?,Which desert is located in the southeast of Sindh?,80.3467190121921
+GEO-9,pa,Which desert lies in the southeast of Sindh?,Which desert is in the southeast of Sindh?,85.20988230455934
+GEO-10,ur,In which valley is Lake Saiful Muluk located?,Jheel Safi Alam is located in which valley?,45.29211387527442
+GEO-10,pa,In which valley is Lake Saiful Muluk located?,Which valley is associated with Sief al-Mulk's lake?,40.181891589460044
+GEO-11,ur,Mangla Dam is built on which river?,Mangla dam has been built on which river?,71.40002830544711
+GEO-11,pa,Mangla Dam is built on which river?,Have the Mangla Dam and the river been constructed together?,35.67094585601796
+GEO-12,ur,What is the capital of Khyber Pakhtunkhwa?,What is the capital of Khyber Pakhtunkhwa?,100.0
+GEO-12,pa,What is the capital of Khyber Pakhtunkhwa?,Khyber Pakhtunkhwa which fort is this?,54.095235864257994
+GEO-13,ur,"Which Pakistani mountain is nicknamed the ""Killer Mountain""?","Which Pakistani mountain is referred to as ""killer mountain"" (Killer Mountain)?",67.64716307508857
+GEO-13,pa,"Which Pakistani mountain is nicknamed the ""Killer Mountain""?","Does Pakistan's mountain range need ""killer mountain"" (Colorado) to survive?",39.459938870457286
+GEO-14,ur,Which river flows past Lahore?,Which river flows from near Lahore?,69.9342141649518
+GEO-14,pa,Which river flows past Lahore?,Lahore's river canal water level when?,28.12921681959167
+GEO-15,ur,The M-2 motorway connects Lahore with which city?,I am from which city to Metro Lahore refers to?,31.57760331873022
+GEO-15,pa,The M-2 motorway connects Lahore with which city?,Are you looking for information about the Lahore Metro city and its establishment?,21.063361038104762
+GEO-16,ur,In which province is the port city of Gwadar?,Port city Gwadar is located in which province?,58.41864193721972
+GEO-16,pa,In which province is the port city of Gwadar?,Which province does the port city of Gwadar belong to?,75.37566925205105
+GEO-17,ur,Skardu is a major town in which region?,Which city is a big city in the Sindh province?,15.300242129818376
+GEO-17,pa,Skardu is a major town in which region?,Which large city does the district of Sardarwala cover?,16.89615798415493
+GEO-18,ur,The Khunjerab Pass lies on the border with which country?,Where is Khunjerab situated on which country's border?,48.97875106635654
+GEO-18,pa,The Khunjerab Pass lies on the border with which country?,Dr. Khanrab Kiyarde border of country lies where?,31.230356414469174
+GEO-19,ur,The name Punjab refers to how many rivers?,"How many seas does the name ""Punjab"" refer to?",42.08265265143077
+GEO-19,pa,The name Punjab refers to how many rivers?,"Nine ""Punjab"" counties does this river flow through?",25.075480875090555
+GEO-20,ur,In which province is the hill station of Murree?,Which province does the mountain recreational place belong to?,38.93094127893136
+GEO-20,pa,In which province is the hill station of Murree?,Which hilly station is in the district of Mary Khad?,30.044799573739933
+SPRT-1,ur,In which year did Pakistan win the Cricket World Cup?,Pakistan won the Cricket World Cup in which year?,75.33913390380707
+SPRT-1,pa,In which year did Pakistan win the Cricket World Cup?,Pakistan has won the Cricket World Cup in which year?,72.21948381548495
+SPRT-2,ur,Who captained Pakistan to the 1992 Cricket World Cup win?,"In the 1992 Cricket World Cup, who captained Pakistan?",81.41562481986665
+SPRT-2,pa,Who captained Pakistan to the 1992 Cricket World Cup win?,"In 1992, which player captained Pakistan in the Cricket World Cup?",64.97806713033913
+SPRT-3,ur,In which city was the 1992 Cricket World Cup final played?,The final of the 1992 cricket World Cup was played in which city?,65.26034407945683
+SPRT-3,pa,In which city was the 1992 Cricket World Cup final played?,"In 1992, which city hosted the final of the Cricket World Cup?",54.98698414097031
+SPRT-4,ur,In which year did Pakistan win the T20 World Cup?,Pakistan won the Twenty20 World Cup in which year?,63.88664338410659
+SPRT-4,pa,In which year did Pakistan win the T20 World Cup?,Pakistan won the T20 World Cup in which year?,72.60533092042124
+SPRT-5,ur,Who captained Pakistan to the 2009 T20 World Cup win?,"In 2009 Twenty20 World Cup, who captained Pakistan to victory?",67.63862799053331
+SPRT-5,pa,Who captained Pakistan to the 2009 T20 World Cup win?,"In 2009 Twenty20 World Cup, who captained Pakistan's team?",64.26896709077012
+SPRT-6,ur,In which year did Pakistan win the ICC Champions Trophy?,Pakistan won the AI CSCI Champions Trophy in which year?,65.67272542252641
+SPRT-6,pa,In which year did Pakistan win the ICC Champions Trophy?,Pakistan has won the Asia Cup trophy in which year?,43.66359419888611
+SPRT-7,ur,In which year did Pakistan win its first Olympic gold medal in hockey?,Pakistan won its first Olympic gold medal in hockey in which year?,81.72050558206381
+SPRT-7,pa,In which year did Pakistan win its first Olympic gold medal in hockey?,Pakistan won its first Olympic hockey gold medal in which year?,72.05663525647853
+SPRT-8,ur,In which sport did Arshad Nadeem win Olympic gold in 2024?,Arshad Nadeem won the Olympic gold medal in which sport in 2024?,69.73721288475546
+SPRT-8,pa,In which sport did Arshad Nadeem win Olympic gold in 2024?,Ardesh Nendir won the gold medal in the 2024 Olympics in which event?,33.254386378009656
+SPRT-9,ur,Which Pakistani batter scored 337 against the West Indies in 1958?,Which Pakistani batsman scored 337 runs against West Indies in 1958?,74.17938383391014
+SPRT-9,pa,Which Pakistani batter scored 337 against the West Indies in 1958?,"Khairpur, a Pakistani batsman scored 337 runs against West Indies in 1958.",62.47430577342977
+SPRT-10,ur,"Which Pakistani bowler is known as the ""Rawalpindi Express""?","Which Pakistani bowler is famous as ""Rawalpindi Express""?",76.50369985347453
+SPRT-10,pa,"Which Pakistani bowler is known as the ""Rawalpindi Express""?","Is there a Pakistani bowler named ""Ravi Express"" known as eleven arrows?",52.425835178165194
+SPRT-11,ur,"Which Pakistani bowler is nicknamed the ""Sultan of Swing""?","Who was given the nickname ""Sultan of Swinging"" in Pakistan?",55.99863067811661
+SPRT-11,pa,"Which Pakistani bowler is nicknamed the ""Sultan of Swing""?","Can Kirat pitch a Pakistan bowler named ""Sultan of Swinging"" for you?",50.65993427494202
+SPRT-12,ur,Against which team did Pakistan play its first Test match in 1952?,Pakistan played its first Test match in 1952 against which team?,81.94634320952842
+SPRT-12,pa,Against which team did Pakistan play its first Test match in 1952?,Pakistan played its first Test match against India in 1952.,61.677559265610036
+SPRT-13,ur,Who hit the last-ball six against India in the 1986 Sharjah final?,Who had lost the final ball against India in the 1986 Sharjah final?,70.78098211929546
+SPRT-13,pa,Who hit the last-ball six against India in the 1986 Sharjah final?,"In 1986, which player hit the final ball to dismiss India in the Dubai final?",37.843001866713664
+SPRT-14,ur,Which Pakistani squash player went unbeaten for over five years in the 1980s?,Which Pakistani squash player maintained an unbeaten record for more than five years in the 1980s?,73.61801717869865
+SPRT-14,pa,Which Pakistani squash player went unbeaten for over five years in the 1980s?,Hasil Khan Pakistan squash player broke a record for five consecutive years from the 1980s that remained unbeaten?,53.223977325810345
+SPRT-15,ur,In which city was the 1996 Cricket World Cup final played?,The final of the 1996 cricket World Cup was played in which city?,65.26034407945683
+SPRT-15,pa,In which city was the 1996 Cricket World Cup final played?,"In 1996, which city hosted the final of the Cricket World Cup?",54.98698414097031
+PHE-01,ur,In which year did the All-India Muslim League pass the Lahore (Pakistan) Resolution?,When did the Pakistan Muslim League approve the Lahore Resolution (Pakistan Resolution)?,52.06559067150566
+PHE-01,pa,In which year did the All-India Muslim League pass the Lahore (Pakistan) Resolution?,Has the Pakistan branch of the Indian Muslim League been established since the year 1947?,36.370131863679966
+PHE-02,ur,Who moved the Lahore Resolution at the Muslim League session in March 1940?,"In the session of Muslim League in March 1940, who proposed the Lahore Resolution?",70.43346658574886
+PHE-02,pa,Who moved the Lahore Resolution at the Muslim League session in March 1940?,When was the proposal for the Lahore Resolution presented at the Muslim League meeting in March 1940?,66.96047834206658
+PHE-03,ur,Who delivered the 1930 Allahabad Address proposing a consolidated Muslim state in north-western India?,In which speech in 1930 was a proposal for a strong Muslim state in North-Western India put forward?,37.92247817269514
+PHE-03,pa,Who delivered the 1930 Allahabad Address proposing a consolidated Muslim state in north-western India?,"In 1930, this proposal was put forward for a definite Muslim state in North-West India when delivering a speech?",39.17515828430875
+PHE-04,ur,Who coined the name 'Pakistan' in his 1933 pamphlet Now or Never?,"In the pamphlet ""When or Never"" of 1933, who placed the name ""Pakistan""?",48.079319506819964
+PHE-04,pa,Who coined the name 'Pakistan' in his 1933 pamphlet Now or Never?,"In 1933, which document ""Hind or Not"" and ""Pakistan"" was proposed at what time?",25.593525841820973
+PHE-05,ur,In which city was the All-India Muslim League founded in 1906?,When was the All India Muslim League established in which city in 1906?,67.00680583646391
+PHE-05,pa,In which city was the All-India Muslim League founded in 1906?,When and where was the Indian Muslim League founded in 1906?,61.411987001899114
+PHE-06,ur,In which year did Muhammad Ali Jinnah present his Fourteen Points?,Mohammad Ali Jinnah presented his fourteen points in which year?,66.4529418746831
+PHE-06,pa,In which year did Muhammad Ali Jinnah present his Fourteen Points?,Mohammad Ali Jinnah raised his fourteen points sixteen years ago?,45.19592669426187
+PHE-07,ur,In which year did the British Cabinet Mission visit India to discuss transfer of power?,When did India arrive for the discussion of the transfer of power to the British cabinet mission regarding the partition?,50.46046022442835
+PHE-07,pa,In which year did the British Cabinet Mission visit India to discuss transfer of power?,British cabinet mission transfer of power discussion year India came?,49.85094894653233
+PHE-08,ur,Who chaired the Boundary Commissions that drew the Punjab and Bengal borders in 1947?,Who headed the commission to determine the borders of Punjab and Bengal in 1947?,49.902973543171946
+PHE-08,pa,Who chaired the Boundary Commissions that drew the Punjab and Bengal borders in 1947?,"When did the Boundary Commission, which was responsible for determining the borders of Punjab and Bengal, come into existence?",54.65353114480918
+PHE-09,ur,Which 1947 British Act created the independent dominions of Pakistan and India?,Which British Act of 1947 created the separate dominions of Pakistan and India?,69.34945279188585
+PHE-09,pa,Which 1947 British Act created the independent dominions of Pakistan and India?,"In 1947, the British Indian Act created the independent dominions of Pakistan and India?",83.55723735509639
+PHE-10,ur,Who was the first Governor-General of Pakistan?,Who were Pakistan's first Governor General?,59.0592510061404
+PHE-10,pa,Who was the first Governor-General of Pakistan?,Who was the first governor general of Pakistan?,79.19480725916318
+PHE-11,ur,Who was the first Prime Minister of Pakistan?,The first Prime Minister of Pakistan was who?,81.85831754717205
+PHE-11,pa,Who was the first Prime Minister of Pakistan?,Who was Pakistan's first Prime Minister?,70.09383523140868
+PHE-12,ur,In which city was Liaquat Ali Khan assassinated in October 1951?,Liqa Ali Khan was killed in which city in October 1951?,53.465779813827076
+PHE-12,pa,In which city was Liaquat Ali Khan assassinated in October 1951?,Liaquat Ali Khan was killed in October 1951 in the city of Karachi?,55.584240859690226
+PHE-13,ur,On what date did Muhammad Ali Jinnah die?,When did Muhammad Ali Jinnah's transition occur?,56.490662889533574
+PHE-13,pa,On what date did Muhammad Ali Jinnah die?,When did Muhammad Ali Jinnah's history end with death?,57.9378370842474
+PHE-14,ur,In which city was Muhammad Ali Jinnah born?,Mohammad Ali Jinnah was born in which city?,67.85847285313605
+PHE-14,pa,In which city was Muhammad Ali Jinnah born?,Where was Muhammad Ali Janjawada born?,47.05810119273572
+PHE-15,ur,In which city was Allama Muhammad Iqbal born?,Where was Allama Muhammad Iqbal born?,71.81132594467343
+PHE-15,pa,In which city was Allama Muhammad Iqbal born?,Where was Allama Muhammad Iqbal born?,71.81132594467343
+PHE-16,ur,Which city served as the first capital of Pakistan?,Which city was Pakistan's first capital city?,56.07918414836027
+PHE-16,pa,Which city served as the first capital of Pakistan?,Which city in Pakistan was the site of the first capital city?,63.92683834336626
+PHE-17,ur,In which year did Pakistan's Constituent Assembly adopt the Objectives Resolution?,Pakistan's Constitution Assembly ratified the Objectives Resolution in which year?,72.18070674477228
+PHE-17,pa,In which year did Pakistan's Constituent Assembly adopt the Objectives Resolution?,Pakistan's elected assembly has ratified the purpose contract for how many years?,29.66142303819955
+PHE-18,ur,In which year did Pakistan adopt its first constitution?,Pakistan adopted its first constitution in which year?,79.45281670199101
+PHE-18,pa,In which year did Pakistan adopt its first constitution?,Pakistan adopted its first national budget in which year?,57.73369919943221
+PHE-19,ur,On what date did Pakistan become an Islamic Republic?,Pakistan was established as an Islamic Republic on what date?,63.249777268704634
+PHE-19,pa,On what date did Pakistan become an Islamic Republic?,When was Pakistan's first democratic republic established under an Islamic republic?,43.147811732089814
+PHE-20,ur,In which year was Pakistan's first martial law imposed?,When did the first martial law begin in Pakistan?,44.59865712053919
+PHE-20,pa,In which year was Pakistan's first martial law imposed?,When did Pakistan and the first Marshall Islands establish diplomatic relations?,28.086211318029598
+PHE-21,ur,Who contested the 1965 presidential election against Ayub Khan as the opposition candidate?,"In the 1965 general election, who were the opposition candidates against Ebrahim Khan?",53.9595797455439
+PHE-21,pa,Who contested the 1965 presidential election against Ayub Khan as the opposition candidate?,Who would be the opposition candidate in the election against Iqbal Khan in 1965?,53.055213622597286
+PHE-22,ur,What was the code name of the covert operation Pakistan launched in Kashmir in August 1965?,What was the code name of the covert operation that Pakistan started in Kashmir in August 1965?,84.66599249047852
+PHE-22,pa,What was the code name of the covert operation Pakistan launched in Kashmir in August 1965?,August 1965 and Pakistan started a limited war with Kashmir in response to the earlier conflict.,37.106543404989424
+PHE-23,ur,The Tashkent Declaration of January 1966 ended which conflict between India and Pakistan?,January 1966 declaration by Tashkent ended which dispute between India and Pakistan?,68.94530900448326
+PHE-23,pa,The Tashkent Declaration of January 1966 ended which conflict between India and Pakistan?,"In January 1966, Tashkent declaration put an end to the conflict between India and Pakistan?",70.70729352858562
+PHE-24,ur,In which year was the Indus Waters Treaty signed between India and Pakistan?,When was the Sindh Water Accord between India and Pakistan signed?,54.416303053045354
+PHE-24,pa,In which year was the Indus Waters Treaty signed between India and Pakistan?,When was the Indus Waters Treaty signed between India and Pakistan?,85.08315331737191
+PHE-25,ur,Who succeeded Ayub Khan as President of Pakistan in March 1969?,Who became the Prime Minister of Pakistan after March 1969 following Ayub Khan?,44.43427781614264
+PHE-25,pa,Who succeeded Ayub Khan as President of Pakistan in March 1969?,Who became the Prime Minister of Pakistan after March 1969?,38.82890696122986
+PHE-26,ur,Which language did the 1952 Language Movement in East Pakistan demand be recognised as a state language?,"In 1952, the movement for language of East Pakistan demanded the status of which language as a state language?",61.138347894743525
+PHE-26,pa,Which language did the 1952 Language Movement in East Pakistan demand be recognised as a state language?,"In 1952, what did the movement for language rights demand for the provincial status of Eastern Punjabi?",31.429486506911214
+PHE-27,ur,Which party won the most seats in Pakistan's 1970 general election?,"In the 1970 general elections of Pakistan, which community won the most seats?",68.6329194084348
+PHE-27,pa,Which party won the most seats in Pakistan's 1970 general election?,Has the Pakistan People's Party won in all constituencies during the 1970 general elections?,52.14270421447122
+PHE-28,ur,On what date did Pakistani forces in East Pakistan surrender in 1971?,In which date did the Pakistani forces insert troops in East Pakistan in 1971?,65.50006005733898
+PHE-28,pa,On what date did Pakistani forces in East Pakistan surrender in 1971?,When did the Eastern Pakistan forces clamp down on the history of the Cripps Mission?,29.47864423556209
+PHE-29,ur,Who signed the 1972 Simla Agreement with Zulfikar Ali Bhutto on behalf of India?,Who had signed on behalf of India for the 1972 included agreement with Zulfikar Ali Bhutto?,73.10828019580875
+PHE-29,pa,Who signed the 1972 Simla Agreement with Zulfikar Ali Bhutto on behalf of India?,Did Zulfikar Ali Bhutto negotiate the treaty with India in 1972 involving Pakistan?,38.06039990165489
+PHE-30,ur,In which year was the Pakistan Peoples Party founded by Zulfikar Ali Bhutto?,Pakistan People's Party was founded by Zulfikar Ali Bhutto in which year?,76.88365364491709
+PHE-30,pa,In which year was the Pakistan Peoples Party founded by Zulfikar Ali Bhutto?,Has Pakistan People's Party's foundation been laid by Qasim Ali Bhutto in 1967?,43.29607190639928
+PHE-31,ur,Under whose government was Pakistan's 1973 Constitution adopted?,When was the 1973 Constitution adopted in Pakistan?,54.25254958540181
+PHE-31,pa,Under whose government was Pakistan's 1973 Constitution adopted?,When was Pakistan established as a constitution-based government in 1973?,50.49874532101737
+PHE-32,ur,In which city was the 1974 Islamic Summit Conference (OIC) held?,The Islamic Conference (OIC) in 1974 was held in which city?,57.90182873826637
+PHE-32,pa,In which city was the 1974 Islamic Summit Conference (OIC) held?,When was the Islamic Conference (OIC) held in Karachi city in 1974?,56.88746321052823
+PHE-33,ur,On what date did General Zia-ul-Haq overthrow Zulfikar Ali Bhutto's government?,General Zia-ul-Haq changed the chair of Zulfikar Ali Bhutto's government on what date?,73.09074525569143
+PHE-33,pa,On what date did General Zia-ul-Haq overthrow Zulfikar Ali Bhutto's government?,General Zia ul Haq handed over the chairmanship of Zulfiquar Ali Bhutto's government to whom?,55.55068842200567
+PHE-34,ur,On what date was Zulfikar Ali Bhutto executed?,When was Zulfikar Ali Bhutto hanged?,55.44646082373049
+PHE-34,pa,On what date was Zulfikar Ali Bhutto executed?,Has Dawood Ali Bhatti ever been involved in the assassination of history?,18.616314299338494
+PHE-35,ur,On what date did Zia-ul-Haq die in a plane crash near Bahawalpur?,When did Jan Bhaig die in the airplane accident near Bahawalpur on what date?,47.112569506978396
+PHE-35,pa,On what date did Zia-ul-Haq die in a plane crash near Bahawalpur?,The date of the death of the iron of the accident involving the ship at Bahawalpur's house?,25.783751865316983
+PHE-36,ur,In which year did Benazir Bhutto first become Prime Minister of Pakistan?,Benazir Bhutto became Pakistan's first Prime Minister in which year?,65.16568836348662
+PHE-36,pa,In which year did Benazir Bhutto first become Prime Minister of Pakistan?,When did Benazir Bhutto's first term as Prime Minister of Pakistan begin?,64.65107578420691
+PHE-37,ur,On what date did Pakistan conduct its first nuclear tests at Chagai?,Pakistan conducted its first atomic试验在翻译时需要注意专业术语的准确性，这里应翻译为“核试验”而非“原子试验”—— Pakistan conducted its first atomic tests on which date in Chaghi?,41.85905691876221
+PHE-37,pa,On what date did Pakistan conduct its first nuclear tests at Chagai?,Pakistan conducted their first atomic test in the Chagai desert on what date?,52.56649089274609
+PHE-38,ur,On what date did General Pervez Musharraf seize power in a military coup?,General Pervez Musharraf seized power through a military coup on what date?,74.99401852459465
+PHE-38,pa,On what date did General Pervez Musharraf seize power in a military coup?,General Proveez Mushref has taken the path of military uprising to save the history of power struggles?,34.75455492631388
+PHE-39,ur,On what date was Benazir Bhutto assassinated in Rawalpindi?,When was Benazir Bhutto assassinated in Rawalpindi?,82.71689207237196
+PHE-39,pa,On what date was Benazir Bhutto assassinated in Rawalpindi?,When did Benazir Bhutto's assassination take place in Rawalpindi nullah?,58.13820509425142
+PHE-40,ur,Which Pakistani scientist won the Nobel Prize in Physics in 1979?,Which Pakistani scientist won the Nobel Prize in Physics in 1979?,100.0
+PHE-40,pa,Which Pakistani scientist won the Nobel Prize in Physics in 1979?,When did a Pakistani scientist win the Nobel Prize in Natural Sciences?,59.510178875484165

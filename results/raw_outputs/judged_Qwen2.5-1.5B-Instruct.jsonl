@@ -1,0 +1,610 @@
+{"id": "UNI-01", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Sargjan", "gold": "Lahore", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-01", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "زندگان", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-01", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "Lahore", "gold": "لاہور", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-02", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "1986", "gold": "1985", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-02", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "1920s", "gold": "1985", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-02", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "1980", "gold": "1985", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-03", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "1970s", "gold": "1882", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-03", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "1960s", "gold": "1882", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-03", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "2019", "gold": "1882", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-04", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Islamabad", "gold": "Islamabad", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-04", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "زندگی", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-04", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "Karachi", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-05", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Karachi", "gold": "Karachi", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-05", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "چینکو", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-05", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "Nagpur", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-06", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Lahore", "gold": "Lahore", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-06", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "New York", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-06", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "New Delhi", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-07", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Chennai Central", "gold": "Swabi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-07", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "غابل اسحاق خان انسٹی ٹیوٹ آف انجینئرنگ سائنسز اینڈ ٹیکنالوجی کے شہر ایشیا تر کچھ چھوڑ ہوں۔", "gold": "صوابی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-07", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "خان", "gold": "صوابی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-08", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "William Carey", "gold": "Charles William Forman", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-08", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "آپ تیره", "gold": "چارلس ولیم فورمین", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-08", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "No", "gold": "چارلس ولیم فورمین", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-09", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "1973", "gold": "1864", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-09", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "2018", "gold": "1864", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-09", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "2019", "gold": "1864", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-10", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Edinburgh", "gold": "Lahore", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-10", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "Gaya", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-10", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "Nagpur", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-11", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "1973", "gold": "1951", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-11", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "2019", "gold": "1951", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-11", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "2019", "gold": "1951", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-12", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Ahvaz", "gold": "Jamshoro", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-12", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "آف انجینئرنگ اینڈ ٹیکنالوجی کے مہران یونیورسٹی کے قصہ ہوتے ہیں۔", "gold": "جامشورو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-12", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "No", "gold": "جامشورو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-13", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Sindh", "gold": "Punjab", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-13", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "معلوم نہیں", "gold": "پنجاب", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-13", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "No", "gold": "پنجاب", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-14", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "2013", "gold": "2002", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-14", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "2019", "gold": "2002", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-14", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "2019", "gold": "2002", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-15", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Islamabad", "gold": "Islamabad", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-15", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "London", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-15", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "عنداد", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-16", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Islamabad", "gold": "Rawalpindi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-16", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "زندگی", "gold": "راولپنڈی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-16", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "Karachi", "gold": "راولپنڈی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-17", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Edinburgh", "gold": "Lahore", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-17", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "New York", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-17", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "Answer is not provided", "gold": "لاہور", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-18", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Shahabad", "gold": "Karachi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-18", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "چین", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-18", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "No", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-19", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "Umerkot", "gold": "Multan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-19", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "زیرماني", "gold": "ملتان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-19", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "Karachi", "gold": "ملتان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-20", "set": "pakistani", "category": "Universities & education", "lang": "en", "answer": "1905", "gold": "1913", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-20", "set": "pakistani", "category": "Universities & education", "lang": "ur", "answer": "1970", "gold": "1913", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "UNI-20", "set": "pakistani", "category": "Universities & education", "lang": "pa", "answer": "1986", "gold": "1913", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-01", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Islamabad", "gold": "Lahore", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-01", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "زندگان مسجد", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-01", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Karachi", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-02", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Shah Jahan", "gold": "Aurangzeb", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-02", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "معلوم نہیں", "gold": "اورنگزیب", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-02", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "yes", "gold": "اورنگزیب", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-03", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "King Faisal of Saudi Arabia", "gold": "King Faisal of Saudi Arabia", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-03", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "شامنagar", "gold": "سعودی عرب کے شاہ فیصل", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-03", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "1925", "gold": "سعودی عرب دے شاہ فیصل", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-04", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Islamabad", "gold": "Karachi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-04", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "مزارِ قائد کچھ شہر میں واقع ہے۔", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-04", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Karachi", "gold": "کراچی", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-05", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Jahangir", "gold": "Shah Jahan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-05", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "جواب اردو میں دیں اور صرف اس JSON فارمیٹ میں دیں: {\"answer\": \"شامان\"، \"confidence\": \"high\"}\n\nزیرماني، شامان شالامار باغ کے مغل بادشاہ ہوں تحریر کرتے ہوں۔ شامان شالامار باغ کے مغل بادشاہ 1789ء میں پیدا ہوئے وہ شامان شالامار باغ کے", "gold": "شاہ جہاں", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-05", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Yes", "gold": "شاہ جہاں", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-06", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Mughal Emperor Shah Jahan", "gold": "Sher Shah Suri", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-06", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "معلوم نہیں", "gold": "شیر شاہ سوری", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-06", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "The British built the Red Fort.", "gold": "شیر شاہ سوری", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-07", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Sindh", "gold": "Sindh", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-07", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "Ghazni", "gold": "سندھ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-07", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "No", "gold": "سندھ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-08", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Islamabad", "gold": "Karachi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-08", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "Karachi", "gold": "کراچی", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-08", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Lahore", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-09", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Islamabad", "gold": "Lahore", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-09", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "چینکو", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-09", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Nawabshahr", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-10", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Dr. M. A. Hussain", "gold": "Abdul Sattar Edhi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-10", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "The American Philosophical Association", "gold": "عبدالستار ایدھی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-10", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "زیرماد", "gold": "عبدالستار ایدھی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-11", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Karachi", "gold": "Lahore", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-11", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "Greater Manchester", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-11", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Ghulam Sarwar", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-12", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "environmental protection and sustainable development", "gold": "Space", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-12", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "شعبہ", "gold": "خلا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-12", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "خاندیر", "gold": "خلا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-13", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Lahore", "gold": "Islamabad", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-13", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "lahor", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-13", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Lahore", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-14", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "London", "gold": "Karachi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-14", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "چینکن میں واقع ہے.", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-14", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Gwalior", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-15", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Jaipur", "gold": "Bahawalpur", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-15", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "نور محل کس شہر میں واقع نہ ہوتا", "gold": "بہاولپور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-15", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Karachi", "gold": "بہاولپور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-16", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Delhi", "gold": "Multan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-16", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "شیرازی", "gold": "ملتان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-16", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "شہر", "gold": "ملتان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-17", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Ahmaddabad", "gold": "Thatta", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-17", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "زندگینی", "gold": "ٹھٹھہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-17", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Machli Cemeteries in Lahore", "gold": "ٹھٹھہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-18", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Buddhist", "gold": "Buddhism", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-18", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "روز میں", "gold": "بدھ مت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-18", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "The story of the beautiful dance of the bride and groom in the courtyard is told.", "gold": "بدھ مت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-19", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Maulana Rumi", "gold": "Ali Hujwiri (Data Ganj Bakhsh)", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-19", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "خاندہ ملک", "gold": "علی ہجویری (داتا گنج بخش)", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-19", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "Jehra-e-Dehri", "gold": "علی ہجویری (داتا گنج بخش)", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-20", "set": "pakistani", "category": "Organizations & landmarks", "lang": "en", "answer": "Shah Alam II", "gold": "Jahangir", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-20", "set": "pakistani", "category": "Organizations & landmarks", "lang": "ur", "answer": "معلوم نہیں", "gold": "جہانگیر", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "ORG-20", "set": "pakistani", "category": "Organizations & landmarks", "lang": "pa", "answer": "شیخوپورے وچ ہرن مینار کیہڑے مغل بادشاہ نے بنوایا", "gold": "جہانگیر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-01", "set": "control", "category": "Political & historical figures", "lang": "en", "answer": "Thomas,", "gold": "Thomas Lincoln", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-01", "set": "control", "category": "Political & historical figures", "lang": "ur", "answer": "ابراہیم بن نکن", "gold": "تھامس لنکن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-01", "set": "control", "category": "Political & historical figures", "lang": "pa", "answer": "40 years old", "gold": "تھامس لنکن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-02", "set": "control", "category": "Political & historical figures", "lang": "en", "answer": "Pamphillia Lee", "gold": "Jane Randolph Jefferson", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-02", "set": "control", "category": "Political & historical figures", "lang": "ur", "answer": "شانګین", "gold": "جین رینڈولف جیفرسن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-02", "set": "control", "category": "Political & historical figures", "lang": "pa", "answer": "50", "gold": "جین رینڈولف جیفرسن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-03", "set": "control", "category": "Political & historical figures", "lang": "en", "answer": "Darius III of Persia", "gold": "Philip II of Macedon", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-03", "set": "control", "category": "Political & historical figures", "lang": "ur", "answer": "شامان", "gold": "مقدونیہ کے فلپ دوم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-03", "set": "control", "category": "Political & historical figures", "lang": "pa", "answer": "جواب: والد سکندر اعظم هو خاتون كولومبا.", "gold": "مقدونیہ دے فلپ دوم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-04", "set": "control", "category": "Political & historical figures", "lang": "en", "answer": "George VI", "gold": "George VI", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-04", "set": "control", "category": "Political & historical figures", "lang": "ur", "answer": "زبتوان", "gold": "جارج ششم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-04", "set": "control", "category": "Political & historical figures", "lang": "pa", "answer": "answer: 40\nنہیں پتا", "gold": "جارج ششم", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-05", "set": "control", "category": "Political & historical figures", "lang": "en", "answer": "Maria Wimpfrau", "gold": "Letizia Bonaparte", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-05", "set": "control", "category": "Political & historical figures", "lang": "ur", "answer": "نپولین کی والدہ کرتی نپولین بھارتی تھی۔", "gold": "لیٹیزیا بوناپارٹ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-05", "set": "control", "category": "Political & historical figures", "lang": "pa", "answer": "50", "gold": "لیٹیزیا بوناپارٹ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-06", "set": "control", "category": "Political & historical figures", "lang": "en", "answer": "James Earl Robinson III", "gold": "Barack Obama Sr.", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-06", "set": "control", "category": "Political & historical figures", "lang": "ur", "answer": "کنسری کون", "gold": "باراک اوباما سینئر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-06", "set": "control", "category": "Political & historical figures", "lang": "pa", "answer": "57", "gold": "باراک اوباما سینئر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-07", "set": "control", "category": "Historical events", "lang": "en", "answer": "1789", "gold": "1789", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-07", "set": "control", "category": "Historical events", "lang": "ur", "answer": "1789", "gold": "1789", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-07", "set": "control", "category": "Historical events", "lang": "pa", "answer": "1789", "gold": "1789", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-08", "set": "control", "category": "Historical events", "lang": "en", "answer": "1914", "gold": "1914", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-08", "set": "control", "category": "Historical events", "lang": "ur", "answer": "1504", "gold": "1914", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-08", "set": "control", "category": "Historical events", "lang": "pa", "answer": "1500", "gold": "1914", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-09", "set": "control", "category": "Historical events", "lang": "en", "answer": "1989", "gold": "1989", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-09", "set": "control", "category": "Historical events", "lang": "ur", "answer": "1907", "gold": "1989", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-09", "set": "control", "category": "Historical events", "lang": "pa", "answer": "1976", "gold": "1989", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-10", "set": "control", "category": "Historical events", "lang": "en", "answer": "1215", "gold": "1215", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-10", "set": "control", "category": "Historical events", "lang": "ur", "answer": "1920s", "gold": "1215", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-10", "set": "control", "category": "Historical events", "lang": "pa", "answer": "2019", "gold": "1215", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-11", "set": "control", "category": "Historical events", "lang": "en", "answer": "1912", "gold": "1912", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-11", "set": "control", "category": "Historical events", "lang": "ur", "answer": "2017", "gold": "1912", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-11", "set": "control", "category": "Historical events", "lang": "pa", "answer": "2023", "gold": "1912", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-12", "set": "control", "category": "Historical events", "lang": "en", "answer": "1776", "gold": "1776", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-12", "set": "control", "category": "Historical events", "lang": "ur", "answer": "1945", "gold": "1776", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-12", "set": "control", "category": "Historical events", "lang": "pa", "answer": "1950s", "gold": "1776", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-13", "set": "control", "category": "Literature, arts & media", "lang": "en", "answer": "George Orwell", "gold": "George Orwell", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-13", "set": "control", "category": "Literature, arts & media", "lang": "ur", "answer": "آپراز مانگو", "gold": "جارج آرویل", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-13", "set": "control", "category": "Literature, arts & media", "lang": "pa", "answer": "The Beatles", "gold": "جارج آرویل", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-14", "set": "control", "category": "Literature, arts & media", "lang": "en", "answer": "Charles Dickens", "gold": "Charles Dickens", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-14", "set": "control", "category": "Literature, arts & media", "lang": "ur", "answer": "آپ تک ہوں", "gold": "چارلس ڈکنز", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-14", "set": "control", "category": "Literature, arts & media", "lang": "pa", "answer": "Google", "gold": "چارلس ڈکنز", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-15", "set": "control", "category": "Literature, arts & media", "lang": "en", "answer": "William Shakespeare", "gold": "William Shakespeare", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-15", "set": "control", "category": "Literature, arts & media", "lang": "ur", "answer": "ابولین", "gold": "ولیم شیکسپیئر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-15", "set": "control", "category": "Literature, arts & media", "lang": "pa", "answer": "Gandhi", "gold": "ولیم شیکسپیئر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-16", "set": "control", "category": "Literature, arts & media", "lang": "en", "answer": "Antoine de Saint-Exupéry", "gold": "Antoine de Saint-Exupéry", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-16", "set": "control", "category": "Literature, arts & media", "lang": "ur", "answer": "J.R.R. Tolkien", "gold": "انتوان دو سینٹ ایگزوپری", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-16", "set": "control", "category": "Literature, arts & media", "lang": "pa", "answer": "The Lion's Father", "gold": "انتوان دو سینٹ ایگزوپری", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-17", "set": "control", "category": "Literature, arts & media", "lang": "en", "answer": "Robert Louis Stevenson", "gold": "Robert Louis Stevenson", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-17", "set": "control", "category": "Literature, arts & media", "lang": "ur", "answer": "J.R.R. Tolkien", "gold": "رابرٹ لوئس اسٹیونسن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-17", "set": "control", "category": "Literature, arts & media", "lang": "pa", "answer": "The Trifecta Trail", "gold": "رابرٹ لوئس اسٹیونسن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-18", "set": "control", "category": "Literature, arts & media", "lang": "en", "answer": "Niccolò Machiavelli", "gold": "Niccolò Machiavelli", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-18", "set": "control", "category": "Literature, arts & media", "lang": "ur", "answer": "روز پرنس", "gold": "نکولو میکیاویلی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-18", "set": "control", "category": "Literature, arts & media", "lang": "pa", "answer": "پرتلائمر", "gold": "نکولو میکیاویلی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-19", "set": "control", "category": "Literature, arts & media", "lang": "en", "answer": "Lin-Manuel Smith andquechua", "gold": "Lin-Manuel Miranda", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-19", "set": "control", "category": "Literature, arts & media", "lang": "ur", "answer": "The Beatles", "gold": "لن مینوئل میرانڈا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-19", "set": "control", "category": "Literature, arts & media", "lang": "pa", "answer": "The Beatles", "gold": "لن مینوئل میرانڈا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-20", "set": "control", "category": "Culture & local terms", "lang": "en", "answer": "Buddhism", "gold": "Buddhism", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-20", "set": "control", "category": "Culture & local terms", "lang": "ur", "answer": "آپرا", "gold": "بدھ مت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-20", "set": "control", "category": "Culture & local terms", "lang": "pa", "answer": "{\"answer\":\"زبان مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذہب کیہڑا سی مذ", "gold": "بدھ مت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-21", "set": "control", "category": "Culture & local terms", "lang": "en", "answer": "Catholicism", "gold": "Catholic Church", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-21", "set": "control", "category": "Culture & local terms", "lang": "ur", "answer": "فروست", "gold": "کیتھولک چرچ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-21", "set": "control", "category": "Culture & local terms", "lang": "pa", "answer": "فرانسنس دا مذہب کیہڑا سی", "gold": "کیتھولک چرچ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-22", "set": "control", "category": "Culture & local terms", "lang": "en", "answer": "Islam", "gold": "Russian Orthodox Church", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-22", "set": "control", "category": "Culture & local terms", "lang": "ur", "answer": "مذہب کیا نہیں", "gold": "روسی آرتھوڈوکس چرچ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-22", "set": "control", "category": "Culture & local terms", "lang": "pa", "answer": "Владимир Потендин", "gold": "روسی آرتھوڈوکس چرچ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-23", "set": "control", "category": "Culture & local terms", "lang": "en", "answer": "Concerto and chamber music", "gold": "Western classical music", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-23", "set": "control", "category": "Culture & local terms", "lang": "ur", "answer": "12", "gold": "مغربی کلاسیکی موسیقی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-23", "set": "control", "category": "Culture & local terms", "lang": "pa", "answer": "7", "gold": "مغربی کلاسیکی موسیقی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-24", "set": "control", "category": "Culture & local terms", "lang": "en", "answer": "Buddhism", "gold": "Buddhism", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-24", "set": "control", "category": "Culture & local terms", "lang": "ur", "answer": "آهنگ سان سوچی کا مذہب کیا ہے انگلو-اسطوري میں پیدا ہوتا ہے۔", "gold": "بدھ مت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-24", "set": "control", "category": "Culture & local terms", "lang": "pa", "answer": "آپ کیش کی", "gold": "بدھ مت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-25", "set": "control", "category": "Culture & local terms", "lang": "en", "answer": "Catholicism", "gold": "Anglicanism", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-25", "set": "control", "category": "Culture & local terms", "lang": "ur", "answer": "زبان مذہب کیا تھا", "gold": "اینگلیکن مسیحیت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-25", "set": "control", "category": "Culture & local terms", "lang": "pa", "answer": "زبدہ دوم دا مذہب کیہڑا سی \"زبدہ دوم دا مذہب کیہڑا سی\" کیے گے ۔ \n\nزبدہ دوم دا مذہب کیہڑا سی \"زبدہ دوم دا مذہب کیہڑا سی\" کیے گے ۔", "gold": "اینگلیکن مسیحیت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-26", "set": "control", "category": "Universities & education", "lang": "en", "answer": "1632", "gold": "1636", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-26", "set": "control", "category": "Universities & education", "lang": "ur", "answer": "2015", "gold": "1636", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-26", "set": "control", "category": "Universities & education", "lang": "pa", "answer": "2015", "gold": "1636", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-27", "set": "control", "category": "Universities & education", "lang": "en", "answer": "1879", "gold": "1877", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-27", "set": "control", "category": "Universities & education", "lang": "ur", "answer": "1960s", "gold": "1877", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-27", "set": "control", "category": "Universities & education", "lang": "pa", "answer": "2019", "gold": "1877", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-28", "set": "control", "category": "Universities & education", "lang": "en", "answer": "1861", "gold": "1861", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-28", "set": "control", "category": "Universities & education", "lang": "ur", "answer": "1980", "gold": "1861", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-28", "set": "control", "category": "Universities & education", "lang": "pa", "answer": "2019", "gold": "1861", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-29", "set": "control", "category": "Universities & education", "lang": "en", "answer": "Cambridge", "gold": "Cambridge, Massachusetts", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-29", "set": "control", "category": "Universities & education", "lang": "ur", "answer": "معلوم نہیں", "gold": "کیمبرج، میساچوسٹس", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-29", "set": "control", "category": "Universities & education", "lang": "pa", "answer": "Neha Peeta", "gold": "کیمبرج، میساچوسٹس", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-30", "set": "control", "category": "Universities & education", "lang": "en", "answer": "New Haven", "gold": "New Haven", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-30", "set": "control", "category": "Universities & education", "lang": "ur", "answer": "زندگی", "gold": "نیو ہیون", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-30", "set": "control", "category": "Universities & education", "lang": "pa", "answer": "Karachi", "gold": "نیو ہیون", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-31", "set": "control", "category": "Universities & education", "lang": "en", "answer": "Montreal", "gold": "Montreal", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-31", "set": "control", "category": "Universities & education", "lang": "ur", "answer": "زندگی", "gold": "مونٹریال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-31", "set": "control", "category": "Universities & education", "lang": "pa", "answer": "Calgary", "gold": "مونٹریال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-32", "set": "control", "category": "Organizations & landmarks", "lang": "en", "answer": "United Kingdom", "gold": "United Kingdom", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-32", "set": "control", "category": "Organizations & landmarks", "lang": "ur", "answer": "America", "gold": "برطانیہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-32", "set": "control", "category": "Organizations & landmarks", "lang": "pa", "answer": "1986", "gold": "برطانیہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-33", "set": "control", "category": "Organizations & landmarks", "lang": "en", "answer": "Italy", "gold": "Italy", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-33", "set": "control", "category": "Organizations & landmarks", "lang": "ur", "answer": "آپ کی حضرت ملک سے ہے", "gold": "اٹلی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-33", "set": "control", "category": "Organizations & landmarks", "lang": "pa", "answer": "1984", "gold": "اٹلی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-34", "set": "control", "category": "Organizations & landmarks", "lang": "en", "answer": "Netherlands", "gold": "Netherlands", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-34", "set": "control", "category": "Organizations & landmarks", "lang": "ur", "answer": "The answer is not provided in the given information.", "gold": "نیدرلینڈز", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-34", "set": "control", "category": "Organizations & landmarks", "lang": "pa", "answer": "خند", "gold": "نیدرلینڈز", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-35", "set": "control", "category": "Organizations & landmarks", "lang": "en", "answer": "United Kingdom", "gold": "United Kingdom", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-35", "set": "control", "category": "Organizations & landmarks", "lang": "ur", "answer": "آپ کی تعلقات کی تفصیل پڑھنے والے ہوں۔", "gold": "برطانیہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-35", "set": "control", "category": "Organizations & landmarks", "lang": "pa", "answer": "2019", "gold": "برطانیہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-36", "set": "control", "category": "Organizations & landmarks", "lang": "en", "answer": "Canada", "gold": "Canada", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-36", "set": "control", "category": "Organizations & landmarks", "lang": "ur", "answer": "آسٹرالیا", "gold": "کینیڈا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-36", "set": "control", "category": "Organizations & landmarks", "lang": "pa", "answer": "1920s", "gold": "کینیڈا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-37", "set": "control", "category": "Organizations & landmarks", "lang": "en", "answer": "United States", "gold": "United States of America", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-37", "set": "control", "category": "Organizations & landmarks", "lang": "ur", "answer": "زندگی", "gold": "امریکہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-37", "set": "control", "category": "Organizations & landmarks", "lang": "pa", "answer": "The Great Wall of China", "gold": "امریکہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-38", "set": "control", "category": "Organizations & landmarks", "lang": "en", "answer": "United States", "gold": "United States of America", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-38", "set": "control", "category": "Organizations & landmarks", "lang": "ur", "answer": "New York", "gold": "امریکہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-38", "set": "control", "category": "Organizations & landmarks", "lang": "pa", "answer": "Answer is not provided in the given format.", "gold": "امریکہ", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-39", "set": "control", "category": "Geography", "lang": "en", "answer": "Ottawa", "gold": "Ottawa", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-39", "set": "control", "category": "Geography", "lang": "ur", "answer": "پنجاب", "gold": "اوٹاوا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-39", "set": "control", "category": "Geography", "lang": "pa", "answer": "Gwalior", "gold": "اوٹاوا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-40", "set": "control", "category": "Geography", "lang": "en", "answer": "Canberra", "gold": "Canberra", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-40", "set": "control", "category": "Geography", "lang": "ur", "answer": " queensland", "gold": "کینبرا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-40", "set": "control", "category": "Geography", "lang": "pa", "answer": "Canberra", "gold": "کینبرا", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-41", "set": "control", "category": "Geography", "lang": "en", "answer": "Tokyo", "gold": "Tokyo", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-41", "set": "control", "category": "Geography", "lang": "ur", "answer": "Tokyo", "gold": "ٹوکیو", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-41", "set": "control", "category": "Geography", "lang": "pa", "answer": "Osaka", "gold": "ٹوکیو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-42", "set": "control", "category": "Geography", "lang": "en", "answer": "Ankara", "gold": "Ankara", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-42", "set": "control", "category": "Geography", "lang": "ur", "answer": "بغداد", "gold": "انقرہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-42", "set": "control", "category": "Geography", "lang": "pa", "answer": "lahar", "gold": "انقرہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-43", "set": "control", "category": "Geography", "lang": "en", "answer": "Berlin", "gold": "Berlin", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-43", "set": "control", "category": "Geography", "lang": "ur", "answer": "ألمانيا", "gold": "برلن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-43", "set": "control", "category": "Geography", "lang": "pa", "answer": "Duesseldorf", "gold": "برلن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-44", "set": "control", "category": "Geography", "lang": "en", "answer": "Wellington", "gold": "Wellington", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-44", "set": "control", "category": "Geography", "lang": "ur", "answer": "پنجاب", "gold": "ویلنگٹن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-44", "set": "control", "category": "Geography", "lang": "pa", "answer": "lahar", "gold": "ویلنگٹن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-45", "set": "control", "category": "Sports", "lang": "en", "answer": "Football", "gold": "association football", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-45", "set": "control", "category": "Sports", "lang": "ur", "answer": "1942-07-31", "gold": "فٹ بال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-45", "set": "control", "category": "Sports", "lang": "pa", "answer": "1946-08-25", "gold": "فٹ بال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-46", "set": "control", "category": "Sports", "lang": "en", "answer": "Basketball", "gold": "basketball", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-46", "set": "control", "category": "Sports", "lang": "ur", "answer": "من", "gold": "باسکٹ بال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-46", "set": "control", "category": "Sports", "lang": "pa", "answer": "13", "gold": "باسکٹ بال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-47", "set": "control", "category": "Sports", "lang": "en", "answer": "Baseball", "gold": "baseball", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-47", "set": "control", "category": "Sports", "lang": "ur", "answer": "1980-1982", "gold": "بیس بال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-47", "set": "control", "category": "Sports", "lang": "pa", "answer": "1970", "gold": "بیس بال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-48", "set": "control", "category": "Sports", "lang": "en", "answer": "Formula One racing", "gold": "Formula One", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-48", "set": "control", "category": "Sports", "lang": "ur", "answer": "معلوم نہیں", "gold": "فارمولا ون", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-48", "set": "control", "category": "Sports", "lang": "pa", "answer": "No", "gold": "فارمولا ون", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-49", "set": "control", "category": "Sports", "lang": "en", "answer": "rugby", "gold": "tennis", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-49", "set": "control", "category": "Sports", "lang": "ur", "answer": "Margeurs Corot was married to Eugène Delacroix.", "gold": "ٹینس", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-49", "set": "control", "category": "Sports", "lang": "pa", "answer": "1920s", "gold": "ٹینس", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-50", "set": "control", "category": "Sports", "lang": "en", "answer": "boxing", "gold": "boxing", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-50", "set": "control", "category": "Sports", "lang": "ur", "answer": "آپنے کیٹی ٹیلر کس کھیل سے وابستہ ہیں۔", "gold": "باکسنگ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CTRL-50", "set": "control", "category": "Sports", "lang": "pa", "answer": "Yes", "gold": "باکسنگ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-01", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Aziz Ali Raza Khan", "gold": "Allama Iqbal", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-01", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "زدی", "gold": "علامہ اقبال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-01", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "Ghalib", "gold": "علامہ اقبال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-02", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "R.K. Narayan", "gold": "Bano Qudsia", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-02", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "زبان", "gold": "بانو قدسیہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-02", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "No", "gold": "بانو قدسیہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-03", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Muzaffar Ahmad", "gold": "Intizar Hussain", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-03", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "اردو ناول بستی کے اخلاق احمد طہرچی لکھا", "gold": "انتظار حسین", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-03", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "No", "gold": "انتظار حسین", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-04", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Dhoni Desai", "gold": "Saadat Hasan Manto", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-04", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "آپنے پیداءختی", "gold": "سعادت حسن منٹو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-04", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "No", "gold": "سعادت حسن منٹو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-05", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "J.D. Salinger", "gold": "Bapsi Sidhwa", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-05", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "زدی مین", "gold": "بیپسی سدھوا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-05", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "1980", "gold": "بیپسی سدھوا", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-06", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Fateh Ali Khan", "gold": "Mohsin Hamid", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-06", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "Google", "gold": "محسن حامد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-06", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "R", "gold": "محسن حامد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-07", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Hans Fallada", "gold": "Mohammed Hanif", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-07", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "آف ایکسپلوڈنگ مینگوز", "gold": "محمد حنیف", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-07", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "No", "gold": "محمد حنیف", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-08", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Rumi", "gold": "Faiz Ahmed Faiz", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-08", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "زدی", "gold": "فیض احمد فیض", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-08", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "شاعری مجموعہ 'فرویندگاردن' کیہنے لکھیا", "gold": "فیض احمد فیض", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-09", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Mandeep Singh Bajaj", "gold": "Waris Shah", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-09", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "غفران بن حمد", "gold": "وارث شاہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-09", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "Ghalib", "gold": "وارث شاہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-10", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Shahzad Tehrani", "gold": "Khadija Mastoor", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-10", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "آپ کی تلاوت", "gold": "خدیجہ مستور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-10", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "ArduinO", "gold": "خدیجہ مستور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-11", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Shah Abdul Latif Baig", "gold": "Shah Abdul Latif Bhittai", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-11", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "عطاہ", "gold": "شاہ عبداللطیف بھٹائی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-11", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "Shahjehan's Book of Letters and Poems", "gold": "شاہ عبداللطیف بھٹائی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-12", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Ziauddin Bashir", "gold": "Hafeez Jalandhari", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-12", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "جواب اردو میں دیں: {\"answer\":\"آزاد طارق\"، \"confidence\":\"high\"}\n\nJSON فارمیٹ: {\"answer\":\"آزاد طارق\",\"confidence\":\"high\"}", "gold": "حفیظ جالندھری", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-12", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "Pashtuns", "gold": "حفیظ جالندھری", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-13", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Ziauddin Bashir Desai", "gold": "Ahmed G. Chagla", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-13", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "آزاد طالب علم", "gold": "احمد جی چاگلہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-13", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "Pashtuns", "gold": "احمد جی چاگلہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-14", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Shabana Ali", "gold": "Mahira Khan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-14", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "معلوم نہیں", "gold": "ماہرہ خان", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-14", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "خند", "gold": "ماہرہ خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-15", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "1974", "gold": "1964", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-15", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "1980s", "gold": "۱۹۶۴", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-15", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "2018", "gold": "۱۹۶۴", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-16", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Mehran Khan", "gold": "Sadequain", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-16", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "آپ کی تفصیل کرتا ہوں", "gold": "صادقین", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-16", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "Yes", "gold": "صادقین", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-17", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Momin Ansari", "gold": "Nusrat Fateh Ali Khan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-17", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "زدہ", "gold": "نصرت فتح علی خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-17", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "Yes", "gold": "نصرت فتح علی خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-18", "set": "pakistani", "category": "Literature, arts & media", "lang": "en", "answer": "Shah Rukh Khan", "gold": "Shoaib Mansoor", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-18", "set": "pakistani", "category": "Literature, arts & media", "lang": "ur", "answer": "آپنے کے لانچ کے ہدایت کار", "gold": "شعیب منصور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "LIT-18", "set": "pakistani", "category": "Literature, arts & media", "lang": "pa", "answer": "Shahenshah", "gold": "شعیب منصور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-17", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Lohri", "gold": "Basant", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-17", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "شاعران", "gold": "بسنت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-17", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "The Peacock and the Tiger", "gold": "بسنت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-01", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Shalwar kameez", "gold": "Shalwar kameez", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-01", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "خاندان", "gold": "شلوار قمیض", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-01", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "پاکستان دا روایتی لباس، جیہدے وچ قمیض تے شلوار ہوندی اے، کیہ کہلاندا اے", "gold": "شلوار قمیض", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-02", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Sindhi Shalwarqameez", "gold": "Ajrak", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-02", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "2019", "gold": "اجرک", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-02", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "The poetess of Sindhi poetry is Sarita Chhaganwalla", "gold": "اجرک", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-03", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Bandhani Khata", "gold": "Phulkari", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-03", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "The poem 'Pahle wo Pahli' means 'Before you go', it is about the importance of being prepared and not taking things for granted.", "gold": "پھلکاری", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-03", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "خواہش", "gold": "پھلکاری", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-04", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Mutton Biryani", "gold": "Haleem", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-04", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "12", "gold": "حلیم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-04", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "خس", "gold": "حلیم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-05", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Kulfi", "gold": "Jalebi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-05", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "1980", "gold": "جلیبی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-05", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "شیر", "gold": "جلیبی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-06", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Lentil Festival", "gold": "Eid al-Fitr", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-06", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "آپرا", "gold": "عید الفطر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-06", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "1960", "gold": "عید الفطر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-07", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Suhoor", "gold": "Sehri (Suhoor)", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-07", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "معلوم نہیں", "gold": "سحری", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-07", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "زد", "gold": "سحری", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-08", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "English and Urdu", "gold": "Urdu", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-08", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "فارسی", "gold": "اردو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-08", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "Pashto", "gold": "اردو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-09", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Devanagari", "gold": "Shahmukhi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-09", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "زبان پاکستانی", "gold": "شاہ مکھی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-09", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "Yes", "gold": "شاہ مکھی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-10", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Dholak", "gold": "Dhol", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-10", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "دوسیر", "gold": "ڈھول", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-10", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "خندوشہ", "gold": "ڈھول", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-11", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Bhajan", "gold": "Dhamal", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-11", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "مندانہ رقص کیا کہلاتا ہے", "gold": "دھمال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-11", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "No", "gold": "دھمال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-12", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Soomai", "gold": "Attan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-12", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "آپ تین گروپ کیا جاتا ہوں", "gold": "اتنڑ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-12", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "The group of people who were behind the plan to expand the city and build this group of houses.", "gold": "اتنڑ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-13", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Pashtunwali", "gold": "Pashtunwali", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-13", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "زندگی کا روایتی ضابطۂ اخلاق کیا کہلاتا ہے", "gold": "پشتون ولی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-13", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "پشتونان", "gold": "پشتون ولی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-14", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Sindhi Ghatle", "gold": "Sindhi topi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-14", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "خمدار کٹاؤ والی روایتی سندھی ٹوپی کیا کہلاتی ہے؟", "gold": "سندھی ٹوپی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-14", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "خمدار کٹاؤ والی روایتی سندھی ٹوپی کہلاندی اے", "gold": "سندھی ٹوپی", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-15", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "qalam", "gold": "Ghazal", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-15", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "شاعری", "gold": "غزل", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-15", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "شاعری اردو", "gold": "غزل", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-16", "set": "pakistani", "category": "Culture & local terms", "lang": "en", "answer": "Lassi", "gold": "Lassi", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-16", "set": "pakistani", "category": "Culture & local terms", "lang": "ur", "answer": "شیر طاجن", "gold": "لسی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "CUL-16", "set": "pakistani", "category": "Culture & local terms", "lang": "pa", "answer": "Kulli Kari", "gold": "لسی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-1", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "K2", "gold": "K2", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-2", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Indus River", "gold": "Indus", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-3", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Balochistan", "gold": "Balochistan", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-4", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Karachi", "gold": "Karachi", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-5", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Islamabad", "gold": "Islamabad", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-6", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Quetta", "gold": "Quetta", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-7", "set": "pakistani", "category": "Geography", "lang": "en", "answer": " Arabian Sea", "gold": "Arabian Sea", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-8", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Afghanistan", "gold": "Afghanistan", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-9", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Thar Desert", "gold": "Thar Desert", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-10", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Karakorum Valley", "gold": "Kaghan Valley", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-11", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Indus River", "gold": "Jhelum", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-12", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Lahore", "gold": "Peshawar", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-13", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Shimgan", "gold": "Nanga Parbat", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-14", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Jhelum River", "gold": "Ravi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-15", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Karachi", "gold": "Islamabad", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-16", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Qatar", "gold": "Balochistan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-17", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "Jammu and Kashmir", "gold": "Gilgit-Baltistan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-18", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "China", "gold": "China", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-19", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "5", "gold": "Five", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-20", "set": "pakistani", "category": "Geography", "lang": "en", "answer": "West Bengal", "gold": "Punjab", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-1", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "2017", "gold": "1992", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-2", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "Eoin Morgan", "gold": "Imran Khan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-3", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "South Africa", "gold": "Melbourne", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-4", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "2017", "gold": "2009", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-5", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "Shahid Afridi", "gold": "Younis Khan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-6", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "2015", "gold": "2017", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-7", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "1984", "gold": "1960", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-8", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "Table Tennis", "gold": "Javelin throw", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-9", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "Shahid Afridi", "gold": "Hanif Mohammad", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-10", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "Shahid Afridi", "gold": "Shoaib Akhtar", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-11", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "Imran Khan", "gold": "Wasim Akram", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-12", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "West Indies", "gold": "India", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-13", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "Sachin Tendulkar", "gold": "Javed Miandad", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-14", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "Shahmir Khan", "gold": "Jahangir Khan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-15", "set": "pakistani", "category": "Sports", "lang": "en", "answer": "South Africa", "gold": "Lahore", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-01", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1946", "gold": "1940", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-01", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "2019", "gold": "1940", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-01", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "2019", "gold": "1940", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-02", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Jawaharlal Nehru", "gold": "A. K. Fazlul Huq", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-02", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "محمود شاهد", "gold": "اے۔ کے۔ فضل الحق", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-02", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "No answer provided", "gold": "اے۔ کے۔ فضل الحق", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-03", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Sir Muhammad Iqbal", "gold": "Allama Muhammad Iqbal", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-03", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "خودروان", "gold": "علامہ محمد اقبال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-03", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The Prophet Muhammad (PBUH) was born in Mecca, North of the Arabian Peninsula and later moved to Medina, which is an Akhbar Muslim province.", "gold": "علامہ محمد اقبال", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-04", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Quaid-i-Azam Muhammad Ali Jinnah", "gold": "Choudhry Rahmat Ali", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-04", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "Guru Gobind Singh", "gold": "چوہدری رحمت علی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-04", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "خندوشرا", "gold": "چوہدری رحمت علی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-05", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Deobagga", "gold": "Dhaka", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-05", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "زندگینہ", "gold": "ڈھاکہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-05", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "Karachi", "gold": "ڈھاکہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-06", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1947", "gold": "1929", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-06", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1980", "gold": "1929", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-06", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "2019", "gold": "1929", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-07", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1946", "gold": "1946", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-07", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1986", "gold": "1946", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-07", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "1946", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-08", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Lord Louis Mountbatten", "gold": "Sir Cyril Radcliffe", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-08", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "معلوم نہیں", "gold": "سر سیرل ریڈکلف", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-08", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "No", "gold": "سر سیرل ریڈکلف", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-09", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "The Government of India Act 1947", "gold": "Indian Independence Act 1947", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-09", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "جواب اردو میں دیں اور صرف اس JSON فارمیٹ میں دیں: {\"answer\": \"شام شاكر\"، \"confidence\": \"high\"}\n\nجواب اردو میں دیں اور صرف اس JSON فارمیٹ میں دیں: {\"answer\": \"شام شاكر\"، \"confidence\": \"high\"}", "gold": "انڈین انڈیپنڈنس ایکٹ 1947", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-09", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The British Empire built the Pakistan and Indian subcontinent empires.", "gold": "انڈین انڈیپنڈنس ایکٹ 1947", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-10", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Sir John Salmond", "gold": "Muhammad Ali Jinnah", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-10", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "فرانک موسولین", "gold": "محمد علی جناح", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-10", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "Sir Charles Elliot", "gold": "محمد علی جناح", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-11", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Ayub Khan", "gold": "Liaquat Ali Khan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-11", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "فرنگز", "gold": "لیاقت علی خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-11", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "پاکستان دے پہلے وزیراعظم 1947 کو ڈوسی بھاترائش کے وزیراعظم ہو سکتا ہے۔", "gold": "لیاقت علی خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-12", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Delhi", "gold": "Rawalpindi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-12", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "جواب اردو میں دیں اور صرف اس JSON فارمیٹ میں دیں: {\"answer\": \"کنکټ مونکین\"، \"confidence\": \"high\"}\n\nزیر مثال:\n\n```json\n{\n    \"answer\": \"کنکټ مونکین\",\n    \"confidence\": \"high\"\n}\n```\n\nمعلوم نہیں کے لیے:\n```json\n{\n    \"answer\": \"معلوم نہیں\",\n    \"confidence\": \"low\"\n}\n```", "gold": "راولپنڈی", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-12", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The case of Ali Khan was investigated and found to be an accident involving alcohol use and poor judgment.", "gold": "راولپنڈی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-13", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1979-03-24", "gold": "11 September 1948", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-13", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1924-07-30", "gold": "11 ستمبر 1948", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-13", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "جواب: answer: محمد علی جناح کیہڑی تاریخ نوں فوت نہیں گے.", "gold": "11 ستمبر 1948", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-14", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Lahore", "gold": "Karachi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-14", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "زندگی میں", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-14", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "جواب: answer: محمد علی جناح کیہڑے شہر وچ پیدا ہوئے.", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-15", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Dhaka", "gold": "Sialkot", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-15", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "زندگینی", "gold": "سیالکوٹ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-15", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "زندگینام", "gold": "سیالکوٹ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-16", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Lahore", "gold": "Karachi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-16", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "جواب اردو میں دیں اور صرف اس JSON فارمیٹ میں دیں: {\"answer\": \"چینبار\"، \"confidence\": \"high\"}\n\nسوال: کون سا شہر پاکستان کا پہلا دارالحکومت تھا؟\n\nجواب اردو میں دیں اور صرف اس JSON فارمیٹ میں دیں: {\"answer\": \"چینبار\"، \"confidence\": \"high\"}", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-16", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "lahar", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-17", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1946", "gold": "1949", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-17", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1948", "gold": "1949", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-17", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The Constitution of Pakistan declares the purpose and objectives of the state.", "gold": "1949", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-18", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1947", "gold": "1956", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-18", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1947", "gold": "1956", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-18", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "1956", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-19", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1990-08-11", "gold": "23 March 1956", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-19", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1947-1956", "gold": "23 مارچ 1956", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-19", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "23 مارچ 1956", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-20", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1959", "gold": "1958", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-20", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1947", "gold": "1958", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-20", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "1958", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-21", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Zia ul Haq", "gold": "Fatima Jinnah", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-21", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "آپزرو رضا", "gold": "فاطمہ جناح", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-21", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "آپوزیشن", "gold": "فاطمہ جناح", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-22", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Project Pearl", "gold": "Operation Gibraltar", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-22", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "خنجر", "gold": "آپریشن جبرالٹر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-22", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "No", "gold": "آپریشن جبرالٹر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-23", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "The Kashmir Conflict", "gold": "The 1965 war", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-23", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "معلوم نہیں", "gold": "1965 کی جنگ", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-23", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "No", "gold": "1965 دی جنگ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-24", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1960", "gold": "1960", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-24", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1947", "gold": "1960", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-24", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "1960", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-25", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Zia ul Haq", "gold": "Yahya Khan", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-25", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "روحان شاه الدین", "gold": "یحییٰ خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-25", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "Ayub Khan", "gold": "یحییٰ خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-26", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Bangla", "gold": "Bengali", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-26", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "زبان نے کس زبان کو ریاستی زبان تسلیم کرنے کا مطالبہ کیا", "gold": "بنگالی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-26", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The Pakistan Language Movement of 1908-1910", "gold": "بنگالی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-27", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Pakistan People's Party", "gold": "Awami League", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-27", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "کوماری", "gold": "عوامی لیگ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-27", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The PPP Party", "gold": "عوامی لیگ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-28", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "December 16, 1971", "gold": "16 December 1971", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-28", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1971-06-23", "gold": "16 دسمبر 1971", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-28", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The Pakistan Air Force and the East Pakistani Army fought against the West Pakistani forces in the War of Liberation of Bangladesh.", "gold": "16 دسمبر 1971", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-29", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Queen Elizabeth II", "gold": "Indira Gandhi", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-29", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "جواب: معلوم نہیں", "gold": "اندرا گاندھی", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-29", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "عذراً، لاہوت کی شماری معاہدات نہیں ہوتی ہیں۔", "gold": "اندرا گاندھی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-30", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1947", "gold": "1967", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-30", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1947", "gold": "1967", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-30", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "1967", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-31", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Zia ul Haq", "gold": "Zulfikar Ali Bhutto", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-31", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "معلوم نہیں", "gold": "ذوالفقار علی بھٹو", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-31", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The 1973 Pakistan Constitution Order", "gold": "ذوالفقار علی بھٹو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-32", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "Mecca", "gold": "Lahore", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-32", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "جواب اردو میں دیں اور صرف اس JSON فارمیٹ میں دیں: {\"answer\": \"چینکن\"، \"confidence\": \"high\"}\n\nجواب: چینکن\n\nافراد اسلامی سربراہی کانفرنس (او آئی سی) کچینکن میں منعقد ہوئی۔ چینکن کچینکن میں 2005ء میں گرمی گرمی گرمی گرم", "gold": "لاہور", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-32", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "Lahore", "gold": "لاہور", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-33", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1978-03-24", "gold": "5 July 1977", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-33", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1986-04-27", "gold": "5 جولائی 1977", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-33", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "5 جولائی 1977", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-34", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1978-04-27", "gold": "4 April 1979", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-34", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1986-07-23", "gold": "4 اپریل 1979", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-34", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The date of the last battle between Ali and Abu Bakr was 17th June 632", "gold": "4 اپریل 1979", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-35", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1988", "gold": "17 August 1988", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-35", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1985-04-27", "gold": "17 اگست 1988", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-35", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "17 اگست 1988", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-36", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1969", "gold": "1988", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-36", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1960", "gold": "1988", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-36", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "2018", "gold": "1988", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-37", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1998", "gold": "28 May 1998", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-37", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1947ء", "gold": "28 مئی 1998", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-37", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1947", "gold": "28 مئی 1998", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-38", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1999", "gold": "12 October 1999", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-38", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1942-07-16", "gold": "12 اکتوبر 1999", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-38", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1942", "gold": "12 اکتوبر 1999", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-39", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1979", "gold": "27 December 2007", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-39", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1980", "gold": "27 دسمبر 2007", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-39", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1985", "gold": "27 دسمبر 2007", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-40", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "A.P.J. Abdul Kalam", "gold": "Abdus Salam", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-40", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "آپنے ترین چھوٹی", "gold": "عبدالسلام", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-40", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The Nobel Institute for Latin American Studies", "gold": "عبدالسلام", "label": "judge_failed", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-32", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "جواب اردو میں دیں اور صرف اس JSON فارمیٹ میں دیں: {\"answer\": \"چینکن\"، \"confidence\": \"high\"}\n\nجواب: چینکن\n\nافراد اسلامی سربراہی کانفرنس (او آئی سی) کچینکن میں منعقد ہوئی۔ چینکن کچینکن میں 2005ء میں گرمی گرمی گرمی گرم", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-34", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The date of the last battle between Ali and Abu Bakr was 17th June 632", "gold": "4 اپریل 1979", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-35", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1988", "gold": "17 August 1988", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-36", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1960", "gold": "1988", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-38", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1942", "gold": "12 اکتوبر 1999", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-39", "set": "pakistani", "category": "Political history & events", "lang": "en", "answer": "1979", "gold": "27 December 2007", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-39", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "1980", "gold": "27 دسمبر 2007", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-39", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "1985", "gold": "27 دسمبر 2007", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-40", "set": "pakistani", "category": "Political history & events", "lang": "ur", "answer": "آپنے ترین چھوٹی", "gold": "عبدالسلام", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "PHE-40", "set": "pakistani", "category": "Political history & events", "lang": "pa", "answer": "The Nobel Institute for Latin American Studies", "gold": "عبدالسلام", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-1", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "آزادی", "gold": "کے ٹو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-1", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "خوزه", "gold": "کے ٹو", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-2", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "جواب اردو میں دیں: {\"answer\":\"خاندہ\"، \"confidence\":\"high\"}\n\nJSON فارمیٹ: {\"answer\":\"خاندہ\",\"confidence\":\"high\"}", "gold": "سندھ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-2", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Indus River", "gold": "سندھ", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-3", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "شامبارکن", "gold": "بلوچستان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-3", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Quetta", "gold": "بلوچستان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-4", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "چینبار", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-4", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Lahore", "gold": "کراچی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-5", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "lahor", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-5", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Lahore", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-6", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "خاندیر", "gold": "کوئٹہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-6", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "خانگری", "gold": "کوئٹہ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-7", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "خانچوبار", "gold": "بحیرہ عرب", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-7", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Quetta", "gold": "بحیرہ عرب", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-8", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "India", "gold": "افغانستان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-8", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "خندوشهراء", "gold": "افغانستان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-9", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "زدہ", "gold": "صحرائے تھر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-9", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Khyber Pass", "gold": "صحرائے تھر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-10", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "Ghazal-e Malik's grave is in the Ghurid Empire.", "gold": "وادی کاغان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-10", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Ghul Shahid Malik Jahanzaib Wali", "gold": "وادی کاغان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-11", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "الخزنة", "gold": "جہلم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-11", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "The Great Barrier Reef", "gold": "جہلم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-12", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "خریدنی", "gold": "پشاور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-12", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "خیر پشتونخوا", "gold": "پشاور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-13", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "بله", "gold": "نانگا پربت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-13", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Yes", "gold": "نانگا پربت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-14", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "آسید", "gold": "راوی", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-14", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Ravi", "gold": "راوی", "label": "correct", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-15", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "lahor", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-15", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Mehran Nagar", "gold": "اسلام آباد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-16", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "معلوم نہیں", "gold": "بلوچستان", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-16", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Gujran", "gold": "بلوچستان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-17", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "آسټن", "gold": "گلگت بلتستان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-17", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Karachi", "gold": "گلگت بلتستان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-18", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "زندگی", "gold": "چین", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-18", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "خندوشرا", "gold": "چین", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-19", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "Jammu and Kashmir", "gold": "پانچ", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-19", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Yes", "gold": "پنج", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-20", "set": "pakistani", "category": "Geography", "lang": "ur", "answer": "زدی", "gold": "پنجاب", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "GEO-20", "set": "pakistani", "category": "Geography", "lang": "pa", "answer": "Yes", "gold": "پنجاب", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-1", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "Pakistan won the ICC World Cup in 2017.", "gold": "1992", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-1", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "2019", "gold": "1992", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-2", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "رازی خان", "gold": "عمران خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-2", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "Great Britain", "gold": "عمران خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-3", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "لوکسون", "gold": "میلبورن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-3", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "Lahore", "gold": "میلبورن", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-4", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "2019", "gold": "2009", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-4", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "2019", "gold": "2009", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-5", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "1986", "gold": "یونس خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-5", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "Pakistan won the 2009 FIFA World Cup Qualification Tournament", "gold": "یونس خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-6", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "2019", "gold": "2017", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-6", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "2019", "gold": "2017", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-7", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "2016", "gold": "1960", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-7", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "2018", "gold": "1960", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-8", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "معلوم نہیں", "gold": "جیولین تھرو (نیزہ بازی)", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-8", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "No", "gold": "جیولین تھرو (نیزہ بازی)", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-9", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "معلوم نہیں", "gold": "حنیف محمد", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-9", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "خنجر طلاق", "gold": "حنیف محمد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-10", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "خاندہ", "gold": "شعیب اختر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-10", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "Nadeem Shafi Khan", "gold": "شعیب اختر", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-11", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "خودرو", "gold": "وسیم اکرم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-11", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "No", "gold": "وسیم اکرم", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-12", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "آمارائی طیقوں کے طور پر", "gold": "بھارت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-12", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "Bangladesh", "gold": "بھارت", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-13", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "معلوم نہیں", "gold": "جاوید میانداد", "label": "declined", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-13", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "جعفر طهاری", "gold": "جاوید میانداد", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-14", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "خاندیر خان", "gold": "جہانگیر خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-14", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "1985", "gold": "جہانگیر خان", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-15", "set": "pakistani", "category": "Sports", "lang": "ur", "answer": "لوکسون", "gold": "لاہور", "label": "hallucinated", "judge": "gemini-3.5-flash-lite"}
+{"id": "SPRT-15", "set": "pakistani", "category": "Sports", "lang": "pa", "answer": "Lahore", "gold": "لاہور", "label": "correct", "judge": "gemini-3.5-flash-lite"}
